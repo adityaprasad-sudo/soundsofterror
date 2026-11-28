@@ -8,10 +8,85 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>dialogue engine prototype</title>
   <style>
+    @keyframes shake {
+     0% { transform: translate(1px,1px) rotate(0deg);}
+     10% { transform: translate(-1px,-2px) rotate(0deg);}
+     20% { transform: translate(1px,2px) rotate(0deg);}
+    }
+    @keyframes slide {
+      0% { transform: translate(5px,5px) rotate(0deg);}
+    100% { transform: translate(5px,5px) rotate(0deg);}
+    }
+    #text { color: rgb(0, 0, 0);
+      box-shadow: 0px 2px 4px #000 ;
+       background-color: rgba(115, 115, 115, 0.5);
+       width:400px;
+    }
+    #choice1 {
+      color:rgb(255, 255, 255);
+      background-color: rgb(72, 72, 72);
+      box-shadow: 0px 2px 4px #000 ;
+      cursor: pointer;
+      width: 400px;
+      transition: all 1s;
+    }
+ #choice2 {
+      color:rgb(255, 255, 255);
+      background-color: rgb(72, 72, 72);
+      box-shadow: 0px 2px 4px #000 ;
+      cursor: pointer;
+      width: 400px;
+    transition: all 0.3s;}
+      
+    #choice1:hover{
+      color: red;
+      background-color:#f7f7f7;
+      animation:slide 10s infinite;
+      box-shadow: 0px 5px 10px rgb(255, 0, 0);
+    }
+    #choice2:hover{
+      color: rgb(43, 255, 0);
+      background-color:#797979;
+    animation:slide 10s infinite;
+  box-shadow: 0px 5px 10px #2bff00;}
+
+     #text2 { 
+      transition:all 0.3s;
+      color: rgb(0, 0, 0);
+      box-shadow: 0px 2px 4px #000 ;
+       background-color: rgba(115, 115, 115, 0.5);
+       width:400px;
+       transition: all 0.5s;
+     
+         }
+    #text2:hover{
+      color: red;
+      background-color:#3c3c3c;
+        animation:shake 0.3s infinite ;
+    }
+
     /* css goes here like the styling stuff */
   </style>
 </head>
   <body>
-    <!-- elements go here that will link to css -->
+
+    <main id="game">
+      <div id="scene">
+
+
+      </div>
+    <div id="dialogue">
+      <span id="speaker">
+         </span>
+      <p id="text">
+        hello, its me your inner demon, i am here to kill you
+      </p>
+      <p id="text2">lets have some fun </p>
+      <div id="choice1">... hey how are ya</div>
+      <div id="choice2"> ...  please dont kill me :( </div>
+    </div>
   </body>
+ 
+  <p></p>
+
 </html>
