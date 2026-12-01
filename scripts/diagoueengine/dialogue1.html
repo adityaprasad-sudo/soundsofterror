@@ -28,7 +28,7 @@
       color:#ffffff;
       box-shadow: 0px 2px 4px #000 ;
        background-color: rgba(115, 115, 115, 0.3);
-       width:500px;
+       width:600px;
        position: fixed;
        bottom: 100px;
        right: 20px;
@@ -36,12 +36,12 @@
     
     }
     #choice1 {
-      font-size: 20px;
+      font-size: 17px;
       color:rgb(255, 255, 255);
       background-color: rgb(72, 72, 72, 0.3);
       box-shadow: 0px 2px 4px #000 ;
       cursor: pointer;
-      width: 400px;
+      width: 500px;
       transition: all 1s;
        position: fixed;
        bottom: 75px;
@@ -50,15 +50,15 @@
 
     }
  #choice2 {
-  font-size: 20px;
+  font-size: 17px;
       color:rgb(255, 255, 255);
       background-color: rgb(72, 72, 72, 0.3);
       box-shadow: 0px 2px 4px #000 ;
       cursor: pointer;
-      width: 400px;
+      width: 500px;
     transition: all 0.3s;
    position: fixed;
-       bottom: 50px;
+       bottom: 30px;
        right: 20px;
        text-align: right;}
       
@@ -98,7 +98,7 @@
       color:rgb(255, 255, 255);
       box-shadow: 0px 2px 4px #000 ;
        background-color: rgba(0, 0, 0, 0.441);
-       width:100px;
+       width:200px;
        position: fixed;
        bottom: 100px;
        right: 420px;
@@ -122,8 +122,117 @@
       <div id="choice2"></div>
     </div>
     <script>
-  // Each node = one paragraph + the choices that lead to other nodes
+      const dialogue = {
+        firstnode:{
+          speaker: "unknown voice",
+          text: "i see you have came a long way just to get yourself killed by something you dont even remember",
+          choices:[
+            {
+              text: "killed!!! oh helll naaaahh, i aint messing with whatever you mean", next:"secondnode"
+            },
+              {
+              text: " yeaahh.... i think i forgot to take my medicines again , i am must be listening stuff again", next:"secondnode"  
+            }
+          ]
+        },
+        secondnode:{
+          speaker: "unknown voice",
+          text:"how can a human be so stupid i wonder , still there is no escaping whats coming your way",
+          choices:[
+            {
+              text: "no", next:"firstnode"
+            },
+              {
+              text: "yus", next:"firstnode"  
+            }
+          ]
+        }
+      };
+    // ---------- 2. GRAB THE HTML ELEMENTS ----------
+    // (JavaScript is case-sensitive: it must be getElementById)
+    const speakerElement = document.getElementById("speaker");
+    const textElement = document.getElementById("text");
+    const choiceElements = [
+      document.getElementById("choice1"),
+      document.getElementById("choice2")
+    ];
 
+    // ---------- 3. TYPEWRITER + SHOW ONE NODE ----------
+let typingTimer = null;      // holds the running timer (null = not typing)
+let currentText = "";        // the full paragraph being typed
+let finishCallback = null;   // what to do when typing ends
+
+function typeText(fullText, speed, onDone) {
+  clearInterval(typingTimer);          // stop any old typing
+  textElement.textContent = "";        // start with an empty box
+  currentText = fullText;
+  finishCallback = onDone;
+
+  let i = 0;
+  typingTimer = setInterval(function () {
+    i++;
+    textElement.textContent = fullText.slice(0, i);   // first i letters
+    if (i >= fullText.length) {
+      finishTyping();
+    }
+  }, speed);
+}
+
+function finishTyping() {
+  if (typingTimer === null) return;    // already finished, do nothing
+  clearInterval(typingTimer);          // stop the timer
+  typingTimer = null;
+  textElement.textContent = currentText;   // show the full text instantly
+  finishCallback();                        // now reveal the choices
+}
+
+// clicking the paragraph while it types skips to the end
+textElement.onclick = finishTyping;
+
+function showChoices(node) {
+  choiceElements.forEach(function (element, i) {
+    const choice = node.choices[i];
+
+    if (choice) {
+      element.textContent = choice.text;
+      element.style.display = "block";
+      element.onclick = function () {
+        showNode(choice.next);
+      };
+    } else {
+      element.style.display = "none";
+      element.onclick = null;
+    }
+  });
+}
+
+function showNode(nodeName) {
+  const node = dialogue[nodeName];
+
+  if (!node) {
+    console.error('No node called "' + nodeName + '" in dialogue');
+    return;
+  }
+
+  // speaker appears instantly
+  speakerElement.textContent = node.speaker || "";
+  speakerElement.style.display = node.speaker ? "block" : "none";
+
+  // hide the choices while the text is typing
+  choiceElements.forEach(function (element) {
+    element.style.display = "none";
+    element.onclick = null;
+  });
+
+  // type the paragraph, then show the choices when it's done
+  typeText(node.text, 30, function () {
+    showChoices(node);
+  });
+}
+    // ---------- 4. START THE GAME ----------
+    showNode("firstnode");
+
+  
     </script>
   </body>
  
