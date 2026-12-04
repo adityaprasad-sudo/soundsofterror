@@ -14,6 +14,7 @@
       background-size: cover;
       background-position: no-repeat;
     }
+    
     @keyframes shake {
      0% { transform: translate(1px,1px) rotate(0deg);}
      10% { transform: translate(-1px,-1px) rotate(0deg);}
@@ -123,6 +124,59 @@
     </div>
     <script>
       const dialogue = {
+        sedan:{
+          speaker: "the sedan",
+          text: "inspecting the sedan",
+          choices:[
+            {text: "inspect the seat", next:"seats"},
+            {text: "inspect the hood", next:"hood"}
+          ]
+        },
+        frontseat:{
+          speaker:"frontseat",
+          text:"A road map of Pine Creek. Five cabins circled in red marker. Four are crossed out. the fifth one feels fimiliar, you remember the cabin, its the place you feel home",
+          choices:[
+             {text: "lets inspect the other seats", next:"seats"},
+            {text: "i need to be quick, someone might be near me ,", next:"driving"}
+          ]
+        },
+
+        seats:{
+          speaker:"the seats",
+          text:"which seat do you want to inspect",
+          choices:[
+            {text: "inspect the front seat", next:"frontseat"},
+            {text: "inspect the back seat", next:"backseat"}
+          ]
+        },
+
+        backseat:{
+          speaker:"backseat",
+          text:"the backseat is full of fast food and cola, could it be someone from the city, but why would they be here",
+          choices:[
+             {text: "lets inspect the other seats", next:"seats"},
+            {text: "", next:"driving"}
+          ]
+        },
+        hood:{
+          speaker:"hood",
+          text:"its still hot , you might wanna not touch it",
+          choices:[
+             {text:"leave, i feel someone might be nearby", next:"driving"},
+            {text: "lets inspect the seats", next:"seats"}
+          ]
+        },
+        openingsedan:{
+          speaker: "Rick",
+          text: " Huh. Nobody parks out here. could someone be in trouble nearby??",
+          choices:[
+            {text: "maybe someone needs my help , i should go and help them. ", next:"sedan"},
+            {text: "i should really just mind my own bussiness.", next:"driving"}
+          ]
+
+        },
+
+        
         firstnode:{
           speaker: "unknown voice",
           text: "i see you have came a long way just to get yourself killed by something you dont even remember",
@@ -138,7 +192,8 @@
         secondnode:{
           speaker: "unknown voice",
           text:"how can a human be so stupid i wonder , still there is no escaping whats coming your way",
-          choices:[
+          choices:
+          [
             {
               text: "no", next:"firstnode"
             },
@@ -152,12 +207,27 @@
     // (JavaScript is case-sensitive: it must be getElementById)
     const speakerElement = document.getElementById("speaker");
     const textElement = document.getElementById("text");
+    const text2Element = document.getElementById("text2");
     const choiceElements = [
       document.getElementById("choice1"),
       document.getElementById("choice2")
     ];
 
     // ---------- 3. TYPEWRITER + SHOW ONE NODE ----------
+ /* const text = "liykbi kuyb kuib uyhb kii";
+const speed = 75;
+let index = 0;
+
+function typeWriter() {
+  if (index < text.length) {
+    document.getElementById("typewriter").textContent += text.charAt(index);
+    index++;
+    setTimeout(typeWriter, speed);
+  }
+}
+
+typeWriter();*/
+
 let typingTimer = null;      // holds the running timer (null = not typing)
 let currentText = "";        // the full paragraph being typed
 let finishCallback = null;   // what to do when typing ends
@@ -188,6 +258,7 @@ function finishTyping() {
 
 // clicking the paragraph while it types skips to the end
 textElement.onclick = finishTyping;
+
 
 function showChoices(node) {
   choiceElements.forEach(function (element, i) {
@@ -230,7 +301,7 @@ function showNode(nodeName) {
   });
 }
     // ---------- 4. START THE GAME ----------
-    showNode("firstnode");
+    showNode("openingsedan");
 
   
     </script>
