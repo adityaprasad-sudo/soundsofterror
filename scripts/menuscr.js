@@ -43,7 +43,10 @@ const draco = new DRACOLoader()
 draco.setDecoderPath('https://unpkg.com/three@0.170.0/examples/jsm/libs/draco/gltf/')
 const gltf = new GLTFLoader()
 gltf.setDRACOLoader(draco)
-const modelp = './assets/menuhome/finaloptimized.glb'
+document.getElementById('start').addEventListener('click', () => {
+  window.location.href = './scripts/initial/game.html';
+});
+const modelp = 'assets/menuhome/finaloptimized.glb'
 gltf.load(
     modelp,
     (gltf) =>{
@@ -207,12 +210,11 @@ window.addEventListener('resize', () => {
 })
 const clock = new THREE.Clock()
 function animate() {
-   
-    const delta = clock.getDelta()
+  requestAnimationFrame(animate)
+  const delta = clock.getDelta()
     vhs.uniforms.uTime.value += delta
     camera.position.lerp(target, 1 - Math.exp(-7 * delta))
-    composer.render()
-    requestAnimationFrame(animate)
+    composer.render()   
 }
 animate()
 const home = document.getElementById('home')

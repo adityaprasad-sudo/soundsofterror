@@ -7,7 +7,6 @@
 <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap" rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sounds Of Terror</title>
-    
     <style>
     html, body { 
         width: 100%;
@@ -18,10 +17,11 @@
     
     @font-face {
   font-family: 'vcrfont';
-  src: url('./assets/font/font.ttf') format('truetype');
+  src: url('./assets/font/font.ttf') format('truetype') ;
   font-weight: normal;
   font-style: normal;
   font-display: swap;
+  background: url('./')
 }
 .button:hover::before{
   content: ">";
@@ -124,22 +124,19 @@
   text-transform: uppercase;
   user-select: none;
 }
-.overlay {
+.overlay{
       width: 100%;
       max-width: 920px;
       flex: 1;
       max-height: 76vh;
       overflow-y: auto;
-
-
       border-radius: 7px;
-  
       padding: 32px 40px;
       display: flex;
       flex-direction: column;
       gap: 32px;
       font-family: 'vcrfont', sans-serif;
-    }
+}
 
     .overlay::-webkit-scrollbar {
       width: 8px;
@@ -408,18 +405,17 @@
           </select>
         </div>
         <div class="setrow">
-  <label class="labelshi">Antialiasing</label>
-  <select class="selecter" id="aa">
-    <option value="off">Off</option>
-    <option value="fxaa" selected>FXAA (Fast)</option>
-    <option value="smaa">SMAA (Sharp)</option>
-  </select>
-</div>
+      <label class="labelshi">Antialiasing</label>
+     <select class="selecter" id="aa">
+     <option value="off">Off</option>
+     <option value="fxaa" selected>FXAA (Fast)</option>
+     <option value="smaa">SMAA (Sharp)</option>
+     </select>
+      </div>
       </div>
     </div>
   </div>
         <script type="module" src="./scripts/menuscr.js"></script>
-
     <script type="module" src="./scripts/audioengine.js"></script>
   </body>
 </head>
