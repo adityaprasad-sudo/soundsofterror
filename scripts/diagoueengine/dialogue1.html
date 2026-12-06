@@ -168,6 +168,7 @@
         },
         openingsedan:{
           speaker: "Rick",
+          text2 : "",
           text: " Huh. Nobody parks out here. could someone be in trouble nearby??",
           choices:[
             {text: "maybe someone needs my help , i should go and help them. ", next:"sedan"},
@@ -232,18 +233,36 @@ let typingTimer = null;      // holds the running timer (null = not typing)
 let currentText = "";        // the full paragraph being typed
 let finishCallback = null;   // what to do when typing ends
 
+let typingTimer2 = null;      // holds the running timer (null = not typing)
+let currentText2 = "";        // the full paragraph being typed
+let finishCallback2 = null;   // what to do when typing ends
+
 function typeText(fullText, speed, onDone) {
   clearInterval(typingTimer);          // stop any old typing
   textElement.textContent = "";        // start with an empty box
   currentText = fullText;
   finishCallback = onDone;
-
   let i = 0;
   typingTimer = setInterval(function () {
     i++;
     textElement.textContent = fullText.slice(0, i);   // first i letters
     if (i >= fullText.length) {
       finishTyping();
+    }
+  }, speed);
+}
+
+function typetext2(fulltext, speed, onDone) {
+  clearInterval(typingTimer2);
+  text2Element.textContent = "";
+  currentText2 = fulltext;
+  finishCallback2 = onDone;
+  let i = 0;
+  typingTimer2 = setInterval(function (){
+    i++;
+    text2Element.textContent= fulltext.slice(0,i);
+    if (i >= fulltext.length){
+      finishTyping2();
     }
   }, speed);
 }
@@ -258,6 +277,18 @@ function finishTyping() {
 
 // clicking the paragraph while it types skips to the end
 textElement.onclick = finishTyping;
+
+
+function finishTyping2() {
+  if (typingTimer2 === null) return;    // already finished, do nothing
+  clearInterval(typingTimer2);          // stop the timer
+  typingTimer2 = null;
+  text2Element.textContent = currentText2;   // show the full text instantly
+  finishCallback2();                        // now reveal the choices
+}
+
+// clicking the paragraph while it types skips to the end
+text2Element.onclick = finishTyping2;
 
 
 function showChoices(node) {
