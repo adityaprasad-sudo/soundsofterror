@@ -125,7 +125,7 @@
       <div id="choice2"></div>
     </div>
     <script>
-      const audio1 = new Audio('./assets/sounds/UI/clicksounds1.ogg')
+      const audio1 = new Audio('.\scripts\diagoueengine\type.ogg');
       audio1.volume = 0.5
       const choiceshi = document.getElementById("choice1")
       choiceshi.addEventListener("click", () => {
@@ -133,6 +133,8 @@
         audio1.play();
       });
       const dialogue = {
+
+        //these are the chapter 1 dialogues , hopefully i dont get the names mixxed up
         sedan:{
           speaker: "the sedan",
           text2 : "testing",
@@ -178,13 +180,133 @@
         },
         openingsedan:{
           speaker: "Rick",
-          
+          text2: "you can't stop the inevitable",
           text: " Huh. Nobody parks out here. could someone be in trouble nearby??",
           choices:[
             {text: "maybe someone needs my help , i should go and help them. ", next:"sedan"},
             {text: "i should really just mind my own bussiness.", next:"driving"}
           ]
 
+        },
+
+
+        reachedcabin:{
+          speaker: "Rick",
+          text2:" checking stuff is always safe isnt it",
+          text: "finally cabin sweet cabin, i dont feel anything wrong , i guess i can relax for now",
+          choices:[
+            {text: "i think i should get some fresh air", next:"window"},
+            {text: "i should really make something to eat"}
+          ]
+        },
+
+        window:{
+          speaker: "window",
+          text: "the window is open, the air is cold and comfortable, you feel relief from it as if you forgot the regrets from the past",
+          text2: "remember , wind carries more than just air",
+          choices:[
+            {text: "let the window stay open",},
+            {text: "close the window",next:"branch"}
+          ]
+        },
+
+        branch:{
+          speaker:"outside",
+
+          text:"you hear a branch break outside",
+          text2:"that doesn't sound good does it my fwiend",
+          choices:[
+            {},
+            {text: "good thing the window is closed", next:""}
+          ]
+        },
+
+        Megan1:{
+          speaker: "Megan",
+          text: "yoo Rick, good to hear you alive and well, i just wannted to check up on you",
+          choices:[
+            {},
+            {text: "next dialogue", next:"Megan2"}
+          ]
+        },
+
+        Megan2:{
+          speaker: "Megan",
+          text2:"01110010 01110101 01101110",
+          text: "i got the news that there were some misterios event in which a cabin randomly broke down...",
+          choices:[
+            {text: "don't scare me you idiot", next:"Megan3"},
+            {text: "what do you mean??", next:"Megan3"}
+          ]
+        },
+
+        Megan3:{
+          speaker: "Megan",
+          text2:"░▒▓█ ▚▞▜▛ ▓▒░░▒▓█ ▚▞▜▛ ▓▒░░▒▓█ ▚▞▜▛ ▓▒░",
+          text: "idk man, just the wood on the cabin broke under its pressure , dont worry , no casualties were found, so i wanted to contact you because you are the cabin guy",
+          choices:[
+            {text: "hopefully they had insurance or they are screwed", next:"Megan4"},
+            {text: "its probably as you said ,or just some beavers", next:"Megan4"}
+          ]
+        },
+
+        Megan4:{
+          speaker: "Megan",
+          text: "well, if you are well its fine, you know i dont leave any chances of scaring you like that, its almost my hobby",
+        choices:[
+            {
+              text: "yeah, you should beleive in karma you know", next:"Megan5"
+            },
+              {
+              text: "well, i will keep that in mind", next:"Megan5"  
+            }
+          ]
+        },
+
+        Megan5:{
+          speaker:"Megan",
+          text: "anyways , i will talk with you later , smell ya later fwiend",
+          choices:[
+            {text:"bye",next:"mist_bush"},
+            {}
+          ]
+        },
+
+        mist_bush:{
+          speaker:"outside noise",
+          text: "there is some rustling in the bush outside your house, you quickly grab your flashlight and check what is happening",
+          choices:[
+            {text:"you shout to check", next: "sho_ut"},
+            {text:"you stay silent", next: "silent"}
+          ]
+        },
+
+
+
+        firstnode:{
+          speaker: "unknown voice",
+          text: "i see you have came a long way just to get yourself killed by something you dont even remember",
+          choices:[
+            {
+              text: "killed!!! oh helll naaaahh, i aint messing with whatever you mean", next:"secondnode"
+            },
+              {
+              text: " yeaahh.... i think i forgot to take my medicines again , i am must be listening stuff again", next:"secondnode"  
+            }
+          ]
+        },
+        secondnode:{
+          speaker: "unknown voice",
+          text:"how can a human be so stupid i wonder , still there is no escaping whats coming your way",
+          choices:
+          [
+            {
+              text: "no", next:"firstnode"
+            },
+              {
+              text: "yus", next:"firstnode"  
+            }
+          ]
         }
       };
     // ---------- 2. GRAB THE HTML ELEMENTS ----------
@@ -198,27 +320,15 @@
     ];
 
     // ---------- 3. TYPEWRITER + SHOW ONE NODE ----------
- /* const text = "liykbi kuyb kuib uyhb kii";
-const speed = 75;
-let index = 0;
+ 
 
-function typeWriter() {
-  if (index < text.length) {
-    document.getElementById("typewriter").textContent += text.charAt(index);
-    index++;
-    setTimeout(typeWriter, speed);
-  }
-}
+let typingTimer = null;
+let currentText = "";
+let finishCallback = null;
 
-typeWriter();*/
-
-let typingTimer = null;      // holds the running timer (null = not typing)
-let currentText = "";        // the full paragraph being typed
-let finishCallback = null;   // what to do when typing ends
-
-let typingTimer2 = null;      // holds the running timer (null = not typing)
-let currentText2 = "";        // the full paragraph being typed
-let finishCallback2 = null;   // what to do when typing ends
+let typingTimer2 = null;
+let currentText2 = "";
+let finishCallback2 = null;
 
 function typeText(fullText, speed, onDone) {
   clearInterval(typingTimer);          // stop any old typing
@@ -320,7 +430,7 @@ function showNode(nodeName) {
   });
 }
     // ---------- 4. START THE GAME ----------
-    showNode("openingsedan");
+    showNode("Megan2");
 
   
     </script>
@@ -329,3 +439,4 @@ function showNode(nodeName) {
   <p></p>
 
 </html>
+
