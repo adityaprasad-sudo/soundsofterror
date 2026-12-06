@@ -36,6 +36,7 @@
        text-align: right;
     
     }
+
     #choice1 {
       font-size: 17px;
       color:rgb(255, 255, 255);
@@ -132,6 +133,7 @@
         audio1.currentTime = 0
         audio1.play();
       });
+
       const dialogue = {
 
         //these are the chapter 1 dialogues , hopefully i dont get the names mixxed up
@@ -279,10 +281,132 @@
             {text:"you shout to check", next: "sho_ut"},
             {text:"you stay silent", next: "silent"}
           ]
-        }
+        },
+
+        silent:{
+          speaker:"outside",
+          text2:"I̷t̴ ̷k̸n̴o̷w̸s̴",
+          text:"you hearing something getting closer , and then it stops mid way, as if it knows something is nearby",
+          choices:[
+            {text:"i should let the doors stay open like an idiot", next: ""},
+            {text:"i should  close the doors now", next: ""}
+          ]
+        },
+
+        sho_ut:{
+          speaker:"outside",
+          text2:"I̷t̴ ̷k̸n̴o̷w̸s̴",
+          text:"there is only silence outside now, you hear nothing",
+          choices:[
+            {text:"i should let the doors stay open like an idiot", next: ""},
+            {text:"i should  close the doors now", next: ""}
+          ]
+        },
+
+         //these are the chapter 2 dialogues , hopefully i dont get the names mixxed up
+
+         footprint:{
+          speaker:"footprints",
+          text:"there are footprints on the porche of cabin, I should look into it",
+          choices:[
+            {text:"i should check the footprint", next: "rint"},
+            {text:"investigate the trail", next: "path_rint"}
+          ]
+         },
+
+         rint:{
+          speaker:"footprints",
+          text:"the footprints are bigger than yours , they dont look like something you have seen before ",
+          text2:"why w̷h̴y̸ W̸̛̛H̴̐̃Y̷͌̿ Ẅ̸́̇Ĥ̷͝Ÿ̴́̇?̷͌̿!̷͌̿",
+          choices:[
+            {text:"thats not something i would have liked to see the first thing in the morning", next: "path_rintt"},
+            {text:"i dont get paid enouugh for this do i...", next:"path_rint"}
+          ]
+
+         },
+
+         path_rint:{
+          speaker:"footprints",
+          text:"the path leads from porche to backwindows to the woods, it could be some animal",
+          choices:[
+            {text:"...i should go and check where this leads", next:"wud"},
+            {text:"i should really get a unpaid intern to deal with all this"}
+          ]
+         },
+
+         wud:{
+          speaker:"Rick",
+          text:"looks like a patch of grass from where something can see straight into the cabin",
+          choices:[
+            {text:"a great time to return to the cabin"},
+            {text:"this is something that can convince me to retire"}
+          ],
+         },
+
+         dale:{
+          speaker:"Dale",
+          text:"hey man, you look like a mess, what happend, you know you can tell me everything, you are like a brother to me",
+          choices:[
+            {text:"tell him everything", next:"tell"},
+            {text:"just say you had bad sleep", next:"boring"}
+          ],
+         },
+
+         tell:{
+          speaker:"dale",
+          text:"thats messed up, I got an Old trail carn in my truck, take it. mount it somewhere. if its kids you'll catch them",
+          choices:[
+            {text:"", next:""},
+            {text:"thanks dale, that will help me very much", next:""}
+          ],
+         },
+
+          boring:{
+          speaker:"dale",
+          text:"take care of yourself , i know you must be watching TV whole night again",
+          choices:[
+            {text:"", next:""},
+            {text:"i should buy some cameras for later, they will help me", next:""}
+          ],
+         },
+
+         //night 2 nowwwwwwwwwwwwwwwwww
+
+         out_1:{
+          speaker:"outside",
+          text:"you hear rustling from outside again , its more closer now, its more annoying now, this time you at least have a bat",
+          choices:[
+            {text:"stay inside and respond",next:"shout_2"},
+            {text:"go outside and confront",next:"confront"}
+          ],
+         },
+
+         shout_2:{
+          speaker:"Rick",
+          text:"Whoever's out there, you better leave!, i already call the cops on you (just a bluff), Silence, Then a stone thuds against the porch rail, Footsteps retreat, slowly. Unhurried. Not scared",
+          choices:[
+            {text:"i should lock everything and go to sleep",next:""},
+            {text:"go outside and confront",next:"confront"}
+          ],
+         },
+         
+         confront:{
+          speaker:"Rick",
+          text:" (flashlight flickers. You hear breathing behind a tree, and it isn't yours, you are starting to panic now) i should go inside now",
+          choices:[
+            {text:"i should lock everything and go to sleep",next:""},
+            {text:"",next:""}
+          ],
+         },
       };
-    // ---------- 2. GRAB THE HTML ELEMENTS ----------
-    // (JavaScript is case-sensitive: it must be getElementById)
+
+
+
+
+
+
+
+
     const speakerElement = document.getElementById("speaker");
     const textElement = document.getElementById("text");
     const text2Element = document.getElementById("text2");
@@ -291,7 +415,7 @@
       document.getElementById("choice2")
     ];
 
-    // ---------- 3. TYPEWRITER + SHOW ONE NODE ----------
+
  
 
 let typingTimer = null;
@@ -303,14 +427,14 @@ let currentText2 = "";
 let finishCallback2 = null;
 
 function typeText(fullText, speed, onDone) {
-  clearInterval(typingTimer);          // stop any old typing
-  textElement.textContent = "";       // start with an empty box
+  clearInterval(typingTimer);
+  textElement.textContent = "";
   currentText = fullText;
   finishCallback = onDone;
   let i = 0;
   typingTimer = setInterval(function () {
     i++;
-    textElement.textContent = fullText.slice(0, i);   // first i letters
+    textElement.textContent = fullText.slice(0, i);
     if (i >= fullText.length) {
       finishTyping();
     }
@@ -333,26 +457,27 @@ function typetext2(fulltext, speed, onDone) {
 }
 
 function finishTyping() {
-  if (typingTimer === null) return;    // already finished, do nothing
-  clearInterval(typingTimer);          // stop the timer
+  if (typingTimer === null) return;
+  clearInterval(typingTimer);
   typingTimer = null;
-  textElement.textContent = currentText;   // show the full text instantly
-  finishCallback();                        // now reveal the choices
+  textElement.textContent = currentText;
+  finishCallback();
 }
 
-// clicking the paragraph while it types skips to the end
+
 textElement.onclick = finishTyping;
 
 
 function finishTyping2() {
-  if (typingTimer2 === null) return;    // already finished, do nothing
-  clearInterval(typingTimer2);          // stop the timer
+  if (typingTimer2 === null) return;
+  clearInterval(typingTimer2);
   typingTimer2 = null;
-  text2Element.textContent = currentText2;   // show the full text instantly
-  finishCallback2();                        // now reveal the choices
+  text2Element.textContent = currentText2;
+  finishCallback2();
 }
 
-// clicking the paragraph while it types skips to the end
+
+
 text2Element.onclick = finishTyping2;
 
 
@@ -391,7 +516,7 @@ function showNode(nodeName) {
     element.onclick = null;
   });
 
-  // type the paragraph, then show the choices when it's done
+
   typetext2(node.text2,60, function () {
     typeText(node.text, 60, function () {
       showChoices(node);
@@ -401,8 +526,9 @@ function showNode(nodeName) {
     showChoices(node);
   });
 }
-    // ---------- 4. START THE GAME ----------
-    showNode("Megan2");
+
+
+    showNode("sho_ut");
 
   
     </script>
