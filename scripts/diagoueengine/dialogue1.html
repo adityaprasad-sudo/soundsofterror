@@ -31,7 +31,7 @@
        background-color: rgba(115, 115, 115, 0.3);
        width:600px;
        position: fixed;
-       bottom: 100px;
+       bottom: 160px;
        right: 20px;
        text-align: right;
     
@@ -76,12 +76,13 @@
   box-shadow: 0px 5px 10px #2bff00;}
 
      #text2 { 
-      font-size: 20px;
-      transition:all 0.3s;
-      color:rgb(247, 247, 247);
-      box-shadow: 0px 2px 4px #000 ;
-       
-        width:500px;
+      font-size: 17px;
+      color:rgb(255, 255, 255,0);
+      background-color: rgb(72, 72, 72, 0);
+      
+      cursor: pointer;
+      width: 500px;
+      transition: all 1s;
        position: fixed;
        bottom: 100px;
        right: 20px;
@@ -90,6 +91,7 @@
      
          }
     #text2:hover{
+      box-shadow: 0px 2px 4px #000 ;
       color: red;
       background-color:rgb(60, 60, 60 ,0.7);
         animation:shake 0.15s infinite ;
@@ -101,7 +103,7 @@
        background-color: rgba(0, 0, 0, 0.441);
        width:200px;
        position: fixed;
-       bottom: 100px;
+       bottom: 155px;
        right: 420px;
        text-align: center;
     }
@@ -123,9 +125,17 @@
       <div id="choice2"></div>
     </div>
     <script>
+      const audio1 = new Audio('./assets/sounds/UI/clicksounds1.ogg')
+      audio1.volume = 0.5
+      const choiceshi = document.getElementById("choice1")
+      choiceshi.addEventListener("click", () => {
+        audio1.currentTime = 0
+        audio1.play();
+      });
       const dialogue = {
         sedan:{
           speaker: "the sedan",
+          text2 : "testing",
           text: "inspecting the sedan",
           choices:[
             {text: "inspect the seat", next:"seats"},
@@ -168,7 +178,7 @@
         },
         openingsedan:{
           speaker: "Rick",
-          text2 : "",
+          
           text: " Huh. Nobody parks out here. could someone be in trouble nearby??",
           choices:[
             {text: "maybe someone needs my help , i should go and help them. ", next:"sedan"},
@@ -239,7 +249,7 @@ let finishCallback2 = null;   // what to do when typing ends
 
 function typeText(fullText, speed, onDone) {
   clearInterval(typingTimer);          // stop any old typing
-  textElement.textContent = "";        // start with an empty box
+  textElement.textContent = "";       // start with an empty box
   currentText = fullText;
   finishCallback = onDone;
   let i = 0;
@@ -327,6 +337,11 @@ function showNode(nodeName) {
   });
 
   // type the paragraph, then show the choices when it's done
+  typetext2(node.text2,60, function () {
+    typeText(node.text, 60, function () {
+      showChoices(node);
+    });
+  });
   typeText(node.text, 30, function () {
     showChoices(node);
   });
