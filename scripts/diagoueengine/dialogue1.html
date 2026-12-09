@@ -126,13 +126,18 @@
       <div id="choice2"></div>
     </div>
     <script>
-      const audio1 = new Audio('.\scripts\diagoueengine\type.ogg');
+      const audio1 = new Audio('typinshi.ogg');
       audio1.volume = 0.5
       const choiceshi = document.getElementById("choice1")
       choiceshi.addEventListener("click", () => {
         audio1.currentTime = 0
         audio1.play();
-      });
+      })
+      function playtype(char){
+        if(!char || char === " ")return;
+        audio1.currentTime = 0;
+        audio1.play();
+      }
 
       const dialogue = {
 
@@ -433,8 +438,10 @@ function typeText(fullText, speed, onDone) {
   finishCallback = onDone;
   let i = 0;
   typingTimer = setInterval(function () {
+    const char = fullText[i];
     i++;
     textElement.textContent = fullText.slice(0, i);
+    playtype(char);
     if (i >= fullText.length) {
       finishTyping();
     }

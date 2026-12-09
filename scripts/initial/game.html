@@ -5,11 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sounds Of Terror</title>
   <style>
+    
     @font-face {
-      font-family: 'vcrfont';
-      src: url('./assets/font/font.ttf') format('truetype');
-    }
-
+  font-family: 'vcrfont';
+  src: url('./assets/font/font.ttf') format('truetype') ;
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  background: url('./')
+}
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html, body 
     { width: 100%; 
@@ -72,6 +76,10 @@
   </script>
 </head>
 <body>
+  <div class="intro" id="intro">
+    <p id="intortxt">
+    </p>
+    <div id="hintint">Click anywhere to start</div> 
   <script type="module" src="./initialscene.js"></script>
 </body>
 </html>
