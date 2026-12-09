@@ -8,67 +8,110 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>dialogue engine prototype</title>
   <style>
+
+    body{
+      background-image: url('https://s.abcnews.com/images/GMA/haunted-house-gty-jt-191024_hpMain_1x1_992.jpg');
+      background-size: cover;
+      background-position: no-repeat;
+    }
+    
     @keyframes shake {
      0% { transform: translate(1px,1px) rotate(0deg);}
-     10% { transform: translate(-1px,-2px) rotate(0deg);}
-     20% { transform: translate(1px,2px) rotate(0deg);}
+     10% { transform: translate(-1px,-1px) rotate(0deg);}
+     20% { transform: translate(1px,-1px) rotate(0deg);}
     }
     @keyframes slide {
       0% { transform: translate(5px,5px) rotate(0deg);}
     100% { transform: translate(5px,5px) rotate(0deg);}
     }
-    #text { color: rgb(0, 0, 0);
+    #text {
+      font-size: 20px;
+      color:#ffffff;
       box-shadow: 0px 2px 4px #000 ;
-       background-color: rgba(115, 115, 115, 0.5);
-       width:400px;
+       background-color: rgba(115, 115, 115, 0.3);
+       width:600px;
+       position: fixed;
+       bottom: 160px;
+       right: 20px;
+       text-align: right;
+    
     }
+
     #choice1 {
+      font-size: 17px;
       color:rgb(255, 255, 255);
-      background-color: rgb(72, 72, 72);
+      background-color: rgb(72, 72, 72, 0.3);
       box-shadow: 0px 2px 4px #000 ;
       cursor: pointer;
-      width: 400px;
+      width: 500px;
       transition: all 1s;
+       position: fixed;
+       bottom: 75px;
+       right: 20px;
+       text-align: right;
+
     }
  #choice2 {
+  font-size: 17px;
       color:rgb(255, 255, 255);
-      background-color: rgb(72, 72, 72);
+      background-color: rgb(72, 72, 72, 0.3);
       box-shadow: 0px 2px 4px #000 ;
       cursor: pointer;
-      width: 400px;
-    transition: all 0.3s;}
+      width: 500px;
+    transition: all 0.3s;
+   position: fixed;
+       bottom: 30px;
+       right: 20px;
+       text-align: right;}
       
     #choice1:hover{
-      color: red;
-      background-color:#f7f7f7;
+      color: rgb(255, 0, 0);
+      background-color: rgb(72,72,72,0.7);
       animation:slide 10s infinite;
       box-shadow: 0px 5px 10px rgb(255, 0, 0);
     }
     #choice2:hover{
       color: rgb(43, 255, 0);
-      background-color:#797979;
+      background-color: rgb(72,72,72,0.7);
     animation:slide 10s infinite;
   box-shadow: 0px 5px 10px #2bff00;}
 
      #text2 { 
-      transition:all 0.3s;
-      color: rgb(0, 0, 0);
-      box-shadow: 0px 2px 4px #000 ;
-       background-color: rgba(115, 115, 115, 0.5);
-       width:400px;
+      font-size: 17px;
+      color:rgb(255, 255, 255,0);
+      background-color: rgb(72, 72, 72, 0);
+      
+      cursor: pointer;
+      width: 500px;
+      transition: all 1s;
+       position: fixed;
+       bottom: 100px;
+       right: 20px;
+       text-align: right;
        transition: all 0.5s;
      
          }
     #text2:hover{
+      box-shadow: 0px 2px 4px #000 ;
       color: red;
-      background-color:#3c3c3c;
-        animation:shake 0.3s infinite ;
+      background-color:rgb(60, 60, 60 ,0.7);
+        animation:shake 0.15s infinite ;
     }
-
-    /* css goes here like the styling stuff */
+    #speaker{
+      font-size: 20px;
+      color:rgb(255, 255, 255);
+      box-shadow: 0px 2px 4px #000 ;
+       background-color: rgba(0, 0, 0, 0.441);
+       width:200px;
+       position: fixed;
+       bottom: 155px;
+       right: 420px;
+       text-align: center;
+    }
   </style>
 </head>
   <body>
+
 
     <main id="game">
       <div id="scene">
@@ -76,17 +119,429 @@
 
       </div>
     <div id="dialogue">
-      <span id="speaker">
-         </span>
-      <p id="text">
-        hello, its me your inner demon, i am here to kill you
-      </p>
-      <p id="text2">lets have some fun </p>
-      <div id="choice1">... hey how are ya</div>
-      <div id="choice2"> ...  please dont kill me :( </div>
+      <span id="speaker"></span>
+      <p id="text"></p>
+      <p id="text2"></p>
+      <div id="choice1"></div>
+      <div id="choice2"></div>
     </div>
+    <script>
+      const audio1 = new Audio('typinshi.ogg');
+      audio1.volume = 0.5
+      const choiceshi = document.getElementById("choice1")
+      choiceshi.addEventListener("click", () => {
+        audio1.currentTime = 0
+        audio1.play();
+      })
+      function playtype(char){
+        if(!char || char === " ")return;
+        audio1.currentTime = 0;
+        audio1.play();
+      }
+
+      const dialogue = {
+
+        //these are the chapter 1 dialogues , hopefully i dont get the names mixxed up
+        sedan:{
+          speaker: "the sedan",
+          text2 : "testing",
+          text: "inspecting the sedan",
+          choices:[
+            {text: "inspect the seat", next:"seats"},
+            {text: "inspect the hood", next:"hood"}
+          ]
+        },
+        frontseat:{
+          speaker:"frontseat",
+          text:"A road map of Pine Creek. Five cabins circled in red marker. Four are crossed out. the fifth one feels fimiliar, you remember the cabin, its the place you feel home",
+          choices:[
+             {text: "lets inspect the other seats", next:"seats"},
+            {text: "i need to be quick, someone might be near me ,", next:"driving"}
+          ]
+        },
+
+        seats:{
+          speaker:"the seats",
+          text:"which seat do you want to inspect",
+          choices:[
+            {text: "inspect the front seat", next:"frontseat"},
+            {text: "inspect the back seat", next:"backseat"}
+          ]
+        },
+
+        backseat:{
+          speaker:"backseat",
+          text:"the backseat is full of fast food and cola, could it be someone from the city, but why would they be here",
+          choices:[
+             {text: "lets inspect the other seats", next:"seats"},
+            {text: "", next:"driving"}
+          ]
+        },
+        hood:{
+          speaker:"hood",
+          text:"its still hot , you might wanna not touch it",
+          choices:[
+             {text:"leave, i feel someone might be nearby", next:"driving"},
+            {text: "lets inspect the seats", next:"seats"}
+          ]
+        },
+        openingsedan:{
+          speaker: "Rick",
+          text2: "you can't stop the inevitable",
+          text: " Huh. Nobody parks out here. could someone be in trouble nearby??",
+          choices:[
+            {text: "maybe someone needs my help , i should go and help them. ", next:"sedan"},
+            {text: "i should really just mind my own bussiness.", next:"driving"}
+          ]
+
+        },
+
+
+        reachedcabin:{
+          speaker: "Rick",
+          text2:" checking stuff is always safe isnt it",
+          text: "finally cabin sweet cabin, i dont feel anything wrong , i guess i can relax for now",
+          choices:[
+            {text: "i think i should get some fresh air", next:"window"},
+            {text: "i should really make something to eat"}
+          ]
+        },
+
+        window:{
+          speaker: "window",
+          text: "the window is open, the air is cold and comfortable, you feel relief from it as if you forgot the regrets from the past",
+          text2: "remember , wind carries more than just air",
+          choices:[
+            {text: "let the window stay open",},
+            {text: "close the window",next:"branch"}
+          ]
+        },
+
+        branch:{
+          speaker:"outside",
+
+          text:"you hear a branch break outside",
+          text2:"that doesn't sound good does it my fwiend",
+          choices:[
+            {},
+            {text: "good thing the window is closed", next:""}
+          ]
+        },
+
+        Megan1:{
+          speaker: "Megan",
+          text: "yoo Rick, good to hear you alive and well, i just wannted to check up on you",
+          choices:[
+            {},
+            {text: "next dialogue", next:"Megan2"}
+          ]
+        },
+
+        Megan2:{
+          speaker: "Megan",
+          text2:"01110010 01110101 01101110",
+          text: "i got the news that there were some misterios event in which a cabin randomly broke down...",
+          choices:[
+            {text: "don't scare me you idiot", next:"Megan3"},
+            {text: "what do you mean??", next:"Megan3"}
+          ]
+        },
+
+        Megan3:{
+          speaker: "Megan",
+          text2:"░▒▓█ ▚▞▜▛ ▓▒░░▒▓█ ▚▞▜▛ ▓▒░░▒▓█ ▚▞▜▛ ▓▒░",
+          text: "idk man, just the wood on the cabin broke under its pressure , dont worry , no casualties were found, so i wanted to contact you because you are the cabin guy",
+          choices:[
+            {text: "hopefully they had insurance or they are screwed", next:"Megan4"},
+            {text: "its probably as you said ,or just some beavers", next:"Megan4"}
+          ]
+        },
+
+        Megan4:{
+          speaker: "Megan",
+          text: "well, if you are well its fine, you know i dont leave any chances of scaring you like that, its almost my hobby",
+        choices:[
+            {
+              text: "yeah, you should beleive in karma you know", next:"Megan5"
+            },
+              {
+              text: "well, i will keep that in mind", next:"Megan5"  
+            }
+          ]
+        },
+
+        Megan5:{
+          speaker:"Megan",
+          text: "anyways , i will talk with you later , smell ya later fwiend",
+          choices:[
+            {text:"bye",next:"mist_bush"},
+            {}
+          ]
+        },
+
+        mist_bush:{
+          speaker:"outside noise",
+          text: "there is some rustling in the bush outside your house, you quickly grab your flashlight and check what is happening",
+          choices:[
+            {text:"you shout to check", next: "sho_ut"},
+            {text:"you stay silent", next: "silent"}
+          ]
+        },
+
+        silent:{
+          speaker:"outside",
+          text2:"I̷t̴ ̷k̸n̴o̷w̸s̴",
+          text:"you hearing something getting closer , and then it stops mid way, as if it knows something is nearby",
+          choices:[
+            {text:"i should let the doors stay open like an idiot", next: ""},
+            {text:"i should  close the doors now", next: ""}
+          ]
+        },
+
+        sho_ut:{
+          speaker:"outside",
+          text2:"I̷t̴ ̷k̸n̴o̷w̸s̴",
+          text:"there is only silence outside now, you hear nothing",
+          choices:[
+            {text:"i should let the doors stay open like an idiot", next: ""},
+            {text:"i should  close the doors now", next: ""}
+          ]
+        },
+
+         //these are the chapter 2 dialogues , hopefully i dont get the names mixxed up
+
+         footprint:{
+          speaker:"footprints",
+          text:"there are footprints on the porche of cabin, I should look into it",
+          choices:[
+            {text:"i should check the footprint", next: "rint"},
+            {text:"investigate the trail", next: "path_rint"}
+          ]
+         },
+
+         rint:{
+          speaker:"footprints",
+          text:"the footprints are bigger than yours , they dont look like something you have seen before ",
+          text2:"why w̷h̴y̸ W̸̛̛H̴̐̃Y̷͌̿ Ẅ̸́̇Ĥ̷͝Ÿ̴́̇?̷͌̿!̷͌̿",
+          choices:[
+            {text:"thats not something i would have liked to see the first thing in the morning", next: "path_rintt"},
+            {text:"i dont get paid enouugh for this do i...", next:"path_rint"}
+          ]
+
+         },
+
+         path_rint:{
+          speaker:"footprints",
+          text:"the path leads from porche to backwindows to the woods, it could be some animal",
+          choices:[
+            {text:"...i should go and check where this leads", next:"wud"},
+            {text:"i should really get a unpaid intern to deal with all this"}
+          ]
+         },
+
+         wud:{
+          speaker:"Rick",
+          text:"looks like a patch of grass from where something can see straight into the cabin",
+          choices:[
+            {text:"a great time to return to the cabin"},
+            {text:"this is something that can convince me to retire"}
+          ],
+         },
+
+         dale:{
+          speaker:"Dale",
+          text:"hey man, you look like a mess, what happend, you know you can tell me everything, you are like a brother to me",
+          choices:[
+            {text:"tell him everything", next:"tell"},
+            {text:"just say you had bad sleep", next:"boring"}
+          ],
+         },
+
+         tell:{
+          speaker:"dale",
+          text:"thats messed up, I got an Old trail carn in my truck, take it. mount it somewhere. if its kids you'll catch them",
+          choices:[
+            {text:"", next:""},
+            {text:"thanks dale, that will help me very much", next:""}
+          ],
+         },
+
+          boring:{
+          speaker:"dale",
+          text:"take care of yourself , i know you must be watching TV whole night again",
+          choices:[
+            {text:"", next:""},
+            {text:"i should buy some cameras for later, they will help me", next:""}
+          ],
+         },
+
+         //night 2 nowwwwwwwwwwwwwwwwww
+
+         out_1:{
+          speaker:"outside",
+          text:"you hear rustling from outside again , its more closer now, its more annoying now, this time you at least have a bat",
+          choices:[
+            {text:"stay inside and respond",next:"shout_2"},
+            {text:"go outside and confront",next:"confront"}
+          ],
+         },
+
+         shout_2:{
+          speaker:"Rick",
+          text:"Whoever's out there, you better leave!, i already call the cops on you (just a bluff), Silence, Then a stone thuds against the porch rail, Footsteps retreat, slowly. Unhurried. Not scared",
+          choices:[
+            {text:"i should lock everything and go to sleep",next:""},
+            {text:"go outside and confront",next:"confront"}
+          ],
+         },
+         
+         confront:{
+          speaker:"Rick",
+          text:" (flashlight flickers. You hear breathing behind a tree, and it isn't yours, you are starting to panic now) i should go inside now",
+          choices:[
+            {text:"i should lock everything and go to sleep",next:""},
+            {text:"",next:""}
+          ],
+         },
+      };
+
+
+
+
+
+
+
+
+    const speakerElement = document.getElementById("speaker");
+    const textElement = document.getElementById("text");
+    const text2Element = document.getElementById("text2");
+    const choiceElements = [
+      document.getElementById("choice1"),
+      document.getElementById("choice2")
+    ];
+
+
+ 
+
+let typingTimer = null;
+let currentText = "";
+let finishCallback = null;
+
+let typingTimer2 = null;
+let currentText2 = "";
+let finishCallback2 = null;
+
+function typeText(fullText, speed, onDone) {
+  clearInterval(typingTimer);
+  textElement.textContent = "";
+  currentText = fullText;
+  finishCallback = onDone;
+  let i = 0;
+  typingTimer = setInterval(function () {
+    const char = fullText[i];
+    i++;
+    textElement.textContent = fullText.slice(0, i);
+    playtype(char);
+    if (i >= fullText.length) {
+      finishTyping();
+    }
+  }, speed);
+}
+
+function typetext2(fulltext, speed, onDone) {
+  clearInterval(typingTimer2);
+  text2Element.textContent = "";
+  currentText2 = fulltext;
+  finishCallback2 = onDone;
+  let i = 0;
+  typingTimer2 = setInterval(function (){
+    i++;
+    text2Element.textContent= fulltext.slice(0,i);
+    if (i >= fulltext.length){
+      finishTyping2();
+    }
+  }, speed);
+}
+
+function finishTyping() {
+  if (typingTimer === null) return;
+  clearInterval(typingTimer);
+  typingTimer = null;
+  textElement.textContent = currentText;
+  finishCallback();
+}
+
+
+textElement.onclick = finishTyping;
+
+
+function finishTyping2() {
+  if (typingTimer2 === null) return;
+  clearInterval(typingTimer2);
+  typingTimer2 = null;
+  text2Element.textContent = currentText2;
+  finishCallback2();
+}
+
+
+
+text2Element.onclick = finishTyping2;
+
+
+function showChoices(node) {
+  choiceElements.forEach(function (element, i) {
+    const choice = node.choices[i];
+
+    if (choice) {
+      element.textContent = choice.text;
+      element.style.display = "block";
+      element.onclick = function () {
+        showNode(choice.next);
+      };
+    } else {
+      element.style.display = "none";
+      element.onclick = null;
+    }
+  });
+}
+
+function showNode(nodeName) {
+  const node = dialogue[nodeName];
+
+  if (!node) {
+    console.error('No node called "' + nodeName + '" in dialogue');
+    return;
+  }
+
+  // speaker appears instantly
+  speakerElement.textContent = node.speaker || "";
+  speakerElement.style.display = node.speaker ? "block" : "none";
+
+  // hide the choices while the text is typing
+  choiceElements.forEach(function (element) {
+    element.style.display = "none";
+    element.onclick = null;
+  });
+
+
+  typetext2(node.text2,60, function () {
+    typeText(node.text, 60, function () {
+      showChoices(node);
+    });
+  });
+  typeText(node.text, 30, function () {
+    showChoices(node);
+  });
+}
+
+
+    showNode("sho_ut");
+
+  
+    </script>
   </body>
  
   <p></p>
 
 </html>
+
