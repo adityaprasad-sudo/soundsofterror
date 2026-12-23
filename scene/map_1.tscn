@@ -1,0 +1,176 @@
+[gd_scene format=3 uid="uid://jtu8sngjbafa"]
+
+[ext_resource type="Shader" uid="uid://d4ncsmssp6iir" path="res://vhs.gdshader" id="1_svl23"]
+[ext_resource type="FontFile" uid="uid://lg2al4xsy86m" path="res://font/font.ttf" id="2_ex4iw"]
+[ext_resource type="Script" uid="uid://d2uvjdlshi8gr" path="res://scene/exitbtn.gd" id="2_r2mmv"]
+[ext_resource type="Script" uid="uid://ppqo1y1mby1j" path="res://scene/quit.gd" id="3_svl23"]
+[ext_resource type="Script" uid="uid://bm7d71jtenrkd" path="res://scene/settings.gd" id="4_hsxey"]
+[ext_resource type="PackedScene" uid="uid://d0fyikcdxqibr" path="res://assets/map1/FOREST1.glb" id="4_svl23"]
+[ext_resource type="Texture2D" uid="uid://dxu6ylqgfar8t" path="res://assets/envoiurment/hdr.exr" id="5_b8bfm"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ex4iw"]
+shader = ExtResource("1_svl23")
+shader_parameter/uDistortion = 0.18400000874
+shader_parameter/uTracking = 1.0
+shader_parameter/uChromaBleed = 0.001
+shader_parameter/uScanlines = 0.28
+shader_parameter/uNoise = 0.11
+shader_parameter/uVignette = 0.4
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b8bfm"]
+size = Vector3(0.54052734, 0.4794922, 2.3029785)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hcs7d"]
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 1.64
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_hsxey"]
+panorama = ExtResource("5_b8bfm")
+
+[sub_resource type="Sky" id="Sky_j64g3"]
+sky_material = SubResource("PanoramaSkyMaterial_hsxey")
+process_mode = 3
+
+[sub_resource type="Environment" id="Environment_r2mmv"]
+background_mode = 2
+sky = SubResource("Sky_j64g3")
+glow_enabled = true
+glow_intensity = 2.99
+glow_bloom = 0.21
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.33289698, 0.24770436, 0.16629624, 1)
+fog_light_energy = 0.72
+fog_density = 1.0
+fog_depth_curve = 0.6830204
+adjustment_saturation = 0.9
+
+[node name="Map1" type="Node3D" unique_id=1786745252]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1293289615]
+layer = 10
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=2042465523]
+material = SubResource("ShaderMaterial_ex4iw")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=925447551]
+transform = Transform3D(0.56657696, 0.29932222, -0.7677219, 0, 0.9316913, 0.36325124, 0.8240089, -0.2058098, 0.52787477, -11.673834, 8.490549, 26.559784)
+light_color = Color(0.80762523, 0.3024907, 0.14530534, 1)
+shadow_enabled = true
+
+[node name="Continue" type="Area3D" parent="." unique_id=1349512805]
+transform = Transform3D(-0.008212518, 0, -0.99996626, 0, 1, 0, 0.99996626, 0, -0.008212518, -11.260412, 2.1493247, 25.045414)
+visible = false
+
+[node name="Label3D" type="Label3D" parent="Continue" unique_id=1695763034]
+transform = Transform3D(-0.29844773, 0, 0.9544261, 0, 1, 0, -0.9544261, 0, -0.29844773, -0.5001781, 2.9474282, -3.5451937)
+modulate = Color(0.97059494, 0.97059506, 3.85046e-06, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "Continue"
+font = ExtResource("2_ex4iw")
+font_size = 94
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Continue" unique_id=1684551281]
+transform = Transform3D(0.98752767, 0, 0.15744539, 0, 1, 0, -0.15744539, 0, 0.98752767, -0.53693235, 2.9271128, -3.4972036)
+shape = SubResource("BoxShape3D_b8bfm")
+
+[node name="Quit" type="Area3D" parent="." unique_id=1697892667]
+transform = Transform3D(-0.008212518, 0, -0.99996626, 0, 1, 0, 0.99996626, 0, -0.008212518, -11.260412, 0.9220638, 25.045414)
+script = ExtResource("3_svl23")
+
+[node name="Label3D" type="Label3D" parent="Quit" unique_id=208877278]
+transform = Transform3D(-0.29844767, 0, 0.95442605, 0, 1, 0, -0.95442605, 0, -0.29844767, -0.5001793, 2.9474282, -3.5451946)
+modulate = Color(0.97059494, 0.97059506, 3.85046e-06, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "Quit"
+font = ExtResource("2_ex4iw")
+font_size = 94
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Quit" unique_id=667106431]
+transform = Transform3D(0.9875276, 0, 0.1574454, 0, 1, 0, -0.1574454, 0, 0.9875276, -0.536932, 2.9271128, -3.4972043)
+shape = SubResource("BoxShape3D_b8bfm")
+
+[node name="exitbtn" type="Area3D" parent="." unique_id=887985246 node_paths=PackedStringArray("camera", "markerinitial")]
+transform = Transform3D(-0.999865, 0, 0.016424485, 0, 1, 0, -0.016424485, 0, -0.999865, 16.55604, 4.9536743, 14.181124)
+script = ExtResource("2_r2mmv")
+camera = NodePath("../Camera3D")
+markerinitial = NodePath("../Marker3D2")
+
+[node name="Label3D" type="Label3D" parent="exitbtn" unique_id=1103807121]
+transform = Transform3D(-0.20949368, 0, 0.9778103, 0, 1, 0, -0.9778103, 0, -0.20949368, -0.5001793, 4.1158657, -3.5451946)
+modulate = Color(0.97059494, 0.97059506, 3.85046e-06, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "<"
+font = ExtResource("2_ex4iw")
+font_size = 94
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="exitbtn" unique_id=573444887]
+transform = Transform3D(0.99552107, 4.0463063e-05, 0.0945423, 0.00011866926, 0.99999857, -0.0016775181, -0.094542235, 0.0016812235, 0.99551964, -0.43452454, 4.205884, -3.4871073)
+shape = SubResource("BoxShape3D_b8bfm")
+
+[node name="Settings" type="Area3D" parent="." unique_id=1541280701 node_paths=PackedStringArray("camera", "marker")]
+transform = Transform3D(-0.008212518, 0, -0.99996626, 0, 1, 0, 0.99996626, 0, -0.008212518, -11.260412, 0.9220638, 25.045414)
+script = ExtResource("4_hsxey")
+camera = NodePath("../Camera3D")
+marker = NodePath("../Marker3D")
+
+[node name="Label3D" type="Label3D" parent="Settings" unique_id=986738165]
+transform = Transform3D(-0.29844767, 0, 0.95442605, 0, 1, 0, -0.95442605, 0, -0.29844767, -0.5001793, 3.5575566, -3.5451946)
+modulate = Color(0.97059494, 0.97059506, 3.85046e-06, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "Settings"
+font = ExtResource("2_ex4iw")
+font_size = 94
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Settings" unique_id=1384815218]
+transform = Transform3D(0.9875276, 0, 0.1574454, 0, 1, 0, -0.1574454, 0, 0.9875276, -0.536932, 3.5170822, -3.4972043)
+shape = SubResource("BoxShape3D_b8bfm")
+
+[node name="startbtn" type="Area3D" parent="." unique_id=465242013]
+transform = Transform3D(-0.008212518, 0, -0.99996626, 0, 1, 0, 0.99996626, 0, -0.008212518, -11.260412, 0.9220638, 25.045414)
+
+[node name="Label3D" type="Label3D" parent="startbtn" unique_id=923450748]
+transform = Transform3D(-0.20949368, 0, 0.9778103, 0, 1, 0, -0.9778103, 0, -0.20949368, -0.5001793, 4.1158657, -3.5451946)
+modulate = Color(0.97059494, 0.97059506, 3.85046e-06, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "Start"
+font = ExtResource("2_ex4iw")
+font_size = 94
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="startbtn" unique_id=353192957]
+transform = Transform3D(0.99552107, 4.0463063e-05, 0.0945423, 0.00011866926, 0.99999857, -0.0016775181, -0.094542235, 0.0016812235, 0.99551964, -0.43452454, 4.205884, -3.4871073)
+shape = SubResource("BoxShape3D_b8bfm")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1023178619]
+transform = Transform3D(0.98394984, 0, -0.17844543, 0, 1, 0, 0.17844543, 0, 0.98394984, -5.566277, 4.8481517, 28.542963)
+
+[node name="FOREST1" parent="." unique_id=860088971 instance=ExtResource("4_svl23")]
+transform = Transform3D(6.093235, 0, 0, 0, 6.093235, 0, 0, 0, 6.093235, -1.5726924, 0, 6.260187)
+
+[node name="windows" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33/fascia_sills_and_ridge_10" parent_id_path=PackedInt32Array(860088971, 494552764) index="2" unique_id=121114204]
+material_override = SubResource("StandardMaterial3D_hcs7d")
+
+[node name="Cylinder_064_Material_0" parent="FOREST1/Sketchfab_model_013/8487a72de1e44d0180e1c3e69ca9c229_fbx/RootNode/Cylinder_064" parent_id_path=PackedInt32Array(860088971, 1783076635) index="1" unique_id=1371634519]
+transform = Transform3D(1, 0, 0, 0, 1, 4.5474735e-13, 0, 0, 0.99999994, 0.0002593994, 0.00015258789, 0.00013256073)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=72777749]
+environment = SubResource("Environment_r2mmv")
+
+[node name="Marker3D" type="Marker3D" parent="." unique_id=876860597]
+transform = Transform3D(-0.34819603, 0, -0.9374218, 0, 1, 0, 0.9374218, 0, -0.34819603, 13.497658, 7.521219, 19.744392)
+
+[node name="Marker3D2" type="Marker3D" parent="." unique_id=2026574355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.566277, 4.8481517, 27.612625)
+
+[connection signal="input_event" from="Quit" to="Quit" method="_on_input_event"]
+[connection signal="input_event" from="exitbtn" to="exitbtn" method="_on_input_event"]
+[connection signal="input_event" from="Settings" to="Settings" method="_on_input_event"]
+
+[editable path="FOREST1"]

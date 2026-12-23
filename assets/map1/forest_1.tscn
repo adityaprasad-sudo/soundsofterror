@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://daejhb40h23cv"]
+
+[ext_resource type="PackedScene" uid="uid://d0fyikcdxqibr" path="res://assets/map1/FOREST1.glb" id="1_ja000"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yp448"]
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 7.54
+
+[node name="FOREST1" unique_id=328939462 instance=ExtResource("1_ja000")]
+
+[node name="windows" parent="Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33/fascia_sills_and_ridge_10" parent_id_path=PackedInt32Array(494552764) index="2" unique_id=121114204]
+surface_material_override/0 = SubResource("StandardMaterial3D_yp448")
