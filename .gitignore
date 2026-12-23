@@ -1,3 +1,4 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+assets/map1/FOREST1.glb
