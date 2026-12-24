@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c6i1t0xarxf7y"]
+
+[ext_resource type="PackedScene" uid="uid://cv4odct0sxfh6" path="res://assets/map1/speedbump_colourful.glb" id="1_dhq6i"]
+[ext_resource type="Texture2D" uid="uid://u4kl8tmpbyd6" path="res://assets/textures/speedbreaker/plastered_wall_05_diff_1k.jpg" id="2_81t7i"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xgwxt"]
+albedo_texture = ExtResource("2_81t7i")
+
+[node name="Sketchfab_Scene" unique_id=1277298309 instance=ExtResource("1_dhq6i")]
+
+[node name="speedbump_01a-material" parent="Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1478828606) index="0" unique_id=1686243177]
+material_override = SubResource("StandardMaterial3D_xgwxt")

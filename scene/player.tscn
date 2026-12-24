@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://dpi5ldw1skl13"]
 
 [ext_resource type="Script" uid="uid://dfd6a2bven6b6" path="res://character_body_3d.gd" id="1_4flbx"]
-[ext_resource type="Script" uid="uid://dq4yngw13ia5i" path="res://interactor.gd" id="2_1jxqw"]
+[ext_resource type="Script" uid="uid://dq4yngw13ia5i" path="res://scene/interactor.gd" id="2_1jxqw"]
 [ext_resource type="Texture2D" uid="uid://dxu6ylqgfar8t" path="res://assets/envoiurment/hdr.exr" id="2_onrkg"]
-[ext_resource type="Script" uid="uid://dhgpm0ii1271" path="res://test.gd" id="3_dw050"]
+[ext_resource type="Script" uid="uid://dhgpm0ii1271" path="res://scene/test.gd" id="3_dw050"]
 [ext_resource type="FontFile" uid="uid://lg2al4xsy86m" path="res://font/font.ttf" id="4_2hs0m"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_dw050"]

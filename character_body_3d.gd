@@ -4,7 +4,7 @@ func _ready():
 func _unhandled_input(event):
 	if event is InputEventMouseMotion:
 		rotation_degrees.y -= event.relative.x
-		rotation_degrees.x -= +event.relative.y * 0.5
+		%Camera3D.rotation_degrees.x -= event.relative.y * 0.5
 		get_node("Camera3D")
 		%Camera3D.rotation_degrees.x = clamp(%Camera3D.rotation_degrees.x,-80,80)
 	elif event.is_action_pressed("ui_cancel"):
