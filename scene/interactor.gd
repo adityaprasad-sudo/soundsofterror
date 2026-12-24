@@ -19,5 +19,3 @@ func _unhandled_input(event: InputEvent) -> void:
 		print("laser hit", hit_object.name)
 		if hit_object != null and hit_object.has_method("interact"):
 			hit_object.interact()
-	else:
-		print("nothing")

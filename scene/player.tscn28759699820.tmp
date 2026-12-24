@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://dpi5ldw1skl13"]
+
+[ext_resource type="Script" uid="uid://dfd6a2bven6b6" path="res://character_body_3d.gd" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://dq4yngw13ia5i" path="res://interactor.gd" id="2_1jxqw"]
+[ext_resource type="Texture2D" uid="uid://dxu6ylqgfar8t" path="res://assets/envoiurment/hdr.exr" id="2_onrkg"]
+[ext_resource type="Script" uid="uid://dhgpm0ii1271" path="res://test.gd" id="3_dw050"]
+[ext_resource type="FontFile" uid="uid://lg2al4xsy86m" path="res://font/font.ttf" id="4_2hs0m"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dw050"]
+size = Vector3(1, 0.99560547, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dw050"]
+lightmap_size_hint = Vector2i(14, 21)
+add_uv2 = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_i3pqv"]
+size = Vector3(0.01, 0.01, 0.01)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ut0ko"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_fbu06"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_onrkg"]
+size = Vector3(0.16210938, 0.19726563, 0.2208252)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4flbx"]
+size = Vector3(20, 1, 20)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4flbx"]
+size = Vector3(20, 1, 20)
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_i3pqv"]
+panorama = ExtResource("2_onrkg")
+
+[sub_resource type="Sky" id="Sky_j64g3"]
+sky_material = SubResource("PanoramaSkyMaterial_i3pqv")
+process_mode = 3
+
+[sub_resource type="Environment" id="Environment_hqtel"]
+background_mode = 2
+sky = SubResource("Sky_j64g3")
+glow_enabled = true
+glow_intensity = 2.99
+glow_bloom = 0.21
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.33289698, 0.24770436, 0.16629624, 1)
+fog_light_energy = 0.72
+fog_density = 1.0
+fog_depth_curve = 0.6830204
+adjustment_saturation = 0.9
+
+[node name="player" type="Node3D" unique_id=811605243]
+
+[node name="RigidBody3D2" type="RigidBody3D" parent="." unique_id=1609894203 node_paths=PackedStringArray("prompt_label2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.1676536, 0.02930379, -2.0568051)
+collision_layer = 6
+collision_mask = 6
+input_capture_on_drag = true
+script = ExtResource("3_dw050")
+prompt_label2 = NodePath("../CanvasLayer/box dialogue")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D2" unique_id=1288007550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033744335, 0.23008347, 0.04139185)
+shape = SubResource("BoxShape3D_dw050")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D2/CollisionShape3D" unique_id=43424436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010322571, -0.013975143, 0.0019841194)
+mesh = SubResource("BoxMesh_dw050")
+
+[node name="Rick" type="CharacterBody3D" parent="." unique_id=2022746485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.789563, 0)
+script = ExtResource("1_4flbx")
+
+[node name="Camera3D" type="Camera3D" parent="Rick" unique_id=1801436204]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 0.99727607, -0.073759414, 0, 0.073759414, 0.99727607, 0, 1.4030803, -0.35718393)
+fov = 84.63768
+
+[node name="RayCast3D" type="RayCast3D" parent="Rick/Camera3D" unique_id=1011081805 node_paths=PackedStringArray("prompt_label")]
+transform = Transform3D(1, 0, 0, 0, -4.4703484e-08, -1, 0, 1, -4.4703484e-08, 0, -0.021247149, -0.28727692)
+target_position = Vector3(0, -3, 0)
+collision_mask = 63
+debug_shape_custom_color = Color(0, 0, 1, 1)
+script = ExtResource("2_1jxqw")
+prompt_label = NodePath("../../../CanvasLayer/Label")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Rick/Camera3D" unique_id=740551788]
+transform = Transform3D(1, 0, 0, 0, 0.99727607, 0.073759414, 0, -0.073759414, 0.99727607, 0, -0.037116528, -0.42221212)
+mesh = SubResource("BoxMesh_i3pqv")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Rick" unique_id=400967389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_ut0ko")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Rick/CollisionShape3D" unique_id=1734697961]
+mesh = SubResource("CapsuleMesh_fbu06")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Rick/CollisionShape3D" unique_id=1592074205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005490124, 0.40581644, -0.46393996)
+mesh = SubResource("BoxMesh_onrkg")
+
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=684121078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.98912996, 0)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RigidBody3D" unique_id=938810593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22786033, 0)
+shape = SubResource("BoxShape3D_4flbx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D/CollisionShape3D2" unique_id=893900847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.036073565, 0)
+mesh = SubResource("BoxMesh_4flbx")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=119097510]
+environment = SubResource("Environment_hqtel")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=75081548]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=585412123]
+anchors_preset = -1
+anchor_right = 0.048
+anchor_bottom = 0.035
+offset_left = 517.0
+offset_top = 216.0
+offset_right = 653.704
+offset_bottom = 329.32
+size_flags_horizontal = 4
+text = "Press E"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="box dialogue" type="Label" parent="CanvasLayer" unique_id=1720747766]
+offset_left = 660.0
+offset_top = 458.0
+offset_right = 1145.0
+offset_bottom = 562.0
+theme_override_colors/font_color = Color(1, 0.9323182, 0, 1)
+theme_override_fonts/font = ExtResource("4_2hs0m")
+text = "i am the great box , i am more powerfull than you , hahahahaha
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 35
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=469610202]
+transform = Transform3D(1, 0, 0, 0, 0.12100849, 0.99265146, 0, -0.99265146, 0.12100849, 4.9073524, 4.3113937, -1.8765383)
+spot_range = 4.575506
+spot_angle = 27.311594

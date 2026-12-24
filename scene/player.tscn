@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://dq4yngw13ia5i" path="res://interactor.gd" id="2_1jxqw"]
 [ext_resource type="Texture2D" uid="uid://dxu6ylqgfar8t" path="res://assets/envoiurment/hdr.exr" id="2_onrkg"]
 [ext_resource type="Script" uid="uid://dhgpm0ii1271" path="res://test.gd" id="3_dw050"]
+[ext_resource type="FontFile" uid="uid://lg2al4xsy86m" path="res://font/font.ttf" id="4_2hs0m"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_dw050"]
 size = Vector3(1, 0.99560547, 1)
@@ -51,12 +52,13 @@ adjustment_saturation = 0.9
 
 [node name="player" type="Node3D" unique_id=811605243]
 
-[node name="RigidBody3D2" type="RigidBody3D" parent="." unique_id=1609894203]
+[node name="RigidBody3D2" type="RigidBody3D" parent="." unique_id=1609894203 node_paths=PackedStringArray("prompt_label2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.1676536, 0.02930379, -2.0568051)
 collision_layer = 6
 collision_mask = 6
 input_capture_on_drag = true
 script = ExtResource("3_dw050")
+prompt_label2 = NodePath("../CanvasLayer/box dialogue")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D2" unique_id=1288007550]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033744335, 0.23008347, 0.04139185)
@@ -126,6 +128,20 @@ size_flags_horizontal = 4
 text = "Press E"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="box dialogue" type="Label" parent="CanvasLayer" unique_id=1720747766]
+offset_left = 660.0
+offset_top = 458.0
+offset_right = 1145.0
+offset_bottom = 562.0
+theme_override_colors/font_color = Color(1, 0.9323182, 0, 1)
+theme_override_fonts/font = ExtResource("4_2hs0m")
+text = "i am the great box , i am more powerfull than you , hahahahaha
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 35
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=469610202]
 transform = Transform3D(1, 0, 0, 0, 0.12100849, 0.99265146, 0, -0.99265146, 0.12100849, 4.9073524, 4.3113937, -1.8765383)
