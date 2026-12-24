@@ -1,0 +1,23 @@
+extends RayCast3D
+
+
+
+@export var prompt_label: Label
+func _physics_process(_delta):
+
+	if prompt_label:
+		prompt_label.visible = false
+	if is_colliding():
+		var hit_object = get_collider()
+		if hit_object != null and hit_object.has_method("interact"):
+			if prompt_label:
+				prompt_label.visible = true
+			
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("interact") and is_colliding():
+		var hit_object = get_collider()
+		print("laser hit", hit_object.name)
+		if hit_object != null and hit_object.has_method("interact"):
+			hit_object.interact()
+	else:
+		print("nothing")
