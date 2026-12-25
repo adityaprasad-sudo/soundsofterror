@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cmlvp7bxj6u5k"]
+
+[ext_resource type="PackedScene" uid="uid://b78fps4r20yf8" path="res://assets/map1/FORESTmore.glb" id="1_e2knd"]
+
+[node name="FORESTmore" unique_id=1321013261 instance=ExtResource("1_e2knd")]

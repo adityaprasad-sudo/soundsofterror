@@ -12,7 +12,7 @@ func _unhandled_input(event):
 
 func _physics_process(delta):
 	const speed = 7.0
-	var input_direction_2D = Input.get_vector ("ui_left", "ui_right", "ui_up", "ui_down")
+	var input_direction_2D = Input.get_vector ("moveleft", "moveright", "moveup", "movedown")
 	var input_direction_3D = Vector3(input_direction_2D.x, 0.0, input_direction_2D.y)
 	var direction = transform.basis * input_direction_3D
 	velocity.y -= 20.0 * delta
