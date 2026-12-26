@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://bc82pa8g8sv4s"
-path="res://.godot/imported/door.ogg-4f14532f974b01db468535642976c59f.oggvorbisstr"
+path="res://.godot/imported/door.ogg-4380f0326d9dd778ea6ea57e7ba0c5c4.oggvorbisstr"
 
 [deps]
 
-source_file="res://door.ogg"
-dest_files=["res://.godot/imported/door.ogg-4f14532f974b01db468535642976c59f.oggvorbisstr"]
+source_file="res://scene/chapters/door.ogg"
+dest_files=["res://.godot/imported/door.ogg-4380f0326d9dd778ea6ea57e7ba0c5c4.oggvorbisstr"]
 
 [params]
 
