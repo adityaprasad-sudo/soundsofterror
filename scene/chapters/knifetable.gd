@@ -1,4 +1,4 @@
-extends RigidBody3D
+extends StaticBody3D
 
 @export var prompt_label2: Label
 @export var pickknife = Node3D
