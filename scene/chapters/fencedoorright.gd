@@ -1,16 +1,13 @@
-extends RigidBody3D
+extends Node3D
 
-#@export var prompt_label2: Label
-var click2 = 0
-#func _ready() -> void:
-#	if prompt_label2:
-#		prompt_label2.visible = false
-#	prompt_label2.visible_ratio = 0.0
+@export var anime: AnimationPlayer
+var click = 0
 func interact() :
 	print("you pressed")
-	click2 +=1
-	if click2 % 2 != 0:
-		rotation_degrees.y += 110.0
-	
-	if click2 % 2 == 0:
-		rotation_degrees.y -= 110.0
+	click +=1
+	if click % 2 != 0:
+		anime.play("open2")
+
+		
+	if click % 2 == 0:
+		anime.play_backwards("open2")

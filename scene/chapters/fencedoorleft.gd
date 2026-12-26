@@ -1,6 +1,6 @@
 extends Node3D
-
-#@export var prompt_label2: Label
+@export var anime: AnimationPlayer
+@export var dooropen : AudioStreamPlayer
 var click = 0
 #func _ready() -> void:
 #	if prompt_label2:
@@ -10,10 +10,11 @@ func interact() :
 	print("you pressed")
 	click +=1
 	if click % 2 != 0:
-		rotation_degrees.y -= 80.0
+		anime.play("open")
+		dooropen.play()
 		
 	if click % 2 == 0:
-		rotation_degrees.y += 80.0
+		anime.play_backwards("open")
 		
 
 	
