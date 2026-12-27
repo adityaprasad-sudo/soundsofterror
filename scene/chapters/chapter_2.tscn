@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://cc6gwmwmo0m5x"]
 
 [ext_resource type="Texture2D" uid="uid://y3pqlf7n3mxs" path="res://assets/map1/FORESTmore_Image_0_6.webp" id="1_gdepy"]
-[ext_resource type="Script" uid="uid://clely36771gxr" path="res://scene/chapters/collision_maker.gd" id="1_uy5qc"]
+[ext_resource type="Script" uid="uid://fokieelttslw" path="res://scene/chapters/collision_maker.gd" id="1_uy5qc"]
 [ext_resource type="Texture2D" uid="uid://bu1xq6bwhtgah" path="res://assets/map1/FORESTmore_Image_1.webp" id="2_0crox"]
 [ext_resource type="Texture2D" uid="uid://cdngbk0wrnlj2" path="res://assets/map1/FORESTmore_Image_0_8.webp" id="3_a5aop"]
 [ext_resource type="Texture2D" uid="uid://cnsx0uxbn5ljg" path="res://assets/map1/FORESTmore_Image_1_7.webp" id="4_uy5qc"]
@@ -18,10 +18,10 @@
 [ext_resource type="Texture2D" uid="uid://bf7tws38drfwd" path="res://assets/map1/FORESTmore_Image_7.webp" id="15_1h4ve"]
 [ext_resource type="Texture2D" uid="uid://5dqg56hd3a4p" path="res://assets/map1/FORESTmore_Image_8.webp" id="16_dol47"]
 [ext_resource type="Texture2D" uid="uid://dkxhxlgwplwv3" path="res://assets/map1/FORESTmore_Image_15.webp" id="17_63cm6"]
-[ext_resource type="Script" uid="uid://sw21gokndkbm" path="res://scene/chapters/open.gd" id="18_2q2vg"]
+[ext_resource type="Script" uid="uid://cgv6tt5fn2x2" path="res://scene/chapters/open.gd" id="18_2q2vg"]
 [ext_resource type="Texture2D" uid="uid://jxivw6xyjfdj" path="res://assets/map1/FORESTmore_Image_16.webp" id="18_ugfyi"]
 [ext_resource type="Texture2D" uid="uid://bmjnjoth6dvb3" path="res://assets/map1/FORESTmore_Image_17.webp" id="19_f30uj"]
-[ext_resource type="Script" uid="uid://b4stm8fwio74w" path="res://scene/chapters/fencedoorleft.gd" id="19_mn2o7"]
+[ext_resource type="Script" uid="uid://d3s6s41omitva" path="res://scene/chapters/fencedoorleft.gd" id="19_mn2o7"]
 [ext_resource type="Texture2D" uid="uid://cycrnwn3528e0" path="res://assets/map1/FORESTmore_Image_12.webp" id="20_kpdiv"]
 [ext_resource type="Texture2D" uid="uid://b5n0n5yb1il6h" path="res://assets/map1/FORESTmore_Image_13.webp" id="21_l5jtb"]
 [ext_resource type="Texture2D" uid="uid://dij4blr6e7eew" path="res://assets/map1/FORESTmore_Image_14.webp" id="22_tcdkc"]
@@ -63,6 +63,7 @@
 [ext_resource type="Texture2D" uid="uid://by3hqafpkvyme" path="res://assets/map1/FORESTmore_Image_0_67.webp" id="58_16k66"]
 [ext_resource type="Texture2D" uid="uid://4bpufophx1k3" path="res://assets/map1/FORESTmore_Image_1_66.webp" id="59_xvctj"]
 [ext_resource type="Texture2D" uid="uid://ctwrt5he0jd4n" path="res://assets/map1/FORESTmore_Image_2_65.webp" id="60_ge6nt"]
+[ext_resource type="Texture2D" uid="uid://ctrirk2ubolcl" path="res://assets/map1/FORESTmore_Image_0_17.webp" id="60_kpdiv"]
 [ext_resource type="Texture2D" uid="uid://cvninptvyhj5y" path="res://assets/map1/FORESTmore_Image_0_69.webp" id="61_440k8"]
 [ext_resource type="Script" uid="uid://bnleo71p5t3kg" path="res://scene/chapters/bed.gd" id="62_l5jtb"]
 [ext_resource type="Texture2D" uid="uid://dq1b2iajy6yhr" path="res://assets/map1/FORESTmore_Image_1_68.webp" id="62_rf2qo"]
@@ -78,34 +79,32 @@
 [ext_resource type="Script" uid="uid://dn8l2oj0tnsee" path="res://scene/chapters/trash.gd" id="71_kpdiv"]
 [ext_resource type="Texture2D" uid="uid://cgjm823fmp33q" path="res://assets/map1/FORESTmore_Image_1_79.webp" id="72_v5awf"]
 [ext_resource type="Texture2D" uid="uid://wjjdj6xy8qaq" path="res://assets/map1/FORESTmore_Image_2_78.webp" id="73_4fv7u"]
-[ext_resource type="Script" uid="uid://dbs02fhtdmfk3" path="res://scene/chapters/boxes.gd" id="73_63cm6"]
+[ext_resource type="Script" uid="uid://drp50uoir646g" path="res://scene/chapters/boxes.gd" id="73_63cm6"]
 [ext_resource type="Texture2D" uid="uid://ckda02o8bvkhg" path="res://assets/map1/FORESTmore_Image_0_81.webp" id="74_oqemf"]
 [ext_resource type="Texture2D" uid="uid://bsfg7obtvmtlb" path="res://assets/map1/FORESTmore_bq_Rock_Basalt_Photoscan_A_Diffuse.jpg" id="75_008qj"]
-[ext_resource type="Script" uid="uid://cd04fw3uvgnta" path="res://scene/chapters/flowerpot.gd" id="75_dol47"]
-[ext_resource type="Script" uid="uid://c2jfs3nrowdog" path="res://scene/chapters/chair.gd" id="76_1h4ve"]
+[ext_resource type="Script" uid="uid://g678p1mb3ns0" path="res://scene/chapters/flowerpot.gd" id="75_dol47"]
+[ext_resource type="Script" uid="uid://ry2ika71j4p8" path="res://scene/chapters/chair.gd" id="76_1h4ve"]
 [ext_resource type="Texture2D" uid="uid://c7gwm8c2uawkg" path="res://assets/map1/FORESTmore_bq_Rock_Basalt_Photoscan_A_Normal.jpg" id="76_nf0ut"]
 [ext_resource type="Texture2D" uid="uid://dqm57fg5jlnvh" path="res://assets/map1/FORESTmore_Image_0.png" id="77_degj3"]
 [ext_resource type="PackedScene" uid="uid://cv4odct0sxfh6" path="res://assets/map1/speedbump_colourful.glb" id="78_se0xe"]
 [ext_resource type="Texture2D" uid="uid://u4kl8tmpbyd6" path="res://assets/textures/speedbreaker/plastered_wall_05_diff_1k.jpg" id="79_1kuas"]
-[ext_resource type="Script" uid="uid://cccgrrb7l2rwe" path="res://scene/chapters/toolbox.gd" id="79_6fnnj"]
+[ext_resource type="Script" uid="uid://d3hiu817td25a" path="res://scene/chapters/toolbox.gd" id="79_6fnnj"]
 [ext_resource type="Texture2D" uid="uid://dgh8nnbv021pt" path="res://assets/map1/FORESTmore_bq_Grass_Diffuse.jpg" id="80_pm6pu"]
 [ext_resource type="Texture2D" uid="uid://cdpdr253hyhk2" path="res://assets/map1/FORESTmore_bq_Grass_Normal.jpg" id="81_g3oux"]
-[ext_resource type="Script" uid="uid://dn2rwjjdymnmk" path="res://scene/chapters/knifetable.gd" id="82_kh3c6"]
+[ext_resource type="Script" uid="uid://b2ay6e1sw0l28" path="res://scene/chapters/knifetable.gd" id="82_kh3c6"]
 [ext_resource type="PackedScene" uid="uid://c6i1t0xarxf7y" path="res://scene/assets/sketchfab_scene.tscn" id="82_lbdly"]
 [ext_resource type="PackedScene" uid="uid://c073p3jqy8op0" path="res://assets/treelog/log.glb" id="83_5hkfr"]
 [ext_resource type="PackedScene" uid="uid://dbic31j37qgh" path="res://assets/treelog/fence_wood.glb" id="84_lgcav"]
-[ext_resource type="Script" uid="uid://ctkevyvbyehx4" path="res://scene/chapters/doorupperbalcony.gd" id="85_4hhvk"]
+[ext_resource type="Script" uid="uid://2yohmjvhctkb" path="res://scene/chapters/doorupperbalcony.gd" id="85_4hhvk"]
 [ext_resource type="PackedScene" uid="uid://cyrkqenpdwqne" path="res://assets/vehicles/1994_lexus_ls400_ucf10.glb" id="85_k06cv"]
-[ext_resource type="Script" uid="uid://dfd6a2bven6b6" path="res://character_body_3d.gd" id="86_0crox"]
-[ext_resource type="Script" uid="uid://byc8a1c1h4f4j" path="res://assets/treelog/log.gd" id="86_dclq7"]
-[ext_resource type="Script" uid="uid://c1uoni8p815v0" path="res://scene/chapters/livingroomdoor.gd" id="86_kh3c6"]
-[ext_resource type="Script" uid="uid://bm2rehsuvu6k5" path="res://scene/chapters/frontdoor.gd" id="87_6fnnj"]
-[ext_resource type="Script" uid="uid://dq4yngw13ia5i" path="res://interactor.gd" id="87_a5aop"]
+[ext_resource type="Script" uid="uid://ksg1l82dt6ju" path="res://scene/chapters/livingroomdoor.gd" id="86_kh3c6"]
+[ext_resource type="Script" uid="uid://vh0shpqf4f8s" path="res://scene/chapters/frontdoor.gd" id="87_6fnnj"]
+[ext_resource type="Script" uid="uid://dq4yngw13ia5i" path="res://scene/interactor.gd" id="87_a5aop"]
 [ext_resource type="Texture2D" uid="uid://dxu6ylqgfar8t" path="res://assets/envoiurment/hdr.exr" id="88_uy5qc"]
-[ext_resource type="Script" uid="uid://v0jx1pjat5ve" path="res://scene/chapters/fencedoorright.gd" id="88_xcgy1"]
+[ext_resource type="Script" uid="uid://dadqn2tsugbmy" path="res://scene/chapters/fencedoorright.gd" id="88_xcgy1"]
 [ext_resource type="FontFile" uid="uid://lg2al4xsy86m" path="res://font/font.ttf" id="89_2q2vg"]
-[ext_resource type="AudioStream" path="res://font/door.ogg" id="99_f30uj"]
-[ext_resource type="Script" uid="uid://cha6rw36cgcdb" path="res://scene/chapters/hide.gd" id="99_ugfyi"]
+[ext_resource type="Script" uid="uid://cm8pi5dq4wg48" path="res://scene/chapters/hide.gd" id="99_ugfyi"]
+[ext_resource type="PackedScene" uid="uid://cc1m2a1obsyn4" path="res://addons/fpp/addons/fpc/character.tscn" id="101_kpdiv"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f387f"]
 resource_name = "model-rc_u1_v1.001"
@@ -2032,6 +2031,49 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_upviw")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l5jtb"]
+albedo_texture = ExtResource("60_kpdiv")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tcdkc"]
+resource_name = "speedbump_01a"
+cull_mode = 2
+albedo_color = Color(0.8209799, 0.8209799, 0.8209799, 1)
+roughness = 0.0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_orsoq"]
+_surfaces = [{
+"aabb": AABB(-300, -27.20099, -4.619311, 599.99854, 54.401268, 16.60959),
+"format": 34896613377,
+"index_count": 120,
+"index_data": PackedByteArray("CwARAAoACgARABIACwATABEAEwALAAUAAQATAAUADgARABMAEQAOABIACgASABQADgAUABIACQAKABQAEAAJABQAFAAOABAACQAQAAgAEAAHAAgABwAQABUADgAVABAAFQAGAAcAFgAOABMAEwABABYAFQAOABcADgAWABcABgAVAA8AFwAPABUAGAAGAA8ABgAYAAAAGAADAAAADwAZABgAGAAZAAMADwAXAA0AFgANABcAGQAPAA0ADQAWAAwADAAZAA0AAQAMABYADAABAAIAGQAMABoAAgAaAAwAGgADABkAGgACAAQAGgAEAAMA"),
+"lods": [13.641188, PackedByteArray("DAABAAIABQABAAwAAgADAAwAAwACAAQADAADAA0ADAAOAAUADgAMAA0AAwAPAA0ADwAOAA0ADwADAAAAAAAGAA8ADwAGAAcADgAKAAUACwAFAAoADgAJAAoADgAPABAACQAOABAABwAQAA8ACQAQAAgAEAAHAAgA"), 103.48184, PackedByteArray("AAABAAIAAwACAAQAAgADAAAABQABAAAAAAAGAAcABwAIAAAABQAAAAgACQAFAAgABQAJAAoACwAFAAoA")],
+"name": "speedbump_01a",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 27,
+"vertex_data": PackedByteArray("Yf4rDQAAAAD/f///NwkAAMT6/v8AAAAA////fwAAAABh/tPyAAAAADoF//8AAAAAxPoAAAAAAAD/fwAANwkAADoFAAAAAAAAnAEsDQAAAAAAAP9/AAAAAJwB0vIAAAAAxProxjOwAADE+v9/x/YAADoF/3/H9gAAxPoWOTOwAAA6BRY5M7AAAJwB7MGxegAAnAH/fxCqAAA6BejGM7AAAJwBEj6xegAA/38WOWu5AAD/f+jGa7kAAP9//3///wAAYf4SPrh6AABh/v9/GKoAAGH+7MG4egAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_sw1hc"]
+resource_name = "Sketchfab_Scene_speedbump_01a-material"
+_surfaces = [{
+"aabb": AABB(-300, -27.20099, -4.619311, 599.99854, 54.401268, 16.60959),
+"attribute_data": PackedByteArray("JPzphpS+/v9i+v7///89wCT8bfnFgv//YvpXgJS+V4DFgleAA4Hphhp+PcADgW35Yvqk32L6PcDFgj3AYvrWoMWC1qADgW7dA4E9wMWCpN8DgQujlL7WoJS+pN+Uvj3AJPwLoyT8PcAk/G7d"),
+"format": 34896613399,
+"index_count": 120,
+"index_data": PackedByteArray("CwARAAoACgARABIACwATABEAEwALAAUAAQATAAUADgARABMAEQAOABIACgASABQADgAUABIACQAKABQAEAAJABQAFAAOABAACQAQAAgAEAAHAAgABwAQABUADgAVABAAFQAGAAcAFgAOABMAEwABABYAFQAOABcADgAWABcABgAVAA8AFwAPABUAGAAGAA8ABgAYAAAAGAADAAAADwAZABgAGAAZAAMADwAXAA0AFgANABcAGQAPAA0ADQAWAAwADAAZAA0AAQAMABYADAABAAIAGQAMABoAAgAaAAwAGgADABkAGgACAAQAGgAEAAMA"),
+"lods": [13.641188, PackedByteArray("DAABAAIABQABAAwAAgADAAwAAwACAAQADAADAA0ADAAOAAUADgAMAA0AAwAPAA0ADwAOAA0ADwADAAAAAAAGAA8ADwAGAAcADgAKAAUACwAFAAoADgAJAAoADgAPABAACQAOABAABwAQAA8ACQAQAAgAEAAHAAgA"), 103.48184, PackedByteArray("AAABAAIAAwACAAQAAgADAAAABQABAAAAAAAGAAcABwAIAAAABQAAAAgACQAFAAgABQAJAAoACwAFAAoA")],
+"material": SubResource("StandardMaterial3D_tcdkc"),
+"name": "speedbump_01a",
+"primitive": 3,
+"uv_scale": Vector4(2.044084, 1.9947329, 0, 0),
+"vertex_count": 27,
+"vertex_data": PackedByteArray("Yf4rDQAAY1//f///Nwk0YcT6/v8AAPdh////fwAArUth/tPyAABeXzoF//8AAPFgxPoAAAAA9WH/fwAANwk0YToFAAAAAPFgnAEsDQAAOlwAAP9/AACrS5wB0vIAADZcxProxjOwtmnE+v9/x/aedToF/3/H9lp2xPoWOTOwtmk6BRY5M7AYapwB7MGxenNanAH/fxCqVl06BejGM7AYapwBEj6xenRa/38WOWu5mWr/f+jGa7mZav9//3////5/Yf4SPrh6HFth/v9/GKopXmH+7MG4ehtbfEaKR////38m6W5u3X8OAJTHTzmH8VuTYhH1aAUAEoBcE3aOwTp0x/B/3P9luLq69dWvXf9/AAD/f///UCL2VfUmup8oofrW/3///0Pg9KYHV7zeAAD/f////3//f///ply5Kv9/AADGqjsj")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_orsoq")
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_ws5aa"]
 size = Vector3(0.21333313, 0.12878418, 0.46022034)
 
@@ -3902,7 +3944,7 @@ shadow_mesh = SubResource("ArrayMesh_pwlcf")
 size = Vector3(1.7504578, 0.60961914, 0.71017456)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_l5jtb"]
-size = Vector3(1.3535767, 0.44699097, 0.50335693)
+size = Vector3(1.4636383, 0.4811859, 0.6482849)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_xcgy1"]
 size = Vector3(0.3287964, 9.372131, 1.9384766)
@@ -4469,16 +4511,6 @@ _data = {
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_isoxm"]
 size = Vector3(1.2503662, 1, 1.2529297)
-
-[sub_resource type="BoxMesh" id="BoxMesh_uy5qc"]
-size = Vector3(0.01, 0.01, 0.01)
-
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2q2vg"]
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_dclq7"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_mn2o7"]
-size = Vector3(0.16210938, 0.19726563, 0.2208252)
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_dclq7"]
 panorama = ExtResource("88_uy5qc")
@@ -10752,17 +10784,17 @@ mesh = SubResource("ArrayMesh_7edvv")
 [node name="intersection" parent="FORESTmore" unique_id=1833913524 instance=ExtResource("78_se0xe")]
 transform = Transform3D(0.21001115, 0, 0.34307176, 0, 1, 0, -0.10898716, 0, 0.6610769, 0.2375642, -0.027486473, 22.840275)
 
-[node name="speedbump_01a-material" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 825077993) index="0" unique_id=130227198]
+[node name="speedbump_01a-material" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1478828606) index="0" unique_id=1686243177]
 material_override = SubResource("StandardMaterial3D_bwobm")
 surface_material_override/0 = SubResource("StandardMaterial3D_f1sxd")
 
-[node name="speedbump_01a-material2" type="MeshInstance3D" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 825077993) index="1" unique_id=1515664216]
+[node name="speedbump_01a-material2" type="MeshInstance3D" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1478828606) index="1" unique_id=1515664216]
 transform = Transform3D(0.9877663, 0.1559428, -3.4626257e-17, -0.15594232, 0.98776656, 2.716342e-18, 3.462615e-17, 2.716395e-18, 1, -133.27441, -188.54517, -4.747493)
 material_override = SubResource("StandardMaterial3D_bwobm")
 mesh = SubResource("ArrayMesh_iwf4h")
 surface_material_override/0 = SubResource("StandardMaterial3D_f1sxd")
 
-[node name="speedbump_01a-material3" type="MeshInstance3D" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 825077993) index="2" unique_id=931301589]
+[node name="speedbump_01a-material3" type="MeshInstance3D" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1478828606) index="2" unique_id=931301589]
 transform = Transform3D(0.9877663, 0.15594292, -3.462631e-17, -0.15594232, 0.9877667, 2.7162758e-18, 3.462615e-17, 2.7164214e-18, 1, -122.03467, -193.58789, -9.834502)
 material_override = SubResource("StandardMaterial3D_bwobm")
 mesh = SubResource("ArrayMesh_iwf4h")
@@ -12742,12 +12774,13 @@ mesh = SubResource("ArrayMesh_hp7lo")
 transform = Transform3D(0.0069999998, 0, 0, 0, -3.059797e-10, -0.0069999998, 0, 0.0069999998, -3.059797e-10, 7.170822, -1.5623682, -6.8309813)
 
 [node name="Sketchfab_Scene2" parent="FORESTmore/parkingstuff" unique_id=1277298309 instance=ExtResource("82_lbdly")]
-transform = Transform3D(-30.548105, 0, -146.11827, 90.32763, -6.2444838e-06, -49.416073, -3.948346e-06, -142.85713, 2.1600451e-06, -505.1103, 58.124207, -228.87123)
+transform = Transform3D(-30.548105, 0, -146.11827, 90.32763, -6.244483e-06, -49.416073, -3.948346e-06, -142.85713, 2.1600451e-06, -516.5432, 87.83838, -228.87123)
 
 [node name="Sketchfab_Scene3" parent="FORESTmore/parkingstuff" unique_id=1888664723 instance=ExtResource("83_5hkfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 53.57434)
 
 [node name="Sketchfab_Scene4" parent="FORESTmore/parkingstuff" unique_id=548522241 instance=ExtResource("83_5hkfr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.05536, 364.17786, -1.5258789e-05)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.05536, 364.17786, 56.005768)
 
 [node name="Sketchfab_Scene6" parent="FORESTmore/parkingstuff" unique_id=735065545 instance=ExtResource("83_5hkfr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -104.88751, 799.301, 108.96246)
@@ -12756,17 +12789,61 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -104.88751, 799.301, 108.9624
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -479.05347, 979.9349, 108.96246)
 
 [node name="Sketchfab_Scene5" parent="FORESTmore/parkingstuff" unique_id=1391728869 instance=ExtResource("83_5hkfr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -421.25067, -153.3341, 0)
-script = ExtResource("86_dclq7")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -421.2506, -153.3341, 47.396454)
 
 [node name="Sketchfab_Scene7" parent="FORESTmore/parkingstuff" unique_id=157845401 instance=ExtResource("84_lgcav")]
-transform = Transform3D(58.591793, 0, 66.422134, -66.422134, -3.8715802e-06, 58.591793, 2.9034036e-06, -88.571434, -2.5611287e-06, -370.59363, -140.21106, -223.19548)
+transform = Transform3D(58.591793, 0, 66.422134, -66.422134, -3.87158e-06, 58.591793, 2.9034034e-06, -88.571434, -2.5611284e-06, -370.59363, -140.21106, -169.61174)
 
 [node name="Sketchfab_Scene8" parent="FORESTmore/parkingstuff" unique_id=1263775091 instance=ExtResource("84_lgcav")]
-transform = Transform3D(67.2215, 0, -57.67295, 57.67295, -3.8715802e-06, 67.2215, -2.5209647e-06, -88.571434, -2.938345e-06, -5.6240845, 28.376099, -221.86911)
+transform = Transform3D(67.2215, 0, -57.67295, 57.67295, -3.8715793e-06, 67.2215, -2.5209642e-06, -88.571434, -2.9383446e-06, -5.6240845, 28.376099, -164.52014)
 
 [node name="Sketchfab_Scene10" parent="FORESTmore/parkingstuff" unique_id=430665658 instance=ExtResource("82_lbdly")]
-transform = Transform3D(-20.304066, -2.5376527e-13, -171.57925, 44.401115, -6.2444815e-06, -78.46099, -1.9408342e-06, -142.85712, 3.429639e-06, -662.94055, 486.90714, -227.58093)
+transform = Transform3D(-20.304066, -2.5376527e-13, -171.57925, 44.401115, -6.2444815e-06, -78.46099, -1.9408342e-06, -142.85712, 3.429639e-06, -655.2844, 486.90714, -230.2196)
+
+[node name="Sketchfab_Scene11" type="Node3D" parent="FORESTmore/parkingstuff" unique_id=29249171]
+transform = Transform3D(-43.744663, -9.833405e-13, -83.78664, 21.682232, -6.244481e-06, -169.04253, -9.477601e-07, -142.85712, 7.3890824e-06, -386.64545, 444.2873, -236.46771)
+
+[node name="Sketchfab_model" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11" unique_id=1334446194]
+transform = Transform3D(1, 0, 0, 0, 2.220446e-16, 1, 0, -1, 2.220446e-16, 0, 0, 0)
+
+[node name="Collada visual scene group" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model" unique_id=1321148062]
+
+[node name="EnvironmentAmbientLight_001" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group" unique_id=1332079630]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, 0, 0)
+
+[node name="EnvironmentAmbientLight_0012" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group/EnvironmentAmbientLight_001" unique_id=72457386]
+
+[node name="barrier_01a" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group" unique_id=1478828606]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, 0, 0)
+
+[node name="speedbump_01a-material" type="MeshInstance3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group/barrier_01a" unique_id=533968216]
+material_override = SubResource("StandardMaterial3D_l5jtb")
+mesh = SubResource("ArrayMesh_sw1hc")
+
+[node name="EnvironmentAmbientLight" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group" unique_id=1731300362]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, 0, 0)
+
+[node name="EnvironmentAmbientLight2" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group/EnvironmentAmbientLight" unique_id=542798629]
+
+[node name="Lamp_001" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group" unique_id=955181183]
+transform = Transform3D(-0.2908648, -0.7711007, 0.5663933, 0.9551711, -0.1998834, 0.2183913, -0.05518903, 0.6045247, 0.7946723, 4.076245, 1.005454, 5.903862)
+
+[node name="Lamp_0012" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group/Lamp_001" unique_id=1463429577]
+
+[node name="Camera_001" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group" unique_id=567978508]
+transform = Transform3D(0.6859207, -0.3240135, 0.6515582, 0.7276763, 0.3054209, -0.6141704, -4.01133e-09, 0.8953956, 0.4452714, 7.481132, -6.50764, 5.343665)
+
+[node name="Camera_001-camera" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group/Camera_001" unique_id=153395751]
+
+[node name="Lamp" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group" unique_id=1930329268]
+transform = Transform3D(-0.2908646, -0.7711008, 0.5663932, 0.9551712, -0.1998834, 0.2183912, -0.05518906, 0.6045247, 0.7946723, 4.076245, 1.005454, 5.903862)
+
+[node name="Lamp2" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group/Lamp" unique_id=1025378756]
+
+[node name="Camera" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group" unique_id=1592112750]
+transform = Transform3D(0.6859207, -0.3240135, 0.6515582, 0.7276763, 0.3054208, -0.6141704, 0, 0.8953956, 0.4452714, 7.481132, -6.50764, 5.343665)
+
+[node name="Camera-camera" type="Node3D" parent="FORESTmore/parkingstuff/Sketchfab_Scene11/Sketchfab_model/Collada visual scene group/Camera" unique_id=1476202244]
 
 [node name="sedan" parent="FORESTmore" unique_id=735876411 instance=ExtResource("85_k06cv")]
 transform = Transform3D(0.52775246, 0.096823625, -0.007623998, -0.10313207, 0.48888093, 0.04252764, 0.016882235, -0.040256128, 0.4981297, 0.8031057, -0.10104823, 18.32011)
@@ -12814,12 +12891,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.5762788e-09, -0.010000002, 0, 0.01, -3
 [node name="RootNode_005" type="Node3D" parent="Sketchfab_model_024/Rag_fbx" unique_id=803404686]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00049547094, -0.00013019744, 0.0006953991)
 
-[node name="NurbsPath_002" type="StaticBody3D" parent="Sketchfab_model_024/Rag_fbx/RootNode_005" unique_id=299292407 node_paths=PackedStringArray("prompt_label2", "prompt_label3", "rick")]
+[node name="NurbsPath_002" type="StaticBody3D" parent="Sketchfab_model_024/Rag_fbx/RootNode_005" unique_id=299292407 node_paths=PackedStringArray("prompt_label2", "prompt_label3")]
 transform = Transform3D(100, 0, 0, 0, 100.00002, 0, 0, 0, 100, -0.00049547094, -6.9162284e-05, 0.00069539907)
 script = ExtResource("71_kpdiv")
 prompt_label2 = NodePath("../../../../CanvasLayer/trash1")
 prompt_label3 = NodePath("../../../../CanvasLayer/trash2")
-rick = NodePath("../../../../Rick")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_model_024/Rag_fbx/RootNode_005/NurbsPath_002" unique_id=1242022326]
 transform = Transform3D(10, -5.684342e-13, 0, 5.684342e-14, 10, 4.5474735e-13, 0, 3.410605e-13, 10, 0.54932404, -0.585938, 1.5454063)
@@ -13188,12 +13264,11 @@ transform = Transform3D(0.01, 0, 0, 0, -3.5762782e-09, -0.009999997, 0, 0.009999
 [node name="RootNode_004" type="Node3D" parent="chair/chair_fbx" unique_id=1333784339]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00042741763, -7.6293945e-06, 0.00011873245)
 
-[node name="chair" type="StaticBody3D" parent="chair/chair_fbx/RootNode_004" unique_id=97348376 node_paths=PackedStringArray("prompt_label2", "prompt_label3", "rick")]
+[node name="chair" type="StaticBody3D" parent="chair/chair_fbx/RootNode_004" unique_id=97348376 node_paths=PackedStringArray("prompt_label2", "prompt_label3")]
 transform = Transform3D(1, 0, 0, 0, -3.5762787e-07, 0.99999994, 0, -0.99999994, -3.5762787e-07, -0.00039700652, 56.119087, -2.8133392e-05)
 script = ExtResource("76_1h4ve")
 prompt_label2 = NodePath("../../../../CanvasLayer/chair")
 prompt_label3 = NodePath("../../../../CanvasLayer/chair2")
-rick = NodePath("../../../../Rick")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="chair/chair_fbx/RootNode_004/chair" unique_id=1825007504]
 transform = Transform3D(31.585346, -1.3639965, -38.736336, -33.276337, 24.6693, -28.001978, 19.87584, 43.468906, 14.676014, 50.12024, -24.763916, -4.338333)
@@ -13237,11 +13312,11 @@ transform = Transform3D(0.020000001, -3.330669e-16, 9.313226e-10, 3.330669e-16, 
 mesh = SubResource("ArrayMesh_ahyu5")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="boxopenable/ToolBox_FBX/RootNode_009/Box004/Object_4_003" unique_id=1656294568]
-transform = Transform3D(-2.0980835e-05, 6.82121e-13, -50, 3.126388e-10, 49.99999, -2.2737368e-13, 49.99996, -1.1823431e-10, -1.335144e-05, 122.176636, -107.739395, 120.9834)
+transform = Transform3D(-2.0980835e-05, 6.82121e-13, -50, 4.6679816e-10, 49.99999, -2.2737368e-13, 49.99996, -1.1823431e-10, -1.335144e-05, 118.55344, -106.88443, 118.23157)
 shape = SubResource("BoxShape3D_l5jtb")
 
 [node name="Box004_07 - Default_0_002" type="MeshInstance3D" parent="boxopenable/ToolBox_FBX/RootNode_009/Box004/Object_4_003/CollisionShape3D" unique_id=841589421]
-transform = Transform3D(0.0152256265, 3.5971226e-14, 9.313226e-10, -9.5257136e-14, 0.015225617, -1.110223e-16, -3.7252903e-09, 1.110223e-16, 0.015225615, -0.010828018, 0.002910614, -0.24832344)
+transform = Transform3D(0.0152256265, 9.5257075e-14, 3.7252874e-09, -9.5257136e-14, 0.015225617, -1.110311e-16, -3.7252903e-09, 1.1100782e-16, 0.015225615, -0.010828018, 0.002910614, -0.24832344)
 mesh = SubResource("ArrayMesh_ahyu5")
 
 [node name="knifetable" type="StaticBody3D" parent="." unique_id=2081639704 node_paths=PackedStringArray("prompt_label2")]
@@ -13350,7 +13425,7 @@ mesh = SubResource("ArrayMesh_abji0")
 libraries/ = SubResource("AnimationLibrary_tcdkc")
 
 [node name="fencedoorleft" type="StaticBody3D" parent="." unique_id=188608501 node_paths=PackedStringArray("anime", "dooropen")]
-transform = Transform3D(-0.0022821797, 0.0009859607, 4.3097716e-11, 0, -1.08668914e-10, 0.0024860555, 0.00098596, 0.0022821813, 9.975733e-11, 3.272448, 0.43746924, -4.274227)
+transform = Transform3D(-0.00228218, 0.0009859607, 4.3097716e-11, 0, -1.08668914e-10, 0.0024860555, 0.0009859601, 0.0022821813, 9.975733e-11, 3.272448, 0.43746924, -4.274227)
 script = ExtResource("19_mn2o7")
 anime = NodePath("AnimationPlayer")
 dooropen = NodePath("dooropen")
@@ -13367,57 +13442,50 @@ mesh = SubResource("ArrayMesh_d65ja")
 libraries/ = SubResource("AnimationLibrary_kpdiv")
 
 [node name="dooropen" type="AudioStreamPlayer" parent="fencedoorleft" unique_id=217793638]
-stream = ExtResource("99_f30uj")
 volume_db = 7.34
 
-[node name="hide" type="RigidBody3D" parent="." unique_id=529704156 node_paths=PackedStringArray("prompt_label2", "prompt_label3", "rick")]
+[node name="hide" type="RigidBody3D" parent="." unique_id=529704156 node_paths=PackedStringArray("prompt_label2", "prompt_label3")]
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("99_ugfyi")
 prompt_label2 = NodePath("../CanvasLayer/hide")
 prompt_label3 = NodePath("../CanvasLayer/hide2")
-rick = NodePath("../Rick")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="hide" unique_id=2100210404]
 transform = Transform3D(0.9953213, 0, -0.096620515, 0, 1, 0, 0.096620515, 0, 0.9953213, 1.6929009, 0.24272817, 1.8330199)
 shape = SubResource("BoxShape3D_isoxm")
 debug_color = Color(0.70196074, 0, 0.14336367, 0.41960785)
 
-[node name="Rick" type="CharacterBody3D" parent="." unique_id=1118022895 node_paths=PackedStringArray("objective1", "objective2", "objective3", "objective4")]
-transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.35, 3.1855905, 0.17325538, -2.0466888)
-script = ExtResource("86_0crox")
-objective1 = NodePath("../CanvasLayer/objective1")
-objective2 = NodePath("../CanvasLayer/objective2")
-objective3 = NodePath("../CanvasLayer/objective3")
-objective4 = NodePath("../CanvasLayer/objective4")
+[node name="Character" parent="." unique_id=1664366571 instance=ExtResource("101_kpdiv")]
+transform = Transform3D(-1.1802075e-08, 0, -0.27, 0, 0.27, 0, 0.27, 0, -1.1802075e-08, 0, 0, 0)
+base_speed = 1.0
+sprint_speed = 2.0
+jump_velocity = 2.5
+default_reticle = "uid://3mij3cjhkwsm"
+controls = {
+&"BACKWARD": "movedown",
+&"CROUCH": "crouch",
+&"FORWARD": "moveup",
+&"JUMP": "ui_accept",
+&"LEFT": "moveleft",
+&"PAUSE": "ui_cancel",
+&"RIGHT": "moveright",
+&"SPRINT": "sprint"
+}
+continuous_jumping = false
+view_tilting = true
 
-[node name="Camera3D" type="Camera3D" parent="Rick" unique_id=618269036]
-unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 0.99727607, -0.073759414, 0, 0.073759414, 0.99727607, 0, 1.4030803, -0.35718393)
-fov = 84.63768
+[node name="Camera" parent="Character/Head" parent_id_path=PackedInt32Array(1664366571, 1736064418) index="0" unique_id=428476260]
+transform = Transform3D(3.7037036, 0, 0, 0, 3.7037036, 0, 0, 0, 3.7037036, 0, 0, 0)
 
-[node name="RayCast3D" type="RayCast3D" parent="Rick/Camera3D" unique_id=53888121 node_paths=PackedStringArray("prompt_label")]
-transform = Transform3D(1, 0, 0, 0, 0.058527805, -0.9982858, 0, 0.9982858, 0.058527805, 0, 0.007035017, 0.09512322)
+[node name="RayCast3D" type="RayCast3D" parent="Character/Head/Camera" index="0" unique_id=1373821108 node_paths=PackedStringArray("prompt_label", "ignorenode")]
+transform = Transform3D(1, 4.657963e-11, -4.132398e-09, -4.1280437e-09, -0.036010444, -0.99935144, -1.9535307e-10, 0.99935144, -0.036010444, -1.17508545e-08, 0.003368318, -0.17370498)
 exclude_parent = false
-target_position = Vector3(0, -0.7, 0)
+collision_mask = 63
 debug_shape_custom_color = Color(0, 0, 1, 1)
 script = ExtResource("87_a5aop")
-prompt_label = NodePath("../../../CanvasLayer/press")
-
-[node name="MeshInstance3D4" type="MeshInstance3D" parent="Rick/Camera3D" unique_id=1478776519]
-transform = Transform3D(1, 0, 0, 0, 0.99727607, 0.073759414, 0, -0.073759414, 0.99727607, 0, -0.037116528, -0.42221212)
-mesh = SubResource("BoxMesh_uy5qc")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Rick" unique_id=1901155145]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
-shape = SubResource("CapsuleShape3D_2q2vg")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Rick/CollisionShape3D" unique_id=1058830999]
-mesh = SubResource("CapsuleMesh_dclq7")
-
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="Rick/CollisionShape3D" unique_id=1769021615]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005490124, 0.40581644, -0.46393996)
-mesh = SubResource("BoxMesh_mn2o7")
+prompt_label = NodePath("../../../../CanvasLayer/press")
+ignorenode = NodePath("../..")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=110110975]
 environment = SubResource("Environment_mn2o7")
@@ -13690,3 +13758,4 @@ vertical_alignment = 1
 autowrap_mode = 2
 
 [editable path="FORESTmore/intersection"]
+[editable path="Character"]

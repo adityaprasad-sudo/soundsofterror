@@ -17,11 +17,12 @@ func addtreecol(mesh: MeshInstance3D):
 	var col = CollisionShape3D.new()
 	var cylinder = CylinderShape3D.new()
 	
-	cylinder.radius = 0.5
+	cylinder.radius = 0.1
 	cylinder.height = 4.0
 	
 	col.shape = cylinder
 	col.position.y = cylinder.height / 2.0
 	
 	body.add_child(col)
-	mesh.add_child(body)
+	add_child(body)
+	body.global_position = mesh.global_position
