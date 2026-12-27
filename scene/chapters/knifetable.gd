@@ -2,6 +2,7 @@ extends StaticBody3D
 
 @export var prompt_label2: Label
 @export var pickknife = Node3D
+@export var anime: AnimationPlayer
 var knife = 0
 
 func _ready() -> void:
@@ -14,7 +15,7 @@ func interact() :
 	print("you pressed")
 #	if pickknife == 1 :
 	knife += 1
-	
+	anime.play("knife")
 	if knife == 2 :
 		knife -= 1
 		print("knife = " , knife)
