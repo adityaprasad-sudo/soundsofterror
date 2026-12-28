@@ -68,12 +68,12 @@
 [ext_resource type="Texture2D" uid="uid://ctwrt5he0jd4n" path="res://assets/map1/FORESTmore_Image_2_65.webp" id="60_ge6nt"]
 [ext_resource type="Texture2D" uid="uid://ctrirk2ubolcl" path="res://assets/map1/FORESTmore_Image_0_17.webp" id="60_kpdiv"]
 [ext_resource type="Texture2D" uid="uid://cvninptvyhj5y" path="res://assets/map1/FORESTmore_Image_0_69.webp" id="61_440k8"]
-[ext_resource type="Script" uid="uid://bnleo71p5t3kg" path="res://scene/chapters/bed.gd" id="62_l5jtb"]
 [ext_resource type="Texture2D" uid="uid://dq1b2iajy6yhr" path="res://assets/map1/FORESTmore_Image_1_68.webp" id="62_rf2qo"]
 [ext_resource type="Script" uid="uid://be0vpbsp0brkx" path="res://scene/chapters/ladder_inside.gd" id="62_ws5aa"]
 [ext_resource type="Texture2D" uid="uid://byaeijbpscqbg" path="res://assets/map1/FORESTmore_Image_0_71.webp" id="63_mvhdj"]
 [ext_resource type="Texture2D" uid="uid://1mqd3n1s36am" path="res://assets/map1/FORESTmore_Image_0_70.webp" id="64_su0cy"]
 [ext_resource type="Texture2D" uid="uid://bycg35qu4dda3" path="res://assets/map1/FORESTmore_Image_6_73.webp" id="65_ct8tx"]
+[ext_resource type="Script" uid="uid://ntksispk12k8" path="res://scene/chapters/realbed.gd" id="66_gdhr7"]
 [ext_resource type="Texture2D" uid="uid://dghqia2nk0p26" path="res://assets/map1/FORESTmore_Image_7_74.webp" id="66_l6bau"]
 [ext_resource type="Texture2D" uid="uid://2pog3m23i6xe" path="res://assets/map1/FORESTmore_Image_8_72.webp" id="67_2c556"]
 [ext_resource type="Texture2D" uid="uid://expc5yh7lfbq" path="res://assets/map1/FORESTmore_Image_3_76.webp" id="68_gsb1g"]
@@ -115,6 +115,10 @@
 [ext_resource type="Script" uid="uid://bcx57ww4a31am" path="res://scene/chapters/script.gd" id="104_l5jtb"]
 [ext_resource type="Script" uid="uid://biuabw3ee88cg" path="res://scene/chapters/camera33.gd" id="105_ws5aa"]
 [ext_resource type="AudioStream" uid="uid://wvrg6cycbdvk" path="res://sounds/clicksound1.ogg" id="110_ium2l"]
+[ext_resource type="Script" uid="uid://dkrrao2pg2kve" path="res://scene/chapters/FOOTPRINTFOREST.gd" id="116_gdhr7"]
+[ext_resource type="Script" uid="uid://bjyoh7yoa8nhu" path="res://scene/chapters/FOOTPRINTGLASS.gd" id="117_3ppgj"]
+[ext_resource type="Script" uid="uid://bgg7yupc3dq0q" path="res://scene/chapters/FOOOTPRINTOUT.gd" id="118_6fkjx"]
+[ext_resource type="Texture2D" uid="uid://dt686nu8hjgd0" path="res://scene/chapters/png-clipart-shoe-footprint-big-footprints-text-logo-thumbnail.png" id="119_ybh20"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f387f"]
 resource_name = "model-rc_u1_v1.001"
@@ -2364,9 +2368,6 @@ _data = {
 &"climbbb": SubResource("Animation_3ppgj")
 }
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_ws5aa"]
-size = Vector3(0.21333313, 0.12878418, 0.46022034)
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o2y68"]
 resource_name = "Cage"
 cull_mode = 2
@@ -2499,6 +2500,9 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_l8vxu")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ws5aa"]
+size = Vector3(0.26596832, 0.16680908, 0.5074539)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0fo0s"]
 resource_name = "door_frame"
@@ -4949,7 +4953,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_f30uj"]
 resource_name = "open"
-length = 4.609999999999999
+length = 1.0333333
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -4957,10 +4961,10 @@ tracks/0/path = NodePath(".:rotation")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.6333333, 1, 2, 4.6),
-"transitions": PackedFloat32Array(1, 1, 1, 1.0000001, 2.1435468),
+"times": PackedFloat32Array(0, 1.0333333),
+"transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector3(-1.5707964, 3.5901423, 0), Vector3(-1.5707964, 2.9459019, 0), Vector3(-1.5707964, 2.564173, 0), Vector3(-1.5707964, 1.9848083, 0), Vector3(-1.5707964, 2.0323997, 0)]
+"values": [Vector3(-1.5707964, 3.5901425, 0), Vector3(-1.5707964, 2.1589723, 0)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_kpdiv"]
@@ -5014,6 +5018,15 @@ tags = {
 }
 
 [sub_resource type="BoxMesh" id="BoxMesh_l5jtb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4q3ye"]
+size = Vector3(11.16272, 42.60959, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8xquy"]
+size = Vector3(1.7524414, 1.8286133, 0.4189453)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_enmrc"]
+size = Vector3(22.725586, 12.385254, 2.9832764)
 
 [node name="chapter 2" type="Node3D" unique_id=2096731063]
 
@@ -5132,7 +5145,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0005343579, -1.3082201e-05
 mesh = SubResource("ArrayMesh_s0lfj")
 
 [node name="Object_4" type="MeshInstance3D" parent="FORESTmore/cabinstructure/frame_windows_and_doors" unique_id=566984463]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0005343579, -1.3082201e-05, -0.0001121884)
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, -5.684342e-14, 1, -0.00048828125, -6.1035156e-05, -6.1035156e-05)
 mesh = SubResource("ArrayMesh_kv2kj")
 
 [node name="Object_6" type="MeshInstance3D" parent="FORESTmore/cabinstructure/frame_windows_and_doors" unique_id=2124042049]
@@ -13379,29 +13392,32 @@ transform = Transform3D(-0.36889136, 0.18625407, 6.7040794e-08, -4.926263e-08, -
 [node name="274dd0b7bded4078bd970d47150e9067_fbx" type="Node3D" parent="bed" unique_id=861937127]
 transform = Transform3D(1, 0, 0, 0, -3.5762787e-07, -0.99999994, 0, 0.99999994, -3.5762787e-07, 0, 0, 0)
 
-[node name="RootNode_008" type="StaticBody3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx" unique_id=80210461]
-script = ExtResource("62_l5jtb")
+[node name="RootNode_008" type="StaticBody3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx" unique_id=80210461 node_paths=PackedStringArray("bedbed", "bedbed1", "script_chapter2")]
+script = ExtResource("66_gdhr7")
+bedbed = NodePath("../../../CanvasLayer/bedbed")
+bedbed1 = NodePath("../../../CanvasLayer/bedbed1")
+script_chapter2 = NodePath("../../../script_chapter2")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008" unique_id=606890612]
-transform = Transform3D(5.000002, 0, 0, 1.7053026e-13, 5, -8.5378815e-11, -7.1525574e-07, -2.2737368e-13, 5, 0.5582781, 0.4098518, -0.05618286)
-shape = SubResource("BoxShape3D_ws5aa")
+[node name="Cage" type="Node3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008" unique_id=1717480057]
+transform = Transform3D(1.0000001, -2.9802322e-08, -5.684342e-14, 0, -3.5762787e-07, 1, 0, -1.0000001, -3.5762787e-07, 0.8999996, 0.06656575, -0.39999866)
 
-[node name="Cage" type="Node3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008/CollisionShape3D" unique_id=1717480057]
-transform = Transform3D(0.19999993, 0, -3.5527137e-15, -5.3290705e-15, -7.1529e-08, 0.2, 2.2351742e-08, -0.2, -7.152556e-08, 0.068344116, -0.06865716, -0.068763256)
-
-[node name="Cage_Cage_0" type="MeshInstance3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008/CollisionShape3D/Cage" unique_id=1929136794]
+[node name="Cage_Cage_0" type="MeshInstance3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008/Cage" unique_id=1929136794]
 transform = Transform3D(0.029970396, 1.2870018, 0, -1.2870016, 0.029970402, 0, 0, 0, 1.2873507, -0.3347983, -0.335122, -0.12986585)
 mesh = SubResource("ArrayMesh_2f43q")
 
-[node name="Cage_RubberLegs_0" type="MeshInstance3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008/CollisionShape3D/Cage" unique_id=906003157]
+[node name="Cage_RubberLegs_0" type="MeshInstance3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008/Cage" unique_id=906003157]
 mesh = SubResource("ArrayMesh_evh1m")
 
-[node name="Matress" type="Node3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008/CollisionShape3D/Cage" unique_id=1905277541]
+[node name="Matress" type="Node3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008/Cage" unique_id=1905277541]
 transform = Transform3D(0.99999994, -2.9802322e-08, 0, 2.9802322e-08, 0.9999999, 0, 5.684342e-14, 5.684342e-14, 0.9999999, 0.0033044815, 0.023223639, 0.37559032)
 
-[node name="Matress_Matress_0" type="MeshInstance3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008/CollisionShape3D/Cage/Matress" unique_id=2066639223]
+[node name="Matress_Matress_0" type="MeshInstance3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008/Cage/Matress" unique_id=2066639223]
 transform = Transform3D(0.029970396, 1.2870018, 0, -1.2870016, 0.029970402, 0, 0, 0, 1.2873507, -0.30811718, -0.36190212, -0.021939244)
 mesh = SubResource("ArrayMesh_5bstc")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008" unique_id=606890612]
+transform = Transform3D(5.000002, 0, 0, 1.7053026e-13, 5, -9.390533e-11, -7.1525574e-07, -2.2737368e-13, 5, 0.6898651, 0.5049138, 0.06190443)
+shape = SubResource("BoxShape3D_ws5aa")
 
 [node name="Object_11" type="MeshInstance3D" parent="." unique_id=1416598137]
 transform = Transform3D(-0.002219227, 0.0011204928, 6.017275e-10, -7.409022e-11, -1.4818048e-09, 0.0024860557, 0.0011204925, 0.0022192276, 1.3561557e-09, 6.005132, -1.6497815, -2.1489792)
@@ -13821,10 +13837,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3013278e-05, 8.805478e-06, 
 [node name="Box004" type="Node3D" parent="boxopenable/ToolBox_FBX/RootNode_009" unique_id=585445031]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.245512e-06, 2.4064273e-05, 7.793794e-05)
 
-[node name="Object_4_003" type="StaticBody3D" parent="boxopenable/ToolBox_FBX/RootNode_009/Box004" unique_id=1081675515 node_paths=PackedStringArray("prompt_label2")]
+[node name="Object_4_003" type="StaticBody3D" parent="boxopenable/ToolBox_FBX/RootNode_009/Box004" unique_id=1081675515 node_paths=PackedStringArray("prompt_label2", "script_chapter2", "tool2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7512246e-05, -1.0492477, -17.000021)
 script = ExtResource("79_6fnnj")
 prompt_label2 = NodePath("../../../../../CanvasLayer/toolbox")
+script_chapter2 = NodePath("../../../../../script_chapter2")
+tool2 = NodePath("../../../../../CanvasLayer/toolbox")
 
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="boxopenable/ToolBox_FBX/RootNode_009/Box004/Object_4_003" unique_id=256990365]
 transform = Transform3D(50, 6.82121e-13, 0, -4.5474735e-13, 49.99999, 1.4472334e-10, -1.9073486e-06, -1.1823431e-10, 49.99996, -0.4073639, 0.7843323, 17.639282)
@@ -13850,11 +13868,13 @@ shape = SubResource("BoxShape3D_l5jtb")
 transform = Transform3D(0.0152256265, 9.5257075e-14, 3.7252874e-09, -9.5257136e-14, 0.015225617, -1.110311e-16, -3.7252903e-09, 1.1100782e-16, 0.015225615, -0.010828018, 0.002910614, -0.24832344)
 mesh = SubResource("ArrayMesh_ahyu5")
 
-[node name="knifetable" type="StaticBody3D" parent="." unique_id=2081639704 node_paths=PackedStringArray("prompt_label2", "anime")]
+[node name="knifetable" type="StaticBody3D" parent="." unique_id=2081639704 node_paths=PackedStringArray("prompt_label2", "anime", "script_chapter2", "knife2")]
 transform = Transform3D(0.00043731142, -9.3456416e-05, -0.00039562062, 5.0507097e-05, 0.00058906496, -8.332359e-05, 0.00040335942, 2.7562513e-05, 0.00043935466, 5.8088856, 0.5610811, -2.4121091)
 script = ExtResource("82_kh3c6")
 prompt_label2 = NodePath("../CanvasLayer/knife")
 anime = NodePath("AnimationPlayer")
+script_chapter2 = NodePath("../script_chapter2")
+knife2 = NodePath("../CanvasLayer/knife")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="knifetable" unique_id=190005315]
 transform = Transform3D(50, -1.3828278e-05, 0, 1.66893e-06, 50.000015, -9.536743e-07, 0, 3.1113625e-05, 50, 1.3388672, 24.735718, -23.452148)
@@ -13948,7 +13968,7 @@ mesh = SubResource("ArrayMesh_addg4")
 libraries/ = SubResource("AnimationLibrary_isoxm")
 
 [node name="doorbalconylower" type="StaticBody3D" parent="." unique_id=1235700742 node_paths=PackedStringArray("anime")]
-transform = Transform3D(0.0011216487, 0.0022186423, 9.6979966e-11, 0, -1.0866891e-10, 0.0024860557, 0.0022186427, -0.0011216485, -4.902883e-11, 4.266471, 0.5000806, -3.5777593)
+transform = Transform3D(0.0011216487, 0.0022186423, 9.6979966e-11, 0, -1.0866891e-10, 0.0024860557, 0.0022186425, -0.0011216485, -4.902883e-11, 4.266471, 0.5000806, -3.5777593)
 script = ExtResource("18_2q2vg")
 anime = NodePath("CollisionShape3D/AnimationPlayer")
 
@@ -13964,7 +13984,7 @@ mesh = SubResource("ArrayMesh_abji0")
 libraries/ = SubResource("AnimationLibrary_tcdkc")
 
 [node name="fencedoorleft" type="StaticBody3D" parent="." unique_id=188608501 node_paths=PackedStringArray("anime", "dooropen")]
-transform = Transform3D(-0.00228218, 0.0009859607, 4.3097716e-11, 0, -1.08668914e-10, 0.0024860555, 0.0009859601, 0.0022821813, 9.975733e-11, 3.272448, 0.43746924, -4.274227)
+transform = Transform3D(-0.0022821794, 0.0009859604, 4.309771e-11, 0, -1.0866887e-10, 0.002486055, 0.0009859599, 0.0022821804, 9.975731e-11, 3.272448, 0.43746924, -4.274227)
 script = ExtResource("19_mn2o7")
 anime = NodePath("AnimationPlayer")
 dooropen = NodePath("dooropen")
@@ -14060,14 +14080,18 @@ script = ExtResource("87_a5aop")
 prompt_label = NodePath("../../../../CanvasLayer/press")
 ignorenode = NodePath("../..")
 
-[node name="script_chapter2" type="Node3D" parent="." unique_id=2059193365 node_paths=PackedStringArray("objective1", "objective2", "objective3", "objective4", "objective5", "dale", "dale10", "dale11", "dale12", "dale20", "dale21", "dale22", "dale30", "dale31", "dale32", "chair", "screen", "hours", "camera1", "camera2")]
+[node name="script_chapter2" type="Node3D" parent="." unique_id=2059193365 node_paths=PackedStringArray("objective1", "objective15", "objective2", "objective3", "objective4", "objective5", "objective6", "objective7", "objective8", "dale", "dale10", "dale11", "dale12", "dale20", "dale21", "dale22", "dale30", "dale31", "dale32", "conf1", "conf2", "conf3", "conf4", "conf5", "end1", "end2", "end3", "tobe", "chair", "knife1", "tool1", "screen", "hours", "camera1", "camera2", "bedbed")]
 transform = Transform3D(-1.1802075e-08, 0, -0.27, 0, 0.27, 0, 0.27, 0, -1.1802075e-08, 3.6919842, 0.2997715, -5.648113)
 script = ExtResource("104_l5jtb")
 objective1 = NodePath("../CanvasLayer/objective1")
+objective15 = NodePath("../CanvasLayer/objective15")
 objective2 = NodePath("../CanvasLayer/objective2")
 objective3 = NodePath("../CanvasLayer/objective3")
 objective4 = NodePath("../CanvasLayer/objective4")
 objective5 = NodePath("../CanvasLayer/objective5")
+objective6 = NodePath("../CanvasLayer/objective6")
+objective7 = NodePath("../CanvasLayer/objective7")
+objective8 = NodePath("../CanvasLayer/objective8")
 dale = NodePath("../CanvasLayer/Dale_name")
 dale10 = NodePath("../CanvasLayer/Dale1")
 dale11 = NodePath("../CanvasLayer/Dale1_choice1")
@@ -14078,11 +14102,23 @@ dale22 = NodePath("../CanvasLayer/Dale2_choice2")
 dale30 = NodePath("../CanvasLayer/Dale3")
 dale31 = NodePath("../CanvasLayer/Dale3_choice1")
 dale32 = NodePath("../CanvasLayer/Dale3_choice2")
+conf1 = NodePath("../CanvasLayer/conf1")
+conf2 = NodePath("../CanvasLayer/conf2")
+conf3 = NodePath("../CanvasLayer/conf3")
+conf4 = NodePath("../CanvasLayer/conf4")
+conf5 = NodePath("../CanvasLayer/conf5")
+end1 = NodePath("../CanvasLayer/end1")
+end2 = NodePath("../CanvasLayer/end2")
+end3 = NodePath("../CanvasLayer/end3")
+tobe = NodePath("../CanvasLayer/tobe")
 chair = NodePath("../chair/chair_fbx/RootNode_004/chair")
+knife1 = NodePath("../knifetable")
+tool1 = NodePath("../boxopenable/ToolBox_FBX/RootNode_009/Box004/Object_4_003")
 screen = NodePath("../CanvasLayer/black")
 hours = NodePath("../CanvasLayer/few_hours_later")
 camera1 = NodePath("../CanvasLayer/camera_win")
 camera2 = NodePath("../CanvasLayer/camera_regret")
+bedbed = NodePath("../CanvasLayer/bedbed")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=110110975]
 environment = SubResource("Environment_mn2o7")
@@ -14127,6 +14163,90 @@ press I....."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="end1" type="Label" parent="CanvasLayer" unique_id=741953475]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -574.0
+offset_top = -326.0
+offset_right = 574.0
+offset_bottom = 326.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.05876605, 0.6509804, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 37
+text = "you sleep peacefully, after the confrontation you feel at ease , its like you have forgotten everything that had gone by earlier.
+press J..."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="end2" type="Label" parent="CanvasLayer" unique_id=594792134]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -574.0
+offset_top = -326.0
+offset_right = 574.0
+offset_bottom = 326.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.05876605, 0.6509804, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 37
+text = "this is your victory , the one you achieved by dealing with your fears , but is it the end of everything , or would you have to again deal with.
+press L..."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="end3" type="Label" parent="CanvasLayer" unique_id=417883501]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -574.0
+offset_top = -326.0
+offset_right = 574.0
+offset_bottom = 326.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.6509804, 0, 0.061679725, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 137
+text = "the sounds of terror"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="tobe" type="Label" parent="CanvasLayer" unique_id=53763626]
+offset_left = 2.0
+offset_top = 467.0
+offset_right = 1152.0
+offset_bottom = 513.0
+theme_override_colors/font_color = Color(0.6509804, 0, 0.0627451, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 33
+text = "to be continued...."
+horizontal_alignment = 1
 visible_characters = 0
 visible_ratio = 0.0
 
@@ -14210,6 +14330,103 @@ vertical_alignment = 1
 autowrap_mode = 2
 visible_characters = 0
 visible_ratio = 0.0
+
+[node name="footstepforest" type="Label" parent="CanvasLayer" unique_id=1383002981]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -255.0
+offset_right = -3.0
+offset_bottom = -212.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "who was walking around the cabin the whole night , this is something i should be worried about , i dont know what should i do about this"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="footstepforest2" type="Label" parent="CanvasLayer" unique_id=521949376]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = -257.0
+offset_bottom = -214.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "these footsteps are comming from the forest , thats something which i should be worried about , i should be extra carefull tonight , hopefully its just Dale messing with me"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="footstepwindow" type="Label" parent="CanvasLayer" unique_id=1013944394]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -257.0
+offset_right = -5.0
+offset_bottom = -214.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "someone was staring at me through the windows , its a good thing i have all the doors locked from inside out , now thats terrifying , something i should be carefull tonight"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="footstepwindow2" type="Label" parent="CanvasLayer" unique_id=1525966376]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -250.0
+offset_right = -3.0
+offset_bottom = -207.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "someone was staring at me through the windows , its a good thing i have all the doors locked from inside out , now thats terrifying , something i should be carefull tonight"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="footstepout1" type="Label" parent="CanvasLayer" unique_id=1792972838]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = -254.0
+offset_right = 4.0
+offset_bottom = -211.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "these footoprints make a stoop outside the front fence , someone much be lookinng into the cabin trying to find something , i hope it isn't after me or the cabin , i should look around for these "
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
 
 [node name="toolbox" type="Label" parent="CanvasLayer" unique_id=732909057]
 anchors_preset = 12
@@ -14330,6 +14547,24 @@ text = "objective:
 take the trash out
 "
 justification_flags = 35
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="objective15" type="Label" parent="CanvasLayer" unique_id=873402208]
+offset_left = 28.0
+offset_top = 34.0
+offset_right = 249.0
+offset_bottom = 97.0
+theme_override_colors/font_color = Color(1, 0.8943434, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 21
+text = "objective:
+look out the door 
+check something
+"
+justification_flags = 35
+visible_characters = 0
+visible_ratio = 0.0
 
 [node name="objective2" type="Label" parent="CanvasLayer" unique_id=1721798302]
 offset_left = 14.0
@@ -14340,9 +14575,11 @@ theme_override_colors/font_color = Color(1, 0.8943434, 0, 1)
 theme_override_fonts/font = ExtResource("89_2q2vg")
 theme_override_font_sizes/font_size = 21
 text = "objective:
-go outside the door
-"
+explore the footsteps 
+and try to avoid danger"
 justification_flags = 35
+visible_characters = 0
+visible_ratio = 0.0
 
 [node name="objective3" type="Label" parent="CanvasLayer" unique_id=1083776039]
 offset_left = 14.0
@@ -14357,6 +14594,8 @@ close the doors ,
 go inside and sit on chair
 "
 justification_flags = 35
+visible_characters = 0
+visible_ratio = 0.0
 
 [node name="objective4" type="Label" parent="CanvasLayer" unique_id=1651735259]
 offset_left = 14.0
@@ -14371,6 +14610,8 @@ talk you dale,
 he is your best friend after all
 "
 justification_flags = 35
+visible_characters = 0
+visible_ratio = 0.0
 
 [node name="objective5" type="Label" parent="CanvasLayer" unique_id=1821553454]
 offset_left = 14.0
@@ -14384,6 +14625,59 @@ text = "objective: place cameras around house
 1. porch
 2. back left
 3. back right
+
+"
+justification_flags = 35
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="objective6" type="Label" parent="CanvasLayer" unique_id=261841370]
+offset_left = 14.0
+offset_top = 17.0
+offset_right = 409.0
+offset_bottom = 102.0
+theme_override_colors/font_color = Color(1, 0.8943434, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 21
+text = "objective: 
+you heard rustling outside ,
+get a flashlight and your knife
+
+
+"
+justification_flags = 35
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="objective7" type="Label" parent="CanvasLayer" unique_id=691912432]
+offset_left = 14.0
+offset_top = 17.0
+offset_right = 409.0
+offset_bottom = 102.0
+theme_override_colors/font_color = Color(1, 0.8943434, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 21
+text = "objective: 
+go outside and check the hiding spot ,
+where the footprints ended
+
+
+"
+justification_flags = 35
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="objective8" type="Label" parent="CanvasLayer" unique_id=1714726711]
+offset_left = 14.0
+offset_top = 17.0
+offset_right = 409.0
+offset_bottom = 102.0
+theme_override_colors/font_color = Color(1, 0.8943434, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 21
+text = "objective: 
+go inside and get some sleep 
+
 
 "
 justification_flags = 35
@@ -14571,6 +14865,122 @@ autowrap_mode = 2
 visible_characters = 0
 visible_ratio = 0.0
 
+[node name="conf1" type="Label" parent="CanvasLayer" unique_id=2030434284]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -152.0
+offset_right = 4.0
+offset_bottom = -109.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "whoever is out there shouw yourself!!!, i have had enough of all this , come out and answer me !!!!, fight meee!!!!
+press K to continue"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="conf2" type="Label" parent="CanvasLayer" unique_id=1325157903]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -152.0
+offset_right = 4.0
+offset_bottom = -109.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "now are you scared of me!! , questioning the choices you made , the terror you showed , is  that hoow you get joy in life, trying to annoy other people.
+press J to continue"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="conf3" type="Label" parent="CanvasLayer" unique_id=948602741]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -152.0
+offset_right = 4.0
+offset_bottom = -109.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "oh yeah , you gonna stay silent out there , the pleasure of making a man go insane must be nice , do you even know how it feels to get peranoid  trying to think what you are , i am slowly going insane by you !!!!
+press K to continue"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="conf4" type="Label" parent="CanvasLayer" unique_id=907378633]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -152.0
+offset_right = 4.0
+offset_bottom = -109.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "now keep all this silent , never come back to these cabins with your sounds of terror , go whereever you came from and never come back here , the next time i won't use words , only actions !!!
+press J to continue"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="conf5" type="Label" parent="CanvasLayer" unique_id=1399718035]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -152.0
+offset_right = 4.0
+offset_bottom = -109.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "now go inside the cabin and dont look back , you won because you confronted your fears of the unknown , 
+now you can go and sleep inside , the first good sleep in past few days....
+press K to continue"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
 [node name="camera_win" type="Label" parent="CanvasLayer" unique_id=1954932390]
 offset_top = 507.0
 offset_right = 1152.0
@@ -14597,6 +15007,50 @@ autowrap_mode = 2
 visible_characters = 0
 visible_ratio = 0.0
 
+[node name="bedbed" type="Label" parent="CanvasLayer" unique_id=2044941521]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -152.0
+offset_right = 4.0
+offset_bottom = -109.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "its a comfy bed that you always love , if you want to sleep press L , if you want to explore outside press J.."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="bedbed1" type="Label" parent="CanvasLayer" unique_id=564555701]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -152.0
+offset_right = 4.0
+offset_bottom = -109.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "its a comfy bed that you always love , but you cant sleep when you are streesed out.."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
 [node name="camera123" type="Label" parent="CanvasLayer" unique_id=1849056245]
 anchors_preset = 7
 anchor_left = 0.5
@@ -14616,6 +15070,268 @@ text = "you placed a camera"
 horizontal_alignment = 1
 visible_characters = 0
 visible_ratio = 0.0
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1975395912]
+transform = Transform3D(-0.036154795, 0.034234267, 0.0045658834, 0.00052868575, -0.006060687, 0.049628533, 0.034533355, 0.03593444, 0.0040204753, 1.6488895, 0.013917856, -9.035836)
+
+[node name="Node3D" type="StaticBody3D" parent="Node3D" unique_id=258775944 node_paths=PackedStringArray("prompt_label2", "prompt_label3", "script_chapter2")]
+transform = Transform3D(0.96468556, 0.2622689, -0.023899319, -0.2632213, 0.9633055, -0.052640125, 0.009214882, 0.05707247, 0.9983279, 0.59284973, 18.69416, 1.1040154)
+script = ExtResource("116_gdhr7")
+prompt_label2 = NodePath("../../CanvasLayer/footstepforest2")
+prompt_label3 = NodePath("../../CanvasLayer/footstepforest")
+script_chapter2 = NodePath("../../script_chapter2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/Node3D" unique_id=557831370]
+transform = Transform3D(0.99999994, 0, 1.5832484e-08, 0, 1, -3.7252903e-09, -1.3969839e-08, 5.5879354e-09, 1, 1.5258789e-05, -7.6293945e-06, 0)
+shape = SubResource("BoxShape3D_4q3ye")
+
+[node name="Node3D2" type="StaticBody3D" parent="Node3D" unique_id=521338497 node_paths=PackedStringArray("prompt_label2", "prompt_label3", "script_chapter2")]
+transform = Transform3D(-9.243913, -3.7888775, -0.4425681, -3.7773757, 9.253469, -0.32461798, 0.53256196, -0.13290498, -9.9849205, 109.209045, 134.44856, 12.495071)
+visible = false
+script = ExtResource("117_3ppgj")
+prompt_label2 = NodePath("../../CanvasLayer/footstepwindow")
+prompt_label3 = NodePath("../../CanvasLayer/footstepwindow2")
+script_chapter2 = NodePath("../../script_chapter2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/Node3D2" unique_id=1177829825]
+transform = Transform3D(0.956594, -0.016438097, 0.29095986, 0.15417516, 0.8757909, -0.4574058, -0.24730119, 0.4824104, 0.8403109, -1.9073486e-06, 4.7683716e-07, -2.0861626e-07)
+shape = SubResource("BoxShape3D_8xquy")
+debug_color = Color(0.124081396, 0, 0.70196074, 0.41960785)
+
+[node name="Node3D3" type="StaticBody3D" parent="Node3D" unique_id=140244805 node_paths=PackedStringArray("prompt_label2", "prompt_label3", "script_chapter2")]
+transform = Transform3D(0.7248571, 0.6886519, 0.018163264, 0.68596244, -0.72396594, 0.072910644, 0.06335981, -0.040390246, -0.99717283, 23.421478, 80.81973, 10.835105)
+script = ExtResource("118_6fkjx")
+prompt_label2 = NodePath("../../CanvasLayer/footstepout1")
+prompt_label3 = NodePath("../../CanvasLayer/footstepout1")
+script_chapter2 = NodePath("../../script_chapter2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/Node3D3" unique_id=194534373]
+transform = Transform3D(1, 3.7252903e-08, 1.3038516e-08, -3.7252903e-09, 0.9999999, -4.2491592e-09, 0, 1.1117663e-08, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_enmrc")
+
+[node name="foot[rint" type="Sprite3D" parent="Node3D" unique_id=596653160]
+transform = Transform3D(0.99953127, 0.02940303, 0.008522831, -0.027237862, 0.98124313, -0.19084, -0.013974167, 0.19051826, 0.98158395, 25.070671, 82.70621, 12.312417)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint8" type="Sprite3D" parent="Node3D" unique_id=927048047]
+transform = Transform3D(-0.6533053, 0.7560999, -0.03879496, 0.7528637, 0.6542105, 0.07214326, 0.079927415, 0.01792423, -0.9966393, 15.860779, 69.133354, 11.13829)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint7" type="Sprite3D" parent="Node3D" unique_id=1227940245]
+transform = Transform3D(0.9999478, 0.009280622, -0.004272897, -0.009261489, 0.9999464, 0.0045484044, 0.0043148957, -0.0045087077, 0.99998033, 19.628143, 73.295235, 11.221116)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint9" type="Sprite3D" parent="Node3D" unique_id=1468785941]
+transform = Transform3D(0.99399626, 0.037700504, 0.102712795, 0.007567823, 0.91282225, -0.40828696, -0.1091511, 0.40661278, 0.9070568, 18.188599, 65.77283, 9.745323)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint11" type="Sprite3D" parent="Node3D" unique_id=1177216552]
+transform = Transform3D(0.99399626, 0.037700504, 0.102712795, 0.007567823, 0.91282225, -0.40828696, -0.1091511, 0.40661278, 0.9070568, 15.2517395, 54.531643, 5.3779182)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint10" type="Sprite3D" parent="Node3D" unique_id=1516836805]
+transform = Transform3D(-0.64492416, 0.7487898, -0.15292643, 0.71208113, 0.6614105, 0.23553428, 0.2775126, 0.043005634, -0.95975864, 12.760849, 58.772774, 6.8737473)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint13" type="Sprite3D" parent="Node3D" unique_id=1431532464]
+transform = Transform3D(-0.6552274, 0.7472673, -0.11076415, 0.74239755, 0.66408217, 0.08854867, 0.13972588, -0.024211526, -0.9898938, 8.224014, 49.62986, 4.7932243)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint12" type="Sprite3D" parent="Node3D" unique_id=142904462]
+transform = Transform3D(0.997807, 0.021470457, 0.06261049, -0.0039492548, 0.96355337, -0.2674868, -0.066071615, 0.26665273, 0.96152526, 10.770721, 45.225006, 4.0578833)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint15" type="Sprite3D" parent="Node3D" unique_id=64424265]
+transform = Transform3D(0.997807, 0.021470457, 0.06261049, -0.0039492548, 0.96355337, -0.2674868, -0.066071615, 0.26665273, 0.96152526, 7.182373, 33.918488, 2.7153454)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint19" type="Sprite3D" parent="Node3D" unique_id=631695571]
+transform = Transform3D(-0.6343862, 0.7651401, 0.11006804, 0.7598638, 0.6433928, -0.093020186, -0.14199059, 0.024626072, -0.9895612, -2.0735168, 17.1772, 1.4263573)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint18" type="Sprite3D" parent="Node3D" unique_id=1226077166]
+transform = Transform3D(1, -2.9802322e-08, -7.450581e-09, -8.940697e-08, 1, 3.7252903e-09, 3.7252903e-09, 0, 0.99999994, 0.48225403, 12.6684265, 1.5419426)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint17" type="Sprite3D" parent="Node3D" unique_id=1282851845]
+transform = Transform3D(0.9978293, 0.0068451166, -0.06549698, -0.011879623, 0.99697685, -0.07678518, 0.0647733, 0.07739651, 0.9948941, 4.0578766, 24.120773, 1.6904278)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint16" type="Sprite3D" parent="Node3D" unique_id=1431603524]
+transform = Transform3D(-0.6552274, 0.7472673, -0.11076415, 0.74239755, 0.66408217, 0.08854867, 0.13972588, -0.024211526, -0.9898938, 1.5097198, 28.54226, 2.2895107)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint14" type="Sprite3D" parent="Node3D" unique_id=1526865003]
+transform = Transform3D(-0.6552274, 0.7472673, -0.11076415, 0.74239755, 0.66408217, 0.08854867, 0.13972588, -0.024211526, -0.9898938, 4.635666, 38.32334, 3.4506855)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint3" type="Sprite3D" parent="Node3D" unique_id=1815784045]
+transform = Transform3D(0.075942844, 0.995322, -0.059718624, -0.98966134, 0.06793228, -0.12631533, -0.12166746, 0.06869404, 0.9901908, 31.673195, 82.756226, 12.24819)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint23" type="Sprite3D" parent="Node3D" unique_id=489091749]
+transform = Transform3D(0.51147604, 0.8578412, -0.050005708, -0.8522883, 0.49902663, -0.15677181, -0.109530985, 0.122804284, 0.986368, 49.838303, 71.80285, 6.59074)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint21" type="Sprite3D" parent="Node3D" unique_id=553556385]
+transform = Transform3D(0.040923834, 0.9798161, 0.19566754, -0.80944014, 0.14732039, -0.56842196, -0.5857743, -0.13511902, 0.79913133, 39.51983, 77.84564, 11.2952385)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint2" type="Sprite3D" parent="Node3D" unique_id=1224850201]
+transform = Transform3D(-0.6533053, 0.7560999, -0.03879496, 0.7528637, 0.6542105, 0.07214326, 0.079927415, 0.01792423, -0.9966393, 21.21238, 84.84535, 12.614753)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint6" type="Sprite3D" parent="Node3D" unique_id=1211368566]
+transform = Transform3D(-0.6533053, 0.7560999, -0.03879496, 0.7528637, 0.6542105, 0.07214326, 0.079927415, 0.01792423, -0.9966393, 17.794006, 77.803024, 11.791152)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint5" type="Sprite3D" parent="Node3D" unique_id=74901373]
+transform = Transform3D(0.72578615, 0.6852095, -0.0610077, 0.6855532, -0.7130889, 0.14669985, 0.057016145, -0.1482966, -0.9872978, 28.504196, 87.64737, 12.879259)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint4" type="Sprite3D" parent="Node3D" unique_id=1594411105]
+transform = Transform3D(0.95958126, 0.2642357, 0.0968659, 0.26216227, -0.9644325, 0.033774063, 0.10234492, -0.007014267, -0.99472386, 38.853058, 83.647064, 12.280493)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint20" type="Sprite3D" parent="Node3D" unique_id=1827480877]
+transform = Transform3D(0.9407658, 0.27375892, -0.20003816, 0.31176132, -0.93035996, 0.19296357, -0.13328195, -0.2438975, -0.96059835, 46.564743, 76.895325, 9.019165)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint22" type="Sprite3D" parent="Node3D" unique_id=1848699457]
+transform = Transform3D(0.30635205, 0.94426656, -0.12045037, 0.8960034, -0.24331126, 0.37145293, 0.3214436, -0.22171919, -0.92060524, 54.586838, 76.642426, 7.4952765)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint25" type="Sprite3D" parent="Node3D" unique_id=1840780582]
+transform = Transform3D(0.30635205, 0.94426656, -0.12045037, 0.8960034, -0.24331126, 0.37145293, 0.3214436, -0.22171919, -0.92060524, 64.06544, 77.768005, 7.5317597)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint24" type="Sprite3D" parent="Node3D" unique_id=1007324742]
+transform = Transform3D(0.51147604, 0.8578412, -0.050005708, -0.8522883, 0.49902663, -0.15677181, -0.109530985, 0.122804284, 0.986368, 59.31691, 72.92844, 6.6272235)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint29" type="Sprite3D" parent="Node3D" unique_id=311075549]
+transform = Transform3D(0.51147604, 0.8578412, -0.050005708, -0.8522883, 0.49902663, -0.15677181, -0.109530985, 0.122804284, 0.986368, 78.75451, 75.53013, 6.7378798)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint28" type="Sprite3D" parent="Node3D" unique_id=1615983394]
+transform = Transform3D(0.30635205, 0.94426656, -0.12045037, 0.8960034, -0.24331126, 0.37145293, 0.3214436, -0.22171919, -0.92060524, 83.50304, 80.369705, 7.6424155)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint27" type="Sprite3D" parent="Node3D" unique_id=1322207943]
+transform = Transform3D(0.30635205, 0.94426656, -0.12045037, 0.8960034, -0.24331126, 0.37145293, 0.3214436, -0.22171919, -0.92060524, 74.02444, 79.244125, 7.6059327)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint26" type="Sprite3D" parent="Node3D" unique_id=502576358]
+transform = Transform3D(0.51147604, 0.8578412, -0.050005708, -0.8522883, 0.49902663, -0.15677181, -0.109530985, 0.122804284, 0.986368, 69.2759, 74.40454, 6.701396)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint30" type="Sprite3D" parent="Node3D" unique_id=1398151152]
+transform = Transform3D(-0.2524056, 0.9676069, 0.0052142525, 0.9623734, 0.2504725, 0.10535854, 0.10063955, 0.03161105, -0.9944201, 91.92615, 85.88028, 7.6798096)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint31" type="Sprite3D" parent="Node3D" unique_id=1795342407]
+transform = Transform3D(0.97182226, 0.23566604, -0.0047606984, -0.23480618, 0.96610963, -0.107228935, -0.020670772, 0.10532521, 0.99422276, 91.75717, 78.00705, 6.9018483)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint33" type="Sprite3D" parent="Node3D" unique_id=1472093627]
+transform = Transform3D(0.97182226, 0.23566604, -0.0047606984, -0.23480618, 0.96610963, -0.107228935, -0.020670772, 0.10532521, 0.99422276, 101.180756, 86.77195, 7.8718395)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint32" type="Sprite3D" parent="Node3D" unique_id=548745684]
+transform = Transform3D(-0.7642402, 0.6448282, 0.011530493, 0.6414521, 0.7581409, 0.117306635, 0.06690081, 0.09704655, -0.99302804, 99.44449, 94.20891, 9.428716)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint35" type="Sprite3D" parent="Node3D" unique_id=880136091]
+transform = Transform3D(-0.7642402, 0.6448282, 0.011530493, 0.6414521, 0.7581409, 0.117306635, 0.06690081, 0.09704655, -0.99302804, 104.46398, 105.9807, 11.697924)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint34" type="Sprite3D" parent="Node3D" unique_id=1057153162]
+transform = Transform3D(0.9246511, 0.23744667, 0.2977233, -0.050968826, 0.85193634, -0.5211589, -0.37738875, 0.46671534, 0.79984635, 106.20026, 98.54374, 10.141047)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint37" type="Sprite3D" parent="Node3D" unique_id=487573332]
+transform = Transform3D(-0.7642402, 0.6448282, 0.011530493, 0.6414521, 0.7581409, 0.117306635, 0.06690081, 0.09704655, -0.99302804, 113.55141, 118.10186, 13.140162)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint38" type="Sprite3D" parent="Node3D" unique_id=2068027470]
+transform = Transform3D(-0.9243836, -0.37888762, -0.044256803, -0.37772858, 0.92534673, -0.032461792, 0.053252265, -0.013290305, -0.99849194, 108.23193, 125.41184, 14.089533)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint36" type="Sprite3D" parent="Node3D" unique_id=1482859274]
+transform = Transform3D(0.97182226, 0.23566604, -0.0047606984, -0.23480618, 0.96610963, -0.107228935, -0.020670772, 0.10532521, 0.99422276, 115.29416, 110.59059, 12.191779)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint39" type="Sprite3D" parent="Node3D" unique_id=1619091194]
+transform = Transform3D(0.27101544, -0.9625664, -0.004059272, 0.9534936, 0.2690337, -0.13590668, 0.1319112, 0.032962166, 0.9907132, 117.14833, 126.97944, 14.1734495)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint40" type="Sprite3D" parent="Node3D" unique_id=26717360]
+transform = Transform3D(-0.9285307, -0.3711925, 0.0068021193, -0.3704756, 0.9252382, -0.08173826, 0.024047062, -0.07841668, -0.9966299, 100.79637, 131.46457, 13.663003)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint42" type="Sprite3D" parent="Node3D" unique_id=45557770]
+transform = Transform3D(-0.12903476, 0.9785454, 0.16061713, 0.9912883, 0.12297201, 0.04717239, 0.026408873, 0.16530454, -0.9858883, 104.99289, 142.16454, 13.263683)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint41" type="Sprite3D" parent="Node3D" unique_id=1165516994]
+transform = Transform3D(0.2641874, -0.95857984, -0.10643923, 0.9606364, 0.25169736, 0.11758359, -0.08592272, -0.13331354, 0.987342, 106.50577, 133.4644, 13.772018)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint43" type="Sprite3D" parent="Node3D" unique_id=1681253291]
+transform = Transform3D(0.9076495, 0.41846344, -0.032566443, -0.41685855, 0.90778345, 0.04646039, 0.04900547, -0.028594159, 0.9983892, 112.22218, 140.11797, 13.644692)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint45" type="Sprite3D" parent="Node3D" unique_id=2029652508]
+transform = Transform3D(0.9076495, 0.41846344, -0.032566443, -0.41685855, 0.90778345, 0.04646039, 0.04900547, -0.028594159, 0.9983892, 120.46217, 144.11015, 14.044442)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint44" type="Sprite3D" parent="Node3D" unique_id=506836531]
+transform = Transform3D(-0.16166237, 0.98674995, -0.013743602, 0.9780525, 0.15835106, -0.13541913, -0.13144857, -0.035334244, -0.9906923, 115.19341, 148.32895, 13.603006)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint46" type="Sprite3D" parent="Node3D" unique_id=323503357]
+transform = Transform3D(-0.13851726, 0.98606396, 0.092140675, 0.98971844, 0.14117551, -0.022956172, -0.03564429, 0.08801332, -0.9954807, 122.95461, 154.80753, 13.846219)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint47" type="Sprite3D" parent="Node3D" unique_id=428652426]
+transform = Transform3D(0.9076495, 0.41846344, -0.032566443, -0.41685855, 0.90778345, 0.04646039, 0.04900547, -0.028594159, 0.9983892, 125.88814, 150.21902, 14.062643)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint49" type="Sprite3D" parent="Node3D" unique_id=1481635062]
+transform = Transform3D(0.89920336, 0.42551798, -0.10182141, -0.43001348, 0.90244377, -0.026155531, 0.08075862, 0.067303605, 0.994459, 133.42464, 153.23138, 14.638083)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint48" type="Sprite3D" parent="Node3D" unique_id=998568965]
+transform = Transform3D(-0.1290519, 0.9784467, 0.16120388, 0.9912467, 0.122719795, 0.048679586, 0.027847435, 0.16607484, -0.98571926, 130.5442, 157.85776, 14.557997)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint51" type="Sprite3D" parent="Node3D" unique_id=72525011]
+transform = Transform3D(0.9076495, 0.41846344, -0.032566443, -0.41685855, 0.90778345, 0.04646039, 0.04900547, -0.028594159, 0.9983892, 141.67065, 148.32806, 15.420404)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint50" type="Sprite3D" parent="Node3D" unique_id=28277565]
+transform = Transform3D(-0.13851726, 0.98606396, 0.092140675, 0.98971844, 0.14117551, -0.022956172, -0.03564429, 0.08801332, -0.9954807, 138.73714, 152.91653, 15.20398)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint55" type="Sprite3D" parent="Node3D" unique_id=1250884831]
+transform = Transform3D(-0.13851726, 0.98606396, 0.092140675, 0.98971844, 0.14117551, -0.022956172, -0.03564429, 0.08801332, -0.9954807, 143.54156, 156.91614, 15.641234)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint54" type="Sprite3D" parent="Node3D" unique_id=1600303516]
+transform = Transform3D(0.9076495, 0.41846344, -0.032566443, -0.41685855, 0.90778345, 0.04646039, 0.04900547, -0.028594159, 0.9983892, 146.4751, 152.32765, 15.857658)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint53" type="Sprite3D" parent="Node3D" unique_id=1302870437]
+transform = Transform3D(-0.1290519, 0.9784467, 0.16120388, 0.9912467, 0.122719795, 0.048679586, 0.027847435, 0.16607484, -0.98571926, 135.34863, 161.85736, 14.995251)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint52" type="Sprite3D" parent="Node3D" unique_id=1210588163]
+transform = Transform3D(0.89920336, 0.42551798, -0.10182141, -0.43001348, 0.90244377, -0.026155531, 0.08075862, 0.067303605, 0.994459, 138.22908, 157.23099, 15.075337)
+texture = ExtResource("119_ybh20")
+
+[node name="foot[rint56" type="Sprite3D" parent="Node3D" unique_id=1295396584]
+transform = Transform3D(1, -2.9802322e-08, -7.450581e-09, -8.940697e-08, 1, 3.7252903e-09, 3.7252903e-09, 0, 0.99999994, 0, 0, 0)
+texture = ExtResource("119_ybh20")
 
 [editable path="FORESTmore/intersection"]
 [editable path="Character"]

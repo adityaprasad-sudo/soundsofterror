@@ -17,7 +17,7 @@ func _ready() -> void:
 func interact() :
 	print("you pressed")
 
-	if script_chapter2.timer == 1 and prompt_label3 :
+	if script_chapter2.timer == 1.5 and prompt_label3 :
 		prompt_label3.visible_ratio = 0.0
 		prompt_label3.visible = true
 		var tween = create_tween()

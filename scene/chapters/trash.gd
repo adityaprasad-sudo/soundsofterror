@@ -26,6 +26,8 @@ func interact() :
 		prompt_label2.visible = true
 		var tween = create_tween()
 		tween.tween_property(prompt_label2, "visible_ratio",1.0,3.0)
+	
+
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("moveup"):
 		prompt_label2.visible = 0.0

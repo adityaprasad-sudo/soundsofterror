@@ -1,11 +1,14 @@
 extends Node3D
 
 @export var objective1 : Label
+@export var objective15: Label
 @export var objective2 : Label
 @export var objective3 : Label
 @export var objective4 : Label
 @export var objective5 : Label
 @export var objective6 : Label
+@export var objective7 : Label
+@export var objective8 : Label
 @export var dale   : Label
 @export var dale10 : Label
 @export var dale11 : Label
@@ -16,12 +19,24 @@ extends Node3D
 @export var dale30 : Label
 @export var dale31 : Label
 @export var dale32 : Label
-@export var chair: StaticBody3D
+@export var conf1  : Label
+@export var conf2  : Label
+@export var conf3  : Label
+@export var conf4  : Label
+@export var conf5  : Label
+@export var end1   : Label
+@export var end2   : Label
+@export var end3   : Label
+@export var tobe   : Label
+@export var chair   : StaticBody3D
+@export var knife1  : StaticBody3D
+@export var tool1   : StaticBody3D
 @export var screen: MeshInstance2D
-@export var hours : Label
+@export var hours   : Label
 @export var camera1 : Label
 @export var camera2 : Label
-var timer = 0
+@export var bedbed  : Label
+var timer =5
 var  K =0
 var J = 0
 var L = 0
@@ -54,11 +69,34 @@ func _physics_process(delta: float) -> void:
 			objective1.visible = false
 			objective1.visible_ratio = 0.0
 			
+		if objective15:
+			objective15.visible = true
+			objective15.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(objective15, "visible_ratio",1.0,2.0)
+			
+		if objective3:
+			objective3.visible = false
+			objective3.visible_ratio = 0.0
+		if objective4:
+			objective4.visible = false
+			objective4.visible_ratio = 0.0
+			
+	elif timer == 1.5 :
+		if objective1:
+			objective1.visible = false
+			objective1.visible_ratio = 0.0
+			
+		if objective15:
+			objective15.visible = false
+			objective15.visible_ratio = 0.0
+		
 		if objective2:
 			objective2.visible = true
 			objective2.visible_ratio = 0.0
 			var tween = create_tween()
 			tween.tween_property(objective2, "visible_ratio",1.0,2.0)
+
 			
 		if objective3:
 			objective3.visible = false
@@ -75,8 +113,7 @@ func _physics_process(delta: float) -> void:
 		if objective2:
 			objective2.visible = false
 			objective2.visible_ratio = 0.0
-		
-			
+
 		if objective3:
 			objective3.visible = true
 			objective3.visible_ratio = 0.0
@@ -204,7 +241,7 @@ func _physics_process(delta: float) -> void:
 		if dale32:
 			dale32.visible = true
 			var tween = create_tween()
-			tween.tween_property(dale32,"visible_ratio",1.0,6.0)
+			tween.tween_property(dale32,"visible_ratio",1.5,6.0)
 			
 		if Input.is_key_pressed(KEY_K):
 			J = 2
@@ -248,7 +285,7 @@ func _physics_process(delta: float) -> void:
 		if hours:
 			hours.visible = true
 			var tween = create_tween()
-			tween.tween_property(hours,"visible_ratio",1.0,0.5)
+			tween.tween_property(hours,"visible_ratio",1.5,0.5)
 			
 		if Input.is_key_pressed(KEY_I):
 			I = 2
@@ -296,7 +333,7 @@ func _physics_process(delta: float) -> void:
 		if hours:
 			hours.visible = true
 			var tween = create_tween()
-			tween.tween_property(hours,"visible_ratio",1.0,0.5)
+			tween.tween_property(hours,"visible_ratio",1.5,0.5)
 		
 		if Input.is_key_pressed(KEY_I):
 			I = 2
@@ -319,7 +356,7 @@ func _physics_process(delta: float) -> void:
 		if camera1:
 			camera1.visible = true
 			var tween = create_tween()
-			tween.tween_property(camera1,"visible_ratio",1.0,1.0)
+			tween.tween_property(camera1,"visible_ratio",1.5,1.0)
 			
 		if Input.is_action_pressed("moveup"):
 			camera1.visible = false
@@ -338,7 +375,7 @@ func _physics_process(delta: float) -> void:
 		if camera2:
 			camera2.visible = true
 			var tween = create_tween()
-			tween.tween_property(camera2,"visible_ratio",1.0,3.0)
+			tween.tween_property(camera2,"visible_ratio",1.5,3.0)
 			
 		if Input.is_action_pressed("moveup"):
 			camera2.visible = false
@@ -355,7 +392,146 @@ func _physics_process(delta: float) -> void:
 			objective5.visible = true
 			objective5.visible_ratio = 0.0
 			var tween = create_tween()
-			tween.tween_property(objective5, "visible_ratio",1.0,2.0)
+			tween.tween_property(objective5, "visible_ratio",1.5,2.0)
 			
-#	elif timer == 5 :
-#		if objective6:
+	elif timer == 5 and tool1.tool == 0 and knife1.knife == 0:
+		K = 0
+		if objective5:
+			objective5.visible = false
+			objective5.visible_ratio = 0.0
+			
+		
+		if objective6:
+			objective6.visible = true
+			objective6.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(objective6, "visible_ratio",1.5,2.0)
+	
+	elif timer == 5 and tool1.tool == 1 and knife1.knife == 1:
+		
+		if objective6:
+			objective6.visible = false
+			objective6.visible_ratio = 0.0
+		
+		if objective7:
+			objective7.visible = true
+			objective7.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(objective7, "visible_ratio",1.5,2.0)
+		
+		if conf1 and K == 0:
+			conf1.visible = true
+			conf1.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(conf1, "visible_ratio",1.5, 5.0)
+			if Input.is_key_pressed(KEY_K):
+				K = 1
+		
+		if conf2 and K == 1:
+			conf1.visible = false
+			conf1.visible_ratio = 0.0
+			conf2.visible = true
+			conf2.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(conf2, "visible_ratio",1.5,5.0)
+			if Input.is_key_pressed(KEY_J):
+				K = 2
+		
+		if conf3 and K == 2:
+			conf2.visible = false
+			conf2.visible_ratio = 0.0
+			conf3.visible = true
+			conf3.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(conf3, "visible_ratio",1.5,5.0)
+			if Input.is_key_pressed(KEY_K):
+				K = 3
+		
+		if conf4 and K == 3:
+			conf3.visible = false
+			conf3.visible_ratio = 0.0
+			conf4.visible = true
+			conf4.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(conf4, "visible_ratio",1.5,5.0)
+			if Input.is_key_pressed(KEY_J):
+				K = 4
+		
+		
+		if conf5 and K == 4:
+			conf4.visible = false
+			conf4.visible_ratio = 0.0
+			conf5.visible = true
+			conf5.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(conf5, "visible_ratio",1.5,5.0)
+			if Input.is_key_pressed(KEY_K):
+				print ("KKK")
+				timer = 6
+
+	elif timer == 6:
+		
+		if conf5:
+			conf5.visible = false
+			conf5.visible_ratio = 0.0
+		
+
+		if objective8:
+			objective8.visible = true
+			objective8.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(objective8, "visible_ratio",1.5,2.0)
+	
+
+		
+		if objective7:
+			objective7.visible = false
+			objective7.visible_ratio = 0.0
+		
+		if objective6:
+			objective6.visible = false
+			objective6.visible_ratio = 0.0
+		
+	elif timer == 7:
+		if objective8:
+			objective8.visible = false
+			objective8.visible_ratio = 0.0
+			
+		if bedbed:
+			bedbed.visible = false
+			bedbed.visible_ratio = 0.0
+		
+		if screen:
+			screen.visible = true
+		
+		
+		
+		if K == 4:
+			end1.visible = true
+			end1.visible_ratio = 0.0
+			end2.visible = false
+			end2.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(end1, "visible_ratio",1.5,2.0)
+			if Input.is_key_pressed(KEY_J):
+				K = 5
+		
+		if K== 5:
+			end1.visible = false
+			end1.visible_ratio = 0.0
+			end2.visible = true
+			end2.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(end2, "visible_ratio",1.5,2.0)
+			if Input.is_key_pressed(KEY_L):
+				K = 6
+		
+		if K == 6:
+			end2.visible = false
+			end2.visible_ratio = 0.0
+			end3.visible = true
+			end3.visible_ratio = 0.0
+			var tween = create_tween()
+			tween.tween_property(end3, "visible_ratio",1.5,2.0)
+			tobe.visible = true
+			tobe.visible_ratio = 1.0
