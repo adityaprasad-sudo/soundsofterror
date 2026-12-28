@@ -3,6 +3,10 @@ extends CharacterBody3D
 const SPEED = 7.0
 const GRAVITY = 20.0
 const MAX_BUMP_HEIGHT = 0.3 # Tallest bump the character will auto-jump over
+@export var objective1 = Label
+@export var objective2 = Label
+@export var objective3 = Label
+@export var objective4 = Label
 
 @onready var camera = %Camera3D
 
@@ -30,6 +34,12 @@ func _physics_process(delta):
 
 	auto_jump_bump(delta)
 	move_and_slide()
+	
+	#this area containts the sequencing 
+	var timer = 0
+	
+	
+	#this line is the end of sequencing 
 
 func auto_jump_bump(delta: float):
 	if not is_on_floor():
