@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://whtp82t65v5i"]
+
+[ext_resource type="PackedScene" uid="uid://btgej6cfvasid" path="res://assets/streetlamp/singlestreetlamp.glb" id="1_ufbje"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pryp0"]
+emission_enabled = true
+emission = Color(0.999999, 0.8341876, 0.62573916, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6fwnk"]
+albedo_color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+metallic = 1.0
+roughness = 0.6
+
+[node name="singlestreetlamp" unique_id=2043287599 instance=ExtResource("1_ufbje")]
+
+[node name="lightsocket" parent="." index="0" unique_id=1242214781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4681253, 0)
+surface_material_override/0 = SubResource("StandardMaterial3D_pryp0")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="lightsocket" index="0" unique_id=937557498]
+transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, -0.76885176, 3.3348103, 0)
+light_color = Color(0.999999, 0.8341876, 0.62573916, 1)
+light_energy = 6.682
+light_indirect_energy = 4.99
+light_volumetric_fog_energy = 16.0
+light_specular = 5.134
+spot_range = 6.841334
+spot_angle = 26.621786
+
+[node name="Single_arm" parent="." index="1" unique_id=396037119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4681253, 0)
+surface_material_override/0 = SubResource("StandardMaterial3D_6fwnk")

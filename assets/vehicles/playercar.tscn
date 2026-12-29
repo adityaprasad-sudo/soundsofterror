@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b6jpxf2rhamsi"]
+
+[ext_resource type="PackedScene" uid="uid://d2pq2xcl4k4te" path="res://assets/vehicles/2009_bmw_m5_e60.glb" id="1_imddy"]
+
+[node name="2009_bmw_m5_e60" unique_id=72581346 instance=ExtResource("1_imddy")]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 0, 0)

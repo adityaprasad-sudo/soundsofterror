@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://sackmn2t0x3m"]
+
+[ext_resource type="FontFile" uid="uid://lg2al4xsy86m" path="res://font/font.ttf" id="1_16vb0"]
+
+[node name="Control" type="Control" unique_id=1622877565]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=307079234]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Title card" type="Node2D" parent="ColorRect" unique_id=107768760]
+position = Vector2(-202.99998, 101)
+scale = Vector2(1.35, 1.35)
+
+[node name="Label" type="Label" parent="ColorRect/Title card" unique_id=723412270]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 365.5
+offset_top = 105.0
+offset_right = 793.0
+offset_bottom = 169.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_16vb0")
+text = "EP1 Silent Shadows"
+resize_font_to_fit = true
+
+[node name="Label2" type="Label" parent="ColorRect/Title card" unique_id=1441485340]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 363.75
+offset_top = 176.0
+offset_right = 791.25
+offset_bottom = 240.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 1, 0.6561027, 1)
+theme_override_fonts/font = ExtResource("1_16vb0")
+text = "October 14, 2011 - 6:42 PM"
+resize_font_to_fit = true
+
+[node name="CodeOpening" type="Node2D" parent="ColorRect" unique_id=1922531805]
