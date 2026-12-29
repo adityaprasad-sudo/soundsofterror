@@ -23,7 +23,7 @@ func interact() :
 		var tween = create_tween()
 		tween.tween_property(prompt_label3, "visible_ratio",1.0,2.0)
 		script_chapter2.timer = 1.5
-	
+		$"../../CaveOne".play()
 	
 	else:
 		prompt_label2.visible_ratio = 0.0

@@ -15,7 +15,7 @@ func _ready() -> void:
 func interact() :
 	print("you pressed")
 	anime.play("knife")
-
+	$"../KnifeSwirl".play()
 	if prompt_label2:
 		prompt_label2.visible_ratio = 0.0
 		prompt_label2.visible = true

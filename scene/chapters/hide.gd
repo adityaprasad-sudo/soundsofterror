@@ -24,12 +24,13 @@ func interact() :
 		tween.tween_property(prompt_label3, "visible_ratio",1.0,2.0)
 		script_chapter2.timer = 2
 		hide111 = 1
+		
 	else:
 		prompt_label2.visible_ratio = 0.0
 		prompt_label2.visible = true
 		var tween = create_tween()
 		tween.tween_property(prompt_label2, "visible_ratio",1.0,2.0)
-
+		$"../../CaveOne".play()
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("moveup"):

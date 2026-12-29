@@ -22,6 +22,7 @@ func interact() :
 		prompt_label3.visible = true
 		var tween = create_tween()
 		tween.tween_property(prompt_label3, "visible_ratio",1.0,2.0)
+		$"../../CaveOne".play()
 	else:
 		prompt_label2.visible_ratio = 0.0
 		prompt_label2.visible = true

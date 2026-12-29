@@ -9,6 +9,7 @@ func interact() :
 		place.visible = true
 		var tween = create_tween()
 		tween.tween_property(place, "visible_ratio",1.0,2.0)
+		$"../../SharpScare".play()
 		
 func _process(delta):
 	if Input.is_action_pressed("moveup") :

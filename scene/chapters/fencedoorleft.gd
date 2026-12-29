@@ -11,11 +11,11 @@ func interact() :
 	click +=1
 	if click % 2 != 0:
 		anime.play("open")
-		dooropen.play()
+		$"../DoorOpen".play()
 		
 	if click % 2 == 0:
 		anime.play_backwards("open")
-		
+		$"../DoorClose".play()
 
 	
 #	if prompt_label2:

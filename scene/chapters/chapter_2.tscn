@@ -115,10 +115,20 @@
 [ext_resource type="Script" uid="uid://bcx57ww4a31am" path="res://scene/chapters/script.gd" id="104_l5jtb"]
 [ext_resource type="Script" uid="uid://biuabw3ee88cg" path="res://scene/chapters/camera33.gd" id="105_ws5aa"]
 [ext_resource type="AudioStream" uid="uid://wvrg6cycbdvk" path="res://sounds/clicksound1.ogg" id="110_ium2l"]
+[ext_resource type="Script" uid="uid://drpx4k2piobb1" path="res://scene/chapters/chapter2scriptendtry.gd" id="113_nqwq0"]
+[ext_resource type="AudioStream" uid="uid://cqel3f6kcpxaa" path="res://scene/chapters/sharp_scare.ogg" id="114_7nxy5"]
+[ext_resource type="AudioStream" uid="uid://du7yxbgu3xser" path="res://scene/chapters/horror_background.ogg" id="115_nqwq0"]
+[ext_resource type="AudioStream" uid="uid://bxmechwo1e1bx" path="res://scene/chapters/calm_end.ogg" id="116_42crh"]
 [ext_resource type="Script" uid="uid://dkrrao2pg2kve" path="res://scene/chapters/FOOTPRINTFOREST.gd" id="116_gdhr7"]
 [ext_resource type="Script" uid="uid://bjyoh7yoa8nhu" path="res://scene/chapters/FOOTPRINTGLASS.gd" id="117_3ppgj"]
+[ext_resource type="AudioStream" uid="uid://d0nb8b816elbj" path="res://scene/chapters/sliding_chair.ogg" id="117_8vabn"]
+[ext_resource type="AudioStream" uid="uid://b8j25eg5baw8w" path="res://scene/chapters/knife_swirl.ogg" id="118_5ip6h"]
 [ext_resource type="Script" uid="uid://bgg7yupc3dq0q" path="res://scene/chapters/FOOOTPRINTOUT.gd" id="118_6fkjx"]
+[ext_resource type="AudioStream" uid="uid://bfpy8yt4repa3" path="res://scene/chapters/fast_knocks.ogg" id="119_dlj85"]
 [ext_resource type="Texture2D" uid="uid://dt686nu8hjgd0" path="res://scene/chapters/png-clipart-shoe-footprint-big-footprints-text-logo-thumbnail.png" id="119_ybh20"]
+[ext_resource type="AudioStream" uid="uid://c1q114fwhuxgm" path="res://scene/chapters/door_open.ogg" id="120_4aref"]
+[ext_resource type="AudioStream" uid="uid://cvlxerkyyf8vr" path="res://scene/chapters/door_close.ogg" id="121_hpfnd"]
+[ext_resource type="AudioStream" uid="uid://bjkl1o5e16eyb" path="res://scene/chapters/cave_one.ogg" id="122_e8h78"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f387f"]
 resource_name = "model-rc_u1_v1.001"
@@ -13396,7 +13406,7 @@ transform = Transform3D(1, 0, 0, 0, -3.5762787e-07, -0.99999994, 0, 0.99999994, 
 script = ExtResource("66_gdhr7")
 bedbed = NodePath("../../../CanvasLayer/bedbed")
 bedbed1 = NodePath("../../../CanvasLayer/bedbed1")
-script_chapter2 = NodePath("../../../script_chapter2")
+script_chapter2 = NodePath("../../../script_backuptrial")
 
 [node name="Cage" type="Node3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008" unique_id=1717480057]
 transform = Transform3D(1.0000001, -2.9802322e-08, -5.684342e-14, 0, -3.5762787e-07, 1, 0, -1.0000001, -3.5762787e-07, 0.8999996, 0.06656575, -0.39999866)
@@ -13984,7 +13994,7 @@ mesh = SubResource("ArrayMesh_abji0")
 libraries/ = SubResource("AnimationLibrary_tcdkc")
 
 [node name="fencedoorleft" type="StaticBody3D" parent="." unique_id=188608501 node_paths=PackedStringArray("anime", "dooropen")]
-transform = Transform3D(-0.0022821794, 0.0009859604, 4.309771e-11, 0, -1.0866887e-10, 0.002486055, 0.0009859599, 0.0022821804, 9.975731e-11, 3.272448, 0.43746924, -4.274227)
+transform = Transform3D(-0.0022821797, 0.0009859604, 4.309771e-11, 0, -1.0866887e-10, 0.002486055, 0.00098596, 0.0022821804, 9.975731e-11, 3.272448, 0.43746924, -4.274227)
 script = ExtResource("19_mn2o7")
 anime = NodePath("AnimationPlayer")
 dooropen = NodePath("dooropen")
@@ -14120,8 +14130,57 @@ camera1 = NodePath("../CanvasLayer/camera_win")
 camera2 = NodePath("../CanvasLayer/camera_regret")
 bedbed = NodePath("../CanvasLayer/bedbed")
 
+[node name="script_backuptrial" type="Node3D" parent="." unique_id=1986541539 node_paths=PackedStringArray("script_chapter2", "conf5", "objective8", "objective7", "objective6", "bedbed", "screen", "end1", "end2", "end3", "tobe", "sleep")]
+transform = Transform3D(-1.1802075e-08, 0, -0.27, 0, 0.27, 0, 0.27, 0, -1.1802075e-08, 3.6919842, 0.2997715, -5.648113)
+script = ExtResource("113_nqwq0")
+script_chapter2 = NodePath("../script_chapter2")
+conf5 = NodePath("../CanvasLayer/conf5")
+objective8 = NodePath("../CanvasLayer/objective8")
+objective7 = NodePath("../CanvasLayer/objective7")
+objective6 = NodePath("../CanvasLayer/objective6")
+bedbed = NodePath("../CanvasLayer/bedbed")
+screen = NodePath("../CanvasLayer/black")
+end1 = NodePath("../CanvasLayer/end1")
+end2 = NodePath("../CanvasLayer/end2")
+end3 = NodePath("../CanvasLayer/end3")
+tobe = NodePath("../CanvasLayer/tobe")
+sleep = NodePath("../CanvasLayer/bedbed2")
+
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=110110975]
 environment = SubResource("Environment_mn2o7")
+
+[node name="SharpScare" type="AudioStreamPlayer" parent="." unique_id=1954295466]
+stream = ExtResource("114_7nxy5")
+volume_db = -14.53
+parameters/looping = true
+
+[node name="HorrorBackground" type="AudioStreamPlayer" parent="." unique_id=707803860]
+stream = ExtResource("115_nqwq0")
+volume_db = -2.95
+parameters/looping = true
+
+[node name="CalmEnd" type="AudioStreamPlayer" parent="." unique_id=881962961]
+stream = ExtResource("116_42crh")
+
+[node name="SlidingChair" type="AudioStreamPlayer" parent="." unique_id=1597100183]
+stream = ExtResource("117_8vabn")
+
+[node name="KnifeSwirl" type="AudioStreamPlayer" parent="." unique_id=214028718]
+stream = ExtResource("118_5ip6h")
+
+[node name="FastKnocks" type="AudioStreamPlayer" parent="." unique_id=1903295915]
+stream = ExtResource("119_dlj85")
+
+[node name="DoorOpen" type="AudioStreamPlayer" parent="." unique_id=1225291894]
+stream = ExtResource("120_4aref")
+volume_db = -14.014
+
+[node name="DoorClose" type="AudioStreamPlayer" parent="." unique_id=768090126]
+stream = ExtResource("121_hpfnd")
+volume_db = -14.752
+
+[node name="CaveOne" type="AudioStreamPlayer" parent="." unique_id=266277646]
+stream = ExtResource("122_e8h78")
 
 [node name="Door" type="AudioStreamPlayer" parent="." unique_id=129164802]
 stream = SubResource("AudioStreamOggVorbis_ws5aa")
@@ -15023,6 +15082,28 @@ theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
 theme_override_fonts/font = ExtResource("89_2q2vg")
 theme_override_font_sizes/font_size = 22
 text = "its a comfy bed that you always love , if you want to sleep press L , if you want to explore outside press J.."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="bedbed2" type="Label" parent="CanvasLayer" unique_id=503285377]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -152.0
+offset_right = 4.0
+offset_bottom = -109.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0.91679966, 0, 1)
+theme_override_fonts/font = ExtResource("89_2q2vg")
+theme_override_font_sizes/font_size = 22
+text = "you feel really sleepy , you should take a rest  , if you want to sleep press L"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2

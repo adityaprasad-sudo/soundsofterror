@@ -9,33 +9,34 @@ func interact() :
 	
 	print("you pressed")
 	bed_con = false
-	if script_chapter2.timer == 6 :
+	if script_chapter2.timmer == 6 :
 		bed = 1
 		bedbed.visible_ratio = 0.0
 		bedbed.visible = true
 		var tween = create_tween()
-		tween.tween_property(bedbed, "visible_ratio",1.0,1.0)
-
-	else:
+		tween.tween_property(bedbed, "visible_ratio",1.5,2.0)
+	elif script_chapter2:
 		bedbed1.visible_ratio = 0.0
 		bedbed1.visible = true
 		var tween = create_tween()
-		tween.tween_property(bedbed1, "visible_ratio",1.0,3.0)
+		tween.tween_property(bedbed1, "visible_ratio",1.5,2.0)
 
 func _process(_delta: float) -> void:
 	
 	if Input.is_key_pressed(KEY_L) and bed == 1 and not bed_con:
 		bed_con = true
-		script_chapter2.timer = 7
+		script_chapter2.timmer = 8
 		print ("kkkkkkk")
 		bedbed.visible_ratio = 0.0
 		bedbed.visible = false
-
+		$"../../../HorrorBackground".stop()
+		$"../../../SharpScare".stop()
+		$"../../../CalmEnd".play()
 
 	elif Input.is_key_pressed(KEY_J) and bed == 1 and not bed_con:
 		bed_con = true
 		bed = 0
-		script_chapter2.timer = 6
+		script_chapter2.timmer = 6
 		bedbed.visible_ratio = 0.0
 		bedbed.visible = false
 	

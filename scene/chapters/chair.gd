@@ -18,6 +18,7 @@ func _ready() -> void:
 func interact() :
 	print("you pressed")
 	anime.play("chair")
+	$"../../../../SlidingChair".play()
 		
 	if script_chapter2.timer == 2 :
 		prompt_label2.visible = false
@@ -27,7 +28,7 @@ func interact() :
 		tween.tween_property(prompt_label3, "visible_ratio",1.0,2.0)
 		script_chapter2.timer = 3
 		chair1 = 1
-
+		
 	else :
 		prompt_label2.visible_ratio = 0.0
 		prompt_label2.visible = true
