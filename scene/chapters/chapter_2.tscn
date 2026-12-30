@@ -104,7 +104,6 @@
 [ext_resource type="Script" uid="uid://ksg1l82dt6ju" path="res://scene/chapters/livingroomdoor.gd" id="86_kh3c6"]
 [ext_resource type="Script" uid="uid://vh0shpqf4f8s" path="res://scene/chapters/frontdoor.gd" id="87_6fnnj"]
 [ext_resource type="Script" uid="uid://dq4yngw13ia5i" path="res://scene/interactor.gd" id="87_a5aop"]
-[ext_resource type="Texture2D" uid="uid://dxu6ylqgfar8t" path="res://assets/envoiurment/hdr.exr" id="88_uy5qc"]
 [ext_resource type="Script" uid="uid://dadqn2tsugbmy" path="res://scene/chapters/fencedoorright.gd" id="88_xcgy1"]
 [ext_resource type="FontFile" uid="uid://lg2al4xsy86m" path="res://font/font.ttf" id="89_2q2vg"]
 [ext_resource type="Script" uid="uid://cm8pi5dq4wg48" path="res://scene/chapters/hide.gd" id="99_ugfyi"]
@@ -114,12 +113,16 @@
 [ext_resource type="Script" uid="uid://cl3c3vuednig3" path="res://scene/chapters/camera22.gd" id="104_ium2l"]
 [ext_resource type="Script" uid="uid://bcx57ww4a31am" path="res://scene/chapters/script.gd" id="104_l5jtb"]
 [ext_resource type="Script" uid="uid://biuabw3ee88cg" path="res://scene/chapters/camera33.gd" id="105_ws5aa"]
+[ext_resource type="AudioStream" uid="uid://qrswpo7be0i1" path="res://scene/chapters/horrrr.ogg" id="108_ct8tx"]
 [ext_resource type="AudioStream" uid="uid://wvrg6cycbdvk" path="res://sounds/clicksound1.ogg" id="110_ium2l"]
 [ext_resource type="Script" uid="uid://drpx4k2piobb1" path="res://scene/chapters/chapter2scriptendtry.gd" id="113_nqwq0"]
 [ext_resource type="AudioStream" uid="uid://cqel3f6kcpxaa" path="res://scene/chapters/sharp_scare.ogg" id="114_7nxy5"]
+[ext_resource type="AudioStream" uid="uid://cwfs342tsiuo3" path="res://scene/chapters/bush rustle.ogg" id="114_rf2qo"]
 [ext_resource type="AudioStream" uid="uid://du7yxbgu3xser" path="res://scene/chapters/horror_background.ogg" id="115_nqwq0"]
 [ext_resource type="AudioStream" uid="uid://bxmechwo1e1bx" path="res://scene/chapters/calm_end.ogg" id="116_42crh"]
 [ext_resource type="Script" uid="uid://dkrrao2pg2kve" path="res://scene/chapters/FOOTPRINTFOREST.gd" id="116_gdhr7"]
+[ext_resource type="AudioStream" uid="uid://hyyhauu0e0u8" path="res://scene/chapters/call end.ogg" id="116_l6bau"]
+[ext_resource type="AudioStream" uid="uid://hu1aaujr65du" path="res://scene/chapters/call start.ogg" id="117_2c556"]
 [ext_resource type="Script" uid="uid://bjyoh7yoa8nhu" path="res://scene/chapters/FOOTPRINTGLASS.gd" id="117_3ppgj"]
 [ext_resource type="AudioStream" uid="uid://d0nb8b816elbj" path="res://scene/chapters/sliding_chair.ogg" id="117_8vabn"]
 [ext_resource type="AudioStream" uid="uid://b8j25eg5baw8w" path="res://scene/chapters/knife_swirl.ogg" id="118_5ip6h"]
@@ -129,6 +132,24 @@
 [ext_resource type="AudioStream" uid="uid://c1q114fwhuxgm" path="res://scene/chapters/door_open.ogg" id="120_4aref"]
 [ext_resource type="AudioStream" uid="uid://cvlxerkyyf8vr" path="res://scene/chapters/door_close.ogg" id="121_hpfnd"]
 [ext_resource type="AudioStream" uid="uid://bjkl1o5e16eyb" path="res://scene/chapters/cave_one.ogg" id="122_e8h78"]
+[ext_resource type="Shader" uid="uid://cvd0x7lon1ur6" path="res://addons/sky_3d/shaders/SkyMaterial.gdshader" id="129_xvctj"]
+[ext_resource type="Texture2D" uid="uid://cfqk60lpl5ljv" path="res://addons/sky_3d/assets/resources/SNoise.tres" id="130_ge6nt"]
+[ext_resource type="Texture2D" uid="uid://cecwdqjol0ckd" path="res://addons/sky_3d/assets/textures/noiseClouds.png" id="131_440k8"]
+[ext_resource type="Texture2D" uid="uid://2r8ylu6rg5dp" path="res://addons/sky_3d/assets/thirdparty/textures/moon/MoonMap.png" id="132_rf2qo"]
+[ext_resource type="Texture2D" uid="uid://djpfuyxkryegn" path="res://addons/sky_3d/assets/textures/noise.jpg" id="133_mvhdj"]
+[ext_resource type="Texture2D" uid="uid://bm7dot7t7u1q4" path="res://addons/sky_3d/assets/thirdparty/textures/milkyway/StarField.jpg" id="134_su0cy"]
+[ext_resource type="Texture2D" uid="uid://c1vwcdcdvb74a" path="res://addons/sky_3d/assets/thirdparty/textures/milkyway/Milkyway.jpg" id="135_ct8tx"]
+[ext_resource type="Script" uid="uid://deo0gxkmk2ahd" path="res://addons/sky_3d/src/Sky3D.gd" id="136_l6bau"]
+[ext_resource type="Script" uid="uid://b4tkplvh7fq40" path="res://addons/sky_3d/src/SkyDome.gd" id="137_2c556"]
+[ext_resource type="Script" uid="uid://cjmkcj8hwm7ts" path="res://addons/sky_3d/src/TimeOfDay.gd" id="138_gsb1g"]
+[ext_resource type="PackedScene" uid="uid://whtp82t65v5i" path="res://assets/streetlamp/lamp.tscn" id="139_6vfop"]
+[ext_resource type="Script" uid="uid://dfx6p0pwbks48" path="res://scene/chapters/spotlightoptimization.gd" id="140_c744i"]
+[ext_resource type="PackedScene" uid="uid://b0fx6bppp70yv" path="res://assets/kitchen/cabinet1.tscn" id="141_khnkx"]
+[ext_resource type="PackedScene" uid="uid://croesebjt0l15" path="res://assets/kitchen/oven.tscn" id="142_v5awf"]
+[ext_resource type="PackedScene" uid="uid://ccotwyimgkfxv" path="res://assets/kitchen/refrigerator.tscn" id="143_4fv7u"]
+[ext_resource type="PackedScene" uid="uid://c5jq4jd5xr03c" path="res://assets/kitchen/Lshapewithflaucet.tscn" id="144_oqemf"]
+[ext_resource type="Shader" uid="uid://dvvvyipsm134c" path="res://scene/chapters/chromaticabrevation.gdshader" id="145_ge6nt"]
+[ext_resource type="PackedScene" uid="uid://bat0h5s3lfqru" path="res://addons/M.A.V.S/Vehicle/GT30/playercar.tscn" id="146_440k8"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f387f"]
 resource_name = "model-rc_u1_v1.001"
@@ -1986,10 +2007,10 @@ tracks/0/path = NodePath(".:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.82, 1.55, 2.55, 3.5),
+"times": PackedFloat32Array(0, 0.52, 1.55, 2.57, 3.5),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1),
 "update": 0,
-"values": [Vector3(2.875924, -0.27174854, 1.3670082), Vector3(2.875924, -0.27174854, 1.3670082), Vector3(2.875924, -0.27174854, 1.3670082), Vector3(3.3388467, -0.5987842, 1.1730013), Vector3(3.3388467, -0.5987842, 1.1730013)]
+"values": [Vector3(2.875924, -0.27174854, 1.3670082), Vector3(2.875924, -0.27174854, 1.3670082), Vector3(2.875924, -0.27174854, 1.3670082), Vector3(3.3388467, -0.29831934, 1.1730013), Vector3(3.5736823, -0.3074813, 1.1730013)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -1998,10 +2019,10 @@ tracks/1/path = NodePath(".:rotation")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.82, 1.55, 2.55, 3.5),
+"times": PackedFloat32Array(0, 0.82, 1.55, 2.57, 3.5),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1),
 "update": 0,
-"values": [Vector3(-1.5707964, 0, 0), Vector3(-1.2460593, -0.6446617, 0.65010357), Vector3(-1.0630516, -1.1529794, 1.2114134), Vector3(-0.6028173, -0.9984357, 0.92670083), Vector3(-0.24472953, -1.0485332, 0.9905063)]
+"values": [Vector3(-1.5707964, 0, 0), Vector3(-1.2460593, -0.6446617, 0.65010357), Vector3(-1.0630516, -1.1529794, 1.2114134), Vector3(-0.5952786, -0.99949044, 0.9280441), Vector3(-0.24472953, -1.0485332, 0.9905063)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_4s7h0"]
@@ -2638,9 +2659,6 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_573kh")
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_orsoq"]
-size = Vector3(1.2991638, 0.6958008, 0.14013672)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i4fre"]
 resource_name = "Material.006"
@@ -4281,9 +4299,6 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_pwlcf")
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_kpdiv"]
-size = Vector3(1.7504578, 0.60961914, 0.71017456)
-
 [sub_resource type="BoxShape3D" id="BoxShape3D_l5jtb"]
 size = Vector3(1.4636383, 0.4811859, 0.6482849)
 
@@ -4619,7 +4634,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 1),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector3(-1.5707964, -2.674031, 0), Vector3(-1.5707964, -5.2359877, 0)]
+"values": [Vector3(-1.5707964, -2.674031, 0), Vector3(-1.5707964, -4.5465827, 0)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_lrrgt"]
@@ -4995,26 +5010,187 @@ size = Vector3(1.3227539, 3.6113281, 1)
 [sub_resource type="BoxShape3D" id="BoxShape3D_lrrgt"]
 size = Vector3(1.2666016, 4.8778076, 1)
 
-[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_dclq7"]
-panorama = ExtResource("88_uy5qc")
+[sub_resource type="Animation" id="Animation_440k8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../FORESTmore/trees/Cylinder_052_Material_0_1405:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.8832902, -2.2408872, -25.456314)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../FORESTmore/trees/Cylinder_052_Material_0_363:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.06781471, 0.010329217, -25.814383)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../FORESTmore/trees/Cylinder_052_Material_0_596:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.14794338, -0.019836985, -24.551474)]
+}
 
-[sub_resource type="Sky" id="Sky_j64g3"]
-sky_material = SubResource("PanoramaSkyMaterial_dclq7")
-process_mode = 3
+[sub_resource type="Animation" id="Animation_rf2qo"]
+resource_name = "SCARE"
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../FORESTmore/trees/Cylinder_052_Material_0_1405:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0202),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.8832902, -2.2408872, -25.456314), Vector3(0.68956435, -2.240887, -25.523546)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../FORESTmore/trees/Cylinder_052_Material_0_363:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.73333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.06781471, 0.010329217, -25.814383), Vector3(-0.26154053, 0.0103295, -25.881615)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../FORESTmore/trees/Cylinder_052_Material_0_596:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.14794338, -0.019836985, -24.551474), Vector3(-0.34166944, -0.019836694, -24.618704)]
+}
 
-[sub_resource type="Environment" id="Environment_mn2o7"]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mvhdj"]
+_data = {
+&"RESET": SubResource("Animation_440k8"),
+&"SCARE": SubResource("Animation_rf2qo")
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_008qj"]
+shader = ExtResource("129_xvctj")
+shader_parameter/sky_visible = true
+shader_parameter/color_correction = Vector2(0, 1)
+shader_parameter/ground_color = Color(0.3, 0.3, 0.3, 1)
+shader_parameter/horizon_offset = 0.0
+shader_parameter/atm_darkness = 0.5
+shader_parameter/atm_sun_intensity = 18.0
+shader_parameter/atm_day_tint = Color(0.807843, 0.909804, 1, 1)
+shader_parameter/atm_horizon_light_tint = Color(0.980392, 0.635294, 0.462745, 1)
+shader_parameter/atm_night_tint = Color(0.07033419, 0.08341985, 0.10468356, 0.41709924)
+shader_parameter/atm_level_params = Vector3(1, 0, 0)
+shader_parameter/atm_thickness = 0.7
+shader_parameter/atm_beta_ray = Vector3(5.804544e-06, 1.3562913e-05, 3.311258e-05)
+shader_parameter/atm_beta_mie = Vector3(3.038e-08, 3.038e-08, 3.038e-08)
+shader_parameter/sun_light_color = Color(0.98, 0.523, 0.294, 1)
+shader_parameter/sun_disk_color = Color(0.996094, 0.541334, 0.140076, 1)
+shader_parameter/sun_disk_intensity = 30.0
+shader_parameter/sun_disk_size = 0.02
+shader_parameter/atm_sun_mie_tint = Color(1, 1, 1, 1)
+shader_parameter/atm_sun_mie_intensity = 1.0
+shader_parameter/atm_sun_partial_mie_phase = Vector3(0.36, 1.64, 1.6)
+shader_parameter/moon_color = Color(1, 1, 1, 1)
+shader_parameter/moon_texture = ExtResource("132_rf2qo")
+shader_parameter/moon_texture_alignment = Vector3(7, 1.4, 4.8)
+shader_parameter/moon_texture_flip_u = false
+shader_parameter/moon_texture_flip_v = false
+shader_parameter/moon_size = 0.07
+shader_parameter/atm_moon_mie_tint = Color(0.137255, 0.184314, 0.292196, 1)
+shader_parameter/atm_moon_mie_intensity = 0.0
+shader_parameter/atm_moon_partial_mie_phase = Vector3(0.36, 1.64, 1.6)
+shader_parameter/starmap_color = Color(0.709804, 0.709804, 0.709804, 0.854902)
+shader_parameter/starmap_texture = ExtResource("135_ct8tx")
+shader_parameter/starmap_flip_u = false
+shader_parameter/starmap_flip_v = false
+shader_parameter/starmap_alignment = Vector3(2.68288, -0.25891, 0.40101)
+shader_parameter/star_rotation_offset = 9.38899
+shader_parameter/star_rotation = -9.63833189861198
+shader_parameter/star_tilt = -1.2915436464758039
+shader_parameter/star_field_color = Color(1, 1, 1, 1)
+shader_parameter/star_field_texture = ExtResource("134_su0cy")
+shader_parameter/star_scintillation = 0.75
+shader_parameter/star_scintillation_speed = 0.01
+shader_parameter/noise_tex = ExtResource("133_mvhdj")
+shader_parameter/clouds_night_color = Color(0.090196, 0.094118, 0.129412, 1)
+shader_parameter/cirrus_visible = true
+shader_parameter/cirrus_intensity = 2.0
+shader_parameter/cirrus_coverage = 0.5
+shader_parameter/cirrus_thickness = 1.7
+shader_parameter/cirrus_absorption = 2.0
+shader_parameter/cirrus_sky_tint_fade = 0.5
+shader_parameter/cirrus_size = 1.0
+shader_parameter/cirrus_uv = Vector2(0.16, 0.11)
+shader_parameter/cirrus_position1 = Vector2(0.41651917, 0.00016550037)
+shader_parameter/cirrus_position2 = Vector2(0.41651917, 0.00016550037)
+shader_parameter/cirrus_texture = ExtResource("130_ge6nt")
+shader_parameter/cumulus_visible = true
+shader_parameter/cumulus_intensity = 0.715
+shader_parameter/cumulus_coverage = 0.55
+shader_parameter/cumulus_thickness = 0.0243
+shader_parameter/cumulus_absorption = 2.0
+shader_parameter/cumulus_noise_freq = 2.7
+shader_parameter/cumulus_sky_tint_fade = 0.0
+shader_parameter/cumulus_size = 0.5
+shader_parameter/cumulus_position = Vector2(228.48186, 0.00084948144)
+shader_parameter/cumulus_texture = ExtResource("131_440k8")
+shader_parameter/cumulus_partial_mie_phase = Vector3(0.957564, 1.042436, 0.412)
+shader_parameter/cumulus_mie_intensity = 1.0
+shader_parameter/show_azimuthal_grid = false
+shader_parameter/azimuthal_grid_color = Color(0.87058824, 0.72156864, 0.5294118, 1)
+shader_parameter/azimuthal_grid_rotation_offset = 0.03
+shader_parameter/show_equatorial_grid = false
+shader_parameter/equatorial_grid_color = Color(0, 0.75, 1, 1)
+shader_parameter/equatorial_grid_rotation_offset = 0.03
+shader_parameter/moon_matrix = Basis(-0.2693788, 0.92572796, 0.2654482, 0.4576561, 0.3655797, -0.81049514, -0.8473405, -0.09684622, -0.5221445)
+
+[sub_resource type="Sky" id="Sky_0j4pb"]
+sky_material = SubResource("ShaderMaterial_008qj")
+
+[sub_resource type="Environment" id="Environment_nf0ut"]
 background_mode = 2
-sky = SubResource("Sky_j64g3")
+sky = SubResource("Sky_0j4pb")
+ambient_light_source = 3
+ambient_light_color = Color(0.35, 0.22193067, 0.16902032, 1)
+ambient_light_sky_contribution = 0.7
+reflected_light_source = 2
+tonemap_mode = 3
+tonemap_white = 6.0
 glow_enabled = true
-glow_intensity = 2.99
-glow_bloom = 0.21
-fog_enabled = true
-fog_mode = 1
-fog_light_color = Color(0.33289698, 0.24770436, 0.16629624, 1)
-fog_light_energy = 0.72
-fog_density = 1.0
-fog_depth_curve = 0.6830204
-adjustment_saturation = 0.9
+glow_intensity = 1.54
+glow_bloom = 0.34
+glow_hdr_threshold = 0.65
+glow_hdr_luminance_cap = 12.7
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_degj3"]
 
 [sub_resource type="OggPacketSequence" id="OggPacketSequence_a1ohm"]
 packet_data = Array[Array]([[PackedByteArray("AXZvcmJpcwAAAAABgLsAAAAAAACAOAEAAAAAALgB")], [PackedByteArray("A3ZvcmJpcwwAAABMYXZmNjMuMS4xMDEBAAAAHgAAAGVuY29kZXI9TGF2YzYzLjEuMTAxIGxpYnZvcmJpcwE="), PackedByteArray("BXZvcmJpcyJCQ1YBAEAAACRzGCpGpXMWhBAaQlAZ4xxCzmvsGUJMEYIcMkxbyyVzkCGkoEKIWyiB0JBVAABAAACHQXgUhIpBCCGEJT1YkoMnPQghhIg5eBSEaUEIIYQQQgghhBBCCCGERTlokoMnQQgdhOMwOAyD5Tj4HIRFOVgQgydB6CCED0K4moOsOQghhCQ1SFCDBjnoHITCLCiKgsQwuBaEBDUojILkMMjUgwtCiJqDSTX4GoRnQXgWhGlBCCGEJEFIkIMGQcgYhEZBWJKDBjm4FITLQagahCo5CB+EIDRkFQCQAACgoiiKoigKEBqyCgDIAAAQQFEUx3EcyZEcybEcCwgNWQUAAAEACAAAoEiKpEiO5EiSJFmSJVmSJVmS5omqLMuyLMuyLMsyEBqyCgBIAABQUQxFcRQHCA1ZBQBkAAAIoDiKpViKpWiK54iOCISGrAIAgAAABAAAEDRDUzxHlETPVFXXtm3btm3btm3btm3btm1blmUZCA1ZBQBAAAAQ0mlmqQaIMAMZBkJDVgEACAAAgBGKMMSA0JBVAABAAACAGEoOogmtOd+c46BZDppKsTkdnEi1eZKbirk555xzzsnmnDHOOeecopxZDJoJrTnnnMSgWQqaCa0555wnsXnQmiqtOeeccc7pYJwRxjnnnCateZCajbU555wFrWmOmkuxOeecSLl5UptLtTnnnHPOOeecc84555zqxekcnBPOOeecqL25lpvQxTnnnE/G6d6cEM4555xzzjnnnHPOOeecIDRkFQAABABAEIaNYdwpCNLnaCBGEWIaMulB9+gwCRqDnELq0ehopJQ6CCWVcVJKJwgNWQUAAAIAQAghhRRSSCGFFFJIIYUUYoghhhhyyimnoIJKKqmooowyyyyzzDLLLLPMOuyssw47DDHEEEMrrcRSU2011lhr7jnnmoO0VlprrbVSSimllFIKQkNWAQAgAAAEQgYZZJBRSCGFFGKIKaeccgoqqIDQkFUAACAAgAAAAABP8hzRER3RER3RER3RER3R8RzPESVREiVREi3TMjXTU0VVdWXXlnVZt31b2IVd933d933d+HVhWJZlWZZlWZZlWZZlWZZlWZYgNGQVAAACAAAghBBCSCGFFFJIKcYYc8w56CSUEAgNWQUAAAIACAAAAHAUR3EcyZEcSbIkS9IkzdIsT/M0TxM9URRF0zRV0RVdUTdtUTZl0zVdUzZdVVZtV5ZtW7Z125dl2/d93/d93/d93/d93/d9XQdCQ1YBABIAADqSIymSIimS4ziOJElAaMgqAEAGAEAAAIriKI7jOJIkSZIlaZJneZaomZrpmZ4qqkBoyCoAABAAQAAAAAAAAIqmeIqpeIqoeI7oiJJomZaoqZoryqbsuq7ruq7ruq7ruq7ruq7ruq7ruq7ruq7ruq7ruq7ruq7ruq4LhIasAgAkAAB0JEdyJEdSJEVSJEdygNCQVQCADACAAAAcwzEkRXIsy9I0T/M0TxM90RM901NFV3SB0JBVAAAgAIAAAAAAAAAMybAUy9EcTRIl1VItVVMt1VJF1VNVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVN0zRNEwgNWQkAAAEA0FpzzK2XjkHorJfIKKSg10455qTXzCiCnOcQMWOYx1IxQwzGlkGElAVCQ1YEAFEAAIAxyDHEHHLOSeokRc45Kh2lxjlHqaPUUUqxplo7SqW2VGvjnKPUUcoopVpLqx2lVGuqsQAAgAAHAIAAC6HQkBUBQBQAAIEMUgophZRizinnkFLKOeYcYoo5p5xjzjkonZTKOSedkxIppZxjzinnnJTOSeack9JJKAAAIMABACDAQig0ZEUAECcA4HAcTZM0TRQlTRNFTxRd1xNF1ZU0zTQ1UVRVTRRN1VRVWRZNVZYlTTNNTRRVUxNFVRVVU5ZNVbVlzzRt2VRV3RZV1bZlW/Z9V5Z13TNN2RZV1bZNVbV1V5Z1XbZt3Zc0zTQ1UVRVTRRV11RV2zZV1bY1UXRdUVVlWVRVWXZdWddVV9Z9TRRV1VNN2RVVVZZV2dVlVZZ1X3RV3VZd2ddVWdZ929aFX9Z9wqiqum7Krq6rsqz7si77uu3rlEnTTFMTRVXVRFFVTVe1bVN1bVsTRdcVVdWWRVN1ZVWWfV91ZdnXRNF1RVWVZVFVZVmVZV13ZVe3RVXVbVV2fd90XV2XdV1YZlv3hdN1dV2VZd9XZVn3ZV3H1nXf90zTtk3X1XXTVXXf1nXlmW3b+EVV1XVVloVflWXf14XheW7dF55RVXXdlF1fV2VZF25fN9q+bjyvbWPbPrKvIwxHvrAsXds2ur5NmHXd6BtD4TeGNNO0bdNVdd10XV+Xdd1o67pQVFVdV2XZ91VX9n1b94Xh9n3fGFXX91VZFobVlp1h932l7guVVbaF39Z155htXVh+4+j8vjJ0dVto67qxzL6uPLtxdIY+AgAABhwAAAJMKAOFhqwIAOIEABiEnENMQYgUgxBCSCmEkFLEGITMOSkZc1JCKamFUlKLGIOQOSYlc05KKKGlUEpLoYTWQimxhVJabK3VmlqLNYTSWiiltVBKi6mlGltrNUaMQcick5I5J6WU0loopbXMOSqdg5Q6CCmllFosKcVYOSclg45KByGlkkpMJaUYQyqxlZRiLCnF2FpsucWYcyilxZJKbCWlWFtMObYYc44Yg5A5JyVzTkoopbVSUmuVc1I6CCllDkoqKcVYSkoxc05KByGlDkJKJaUYU0qxhVJiKynVWEpqscWYc0sx1lBSiyWlGEtKMbYYc26x5dZBaC2kEmMoJcYWY66ttRpDKbGVlGIsKdUWY629xZhzKCXGkkqNJaVYW425xhhzTrHlmlqsucXYa2259Zpz0Km1WlNMubYYc465BVlz7r2D0FoopcVQSoyttVpbjDmHUmIrKdVYSoq1xZhza7H2UEqMJaVYS0o1thhrjjX2mlqrtcWYa2qx5ppz7zHm2FNrNbcYa06x5Vpz7r3m1mMBAAADDgAAASaUgUJDVgIAUQAABCFKMQahQYgx56Q0CDHmnJSKMecgpFIx5hyEUjLnIJSSUuYchFJSCqWkklJroZRSUmqtAACAAgcAgAAbNCUWByg0ZCUAkAoAYHAcy/I8UTRV2XYsyfNE0TRV1bYdy/I8UTRNVbVty/NE0TRV1XV13fI8UTRVVXVdXfdEUTVV1XVlWfc9UTRVVXVdWfZ901RV1XVlWbaFXzRVV3VdWZZl31hd1XVlWbZ1WxhW1XVdWZZtWzeGW9d13feFYTk6t27ruu/7wvE7xwAA8AQHAKACG1ZHOCkaCyw0ZCUAkAEAQBiDkEFIIYMQUkghpRBSSgkAABhwAAAIMKEMFBqyEgCIAgAACJFSSimNlFJKKaWRUkoppZQSQgghhBBCCCGEEEIIIYQQQgghhBBCCCGEEEIIIYQQQggFAPhPOAD4P9igKbE4QKEhKwGAcAAAwBilmHIMOgkpNYw5BqGUlFJqrWGMMQilpNRaS5VzEEpJqbXYYqycg1BSSq3FGmMHIaXWWqyx1po7CCmlFmusOdgcSmktxlhzzr33kFJrMdZac++9l9ZirDXn3IMQwrQUY6659uB77ym2WmvNPfgghFCx1Vpz8EEIIYSLMffcg/A9CCFcjDnnHoTwwQdhAAB3gwMARIKNM6wknRWOBhcashIACAkAIBBiijHnnIMQQgiRUow55xyEEEIoJVKKMeecgw5CCCVkjDnnHIQQQiillIwx55yDEEIJpZSSOecchBBCKKWUUjLnoIMQQgmllFJK5xyEEEIIpZRSSumggxBCCaWUUkopIYQQQgmllFJKKSWEEEIJpZRSSimlhBBKKKWUUkoppZQQQimllFJKKaWUEkIopZRSSimllJJCKaWUUkoppZRSUiillFJKKaWUUkoJpZRSSimllJRSSQUAABw4AAAEGEEnGVUWYaMJFx6AQkNWAgBAAAAUxFZTiZ1BzDFnqSEIMaipQkophjFDyiCmKVMKIYUhc4ohAqHFVkvFAAAAEAQACAgJADBAUDADAAwOED4HQSdAcLQBAAhCZIZINCwEhweVABExFQAkJijkAkCFxUXaxQV0GeCCLu46EEIQghDE4gAKSMDBCTc88YYn3OAEnaJSBwEAAAAAYAAADwAAxwUQEdEcRobGBkeHxwdISAAAAAAAuADABwDAIQJERDSHkaGxwdHh8QESEgAAAAAAAAAAAAQEBAAAAAAAAgAAAAQE")], [PackedByteArray("AA=="), PackedByteArray("+rU81867ET+B4thQK57rLs/dk5fTntisa4C6DkglGwIigwH1m83ra1vMov08xk0Vx9f/PwRO239cetb2UXmxs/Iwo/j/0fTdP0lURpOimlEZRf1XA89F7P/3eI8eZT5b2oLijtmrJ5iYVDPogL8uf/+OTzJydlnp9W7jw3QyCPBvl5ABnAzyd5y7A9gAThl3Hz/+/gVAxckgwP2YAA=="), PackedByteArray("nrYsuieVAQLUgOyo8yFr21adnunRsxkRwdI/xttVv+NuDf+d2O1nc49dmxkPblki+4qt9/3+EkQTOndarT3w3Vf2VOMd6sHeZNvCeO2ZEa7rUljaMnb/7tzeWFXF/dUe2nomzRkrr1pw5pFBtbEysSR7JRwMmelXLkb6Bsirx9Qr7aFiAOXex1ABKMNg/G7hqqHADhU4V9MpnArQnUAD"), PackedByteArray("3rcc+amgmQRA09cRYyMz9KHnlKKZG5BJ7rIREcHs8fv+F5Ny3/QfSV4+JVrsvUssbPu3nSHuVC0pt4421bYMnDH/jR/GuvcD20T2jP6n4z31fKM5FDaeoU4hx45+MYvrsmfdZgHxBxFf4ihYFPYoXe3P6loEz9BTVwQL7EAAOBfAKCcN9IahAvQSARb9oR8dwDKgBws="), PackedByteArray("3ric6ZTowYAENaXXJ9HCER3SGBwpWSD9zChkG8Foy/ncqsyEMeTWp6uw9G/2RmO6c2fX1Gkiq/S/zqPSGSKcwr0ls5pGFR4Gm9kwflRq1UssmUFIV5t+uBya9jTghOWBmcNB7S2+ey18y4gECJeDDyV4e5uxzZEgBP8i7Oi0Yl/DrPmhqxpMgDfjkcCgt7klAB7Iv68LixVO4DvtedkAhgA="), PackedByteArray("vriscIw4yVhRRqiZXB+48SdXdMJKAGSmqRmZiGDunj7/RjLe/xIz7E6UFpZ4SpbmvgXtgmgP4q6V1BzneFxWVb8cP4L4vYFzO4vCQ28P5p9npC3pVsNBejThPCGWIVNsxqwVUUEjWY/rKriVgkyAJfZSSqSWTL1lLNgKhDfs3FcfvKHmbDLhWAhgN/pdNsNUwt1gawxAAod3sgBI0Ao6AA=="), PackedByteArray("3vicuCl6jDKwoVY8lWov+zv7wFqbEmgyM6OQAJIIRrrGXOtq6arNj1tC5KtL6X1di1kUte8I0RGuOXYe+9zefeO2fTqQ1IOjVdse3HPfU4P0+/Fekh5GxBv4xV3CXO0smvZNWsMO1Oc6kQoeqL7lDCqmkZkMo5boZpe62ciWfnKgYf4dA0xnLMBDBd4UAPhfdCoFgA6wAA=="), PackedByteArray("vijtyhpzGEmzlbFbeFtbc/4ulQhrCaxFZnbHDEEgGCEuPSTmi6em1rufPRXNGpgcTRMbAKLqf15EXFtKbeofwPoFR5mngHSD2I/M8sZlluyRVjdgXw/psIL4zzHEGIaZ9Lm8Xgds23f5lCnoQqTkiOLVs2Hp11GoY7Z1hFlBFXUXG3tCvBTGB02jcbpO7gEmJQBYtJmOQUKhAw=="), PackedByteArray("vjiFyiPyFdy2KWOW7TY8Fdp73FdKIXUi0JboxguNQwEIMNM6Qo5L7xbblyUxd1mUk1dzhpQEEGs9+z9rbDI7yDAFU+BRvAK4LtELa+tzHfWDg51gTPJM8hL/Fxz3jOWggEMsbRXhVL7aZyDTCZ3eMxrlomCg/8H5hW4G0i27er3Vx0RjQF/uDu7RJk1iFIxuiZOEeyMCJBIa"), PackedByteArray("PlnF5D1pF2zNUCS1G5PrtV6iPgv20YQEgjSFpiUHhgBB67Wb/+VcYrp9nna5VqXiIqandpyUOT++Z9ogMGN68b9NByJK7MEW+fKMBFQmjz5y1HGYUHqyOHEzvMY5A8zZAF5MPNM9sdSmgzCNq0LCMwNpjVsMmxwQGBu1skPuduHj2yuKVJAmKJgg52Ar3wv56ke3JqZsaVWcaoAGQAM="), PackedByteArray("3mjlrY/YyXg6mrLUboyn1E7GeaVA3a2pgaB7ZKOaHajAANSmzyS/HV0r8eOs8Ma4RKKhaqEAptC3z6e7pcyQv+9lty1tdPYuVb/+lJ9SKmMFxkQ77iR6ZS7XEqugmATopCkKF7ecsccUeViYsEwgzUSQYgqjRiZRWSY79BReIute6TB2u8XogdOOq3Gtpq48sGsFp08hABIA"), PackedByteArray("3khV7WdsKba32yEkqD25bbMf1+8pcBAdAmuJYXy/ETIBAbyWsub0ve38YuPPZ55GDIvG8CwDDFWcwhurAAgZ7be/jZzwdbjqe8mQvrXc5DzmLUU+gSqSyU0m+ZoKBdvkt4smovWs3PvHKQASknEtw3LKUQLssmT8tk1wJgvOeqhYqbVwYgij92BvcRUsKird3Q/0AgACAACsBAA="), PackedByteArray("fmnluHtyYZiOP2Niuw1PYdKfvUeTaks0tEX3PD8pMhgCSCzzu6T5Dm5tf2m0/nlKY9FrCBElq2okm+ceUO+b89UrGnGgx8k1/M7hCUypd+3FpP22WLXUQBT5lusMpHgHKuEYN2oTu3YWU4sg420KjEHdYqfy6A7khpJTDvqwm0QZdVugO8tRaHdnww+BsABnd8aOZdYAENAA"), PackedByteArray("fnklyWtG4didwR1Aau3wWhamGhltsx/nVsNqawNAgmyXUIygAgNIPxM1XxFpMzwvlm2mVvSFFicoBVzUmJ66QieTnCxNXuZ+XEd1jOzl8z+7Q3CjX0PPSYwwPT/YF+O23s7LdPO626fOmIy+eXacAF/xbNkVOPZar5NLfBBoFrY759YCr7jA4he3Zag4pU8A4L4KwLgAEAA="), PackedByteArray("vokluWsyHMdM/xVT7Rae7MOd8Whih1OrCUNaw/OyIyIYADDrHWKsjtfunlIiC8GWrafGF5UxuPA155gE0BMzOD4RBX2u71ySRxIoKmiN2f98nZ08Mo2F8Sxk+WciYkziyTkp5G2fGXmC6Qo51IcFyBMX91qDXdfUlT2kDHbcOQHaIQXTOce9lBDuOAB8YMcA"), PackedByteArray("3nnliVsGdwx3+OcQUu2D5HZof9hEmM2JBIsssXSQAMEQANjfXWX3F/3KaWKzSeX5eG3UdLVJgMyET67YvijSi9P4wwmwFn1QgnfFU9e3W88JpwBcqdX3nV4iVVEp518yhIPqCoC3cmJ6ve/Zx04ABasd3RZPtW81/dXsMGSxhjxsd7tIc2ufbPpSSOhmwt0TnDMA"), PackedByteArray("folVuXtsOIYR/4zU2uGJXn8nytZp0juplFKQI4AGWHhlIDKowIC683zy7WhK70VmWNxE7bDIYcX0PzzVDCUIwggQSx9dzUwFllJo4vxlZ9piduDDAvdG3zAQfAx1Z2+KeDKOECZUMugqw7KHX3GYAoCHGsTgzYhCrFiiZR+BDmsNAFUYeXf4AlABMq/5DtsA7FM4GWRhRQBw7w8rAA=="), PackedByteArray("XplVlVuScDTTn5FaezyFSXePS5MKL5oSgbYBIECmsUAkgCGA99dUo8TSG+WM1lwtc06KIylKUKBpS5uLEYQRZK8vuuXIRDpG5a0e1tq+jIzyRQzfsXaS/WzHdCsnu6m6ZEKt9j2n/lwLJ0+PeoGcp0h7SpwkTieaHaA9FfjYwHnpRbetZwhOOaTjBLCVJeG3wIOaMwCqZgAA"), PackedByteArray("PnlV7W3QAC1+kdpNvGa66XkFSHO2LYW0GOT0aggRQQUgly1n79HTWtW+hGqE6gTxMEEA5JqoHvIFiYsgD+dPcKWMi7wD2Shzd4ow4ZC04mDFWvKGUTDbLYd0whuEzlPQGBpbGyO9CCYACp5n84cf8qLmBGrRN/s/CAYaWOHRQkYTLG6rYUi2D93ApH473KF8fgDAVwEAAA=="), PackedByteArray("HnkNlGuyCEwt/lnk2uMps9I/6lFIs8K7ti2x2gEsCQBrLSP6VREsMFABMMzp/j8NLFuIbd9xL42vL7bUC3Cf4tGLBXANAKHQGTySQycRGA9pbzd0B8A2gMxDzRDUZmqSMfVcWfh9FYd4vtiRQ21S2Wu6MG3ijcvtzTmSsEcndR3BMfuBNpKJWDdyY0LPkyWRV8NrAF8ALe5T1Y/DKSs8bxcAAA=="), PackedByteArray("fplVlGuScAy3H8R2E2+Z8Od9QkqnTrGB1Nrwe4aMBDBQAfi+165rTCWZT5deRs3VG2vlepfdGGjzbXrMHISpadxeJwmoL9pVdbCT3oIM02ld29wA4+FKpkeBgSL1OE6ASe4nx5OBQASuT3BhvETr0ItrkoJqa08e2cL1jwXgTjhiawQlg6OmYvIjNrQbqVqfbAL6AthjhrPmdwEAAA=="), PackedByteArray("nnlVuG1GdxzNn5FmN8YTHhP5pJRqcyIAopcwa4aMYAAvzKymcVV0aeMMUuHNZmqgCd1tIGdcm9ebJQTSRbz+d1Fh6mrQYUQDiMblyPZ8DcRQNNyRS4OiN2ODHu5GzE0fcesxRKm3+1XwNYJzgp9PLzA0ta5G4uEgI8aThdc2bo5ExcDd2qSdqVA8LvzBbp5tZnQG1Y0bAHgKAA=="), PackedByteArray("vnnluDOZBprkx8FItlt4Yi+3Y1MKpctSoC3RffmNLAcqAHDvy5+JRq+pmb8hOmWmktbJDjMlgZm+ztaGA3jGwMNvYwm7qrGyY9+HqWr5Z8AEcWcH8ZaxEGH0eZieRJvyT0M1eKuPtwkzmRTMyozifhejMwgySJehpS7Y0EQLc8m113AB4DJYOZDgP+YMAEBlwvACgBcK"), PackedByteArray("Xonl+SO5B5rmz8EgtRvjdfa9f6vLhcKI1Yu12gYgJMhJbmqEYGAAd9S84bRrjPNUUo0B3wQ5mL0CBmiInl1UnUmkMTzg2+rh7N6Ok2+bWQqbZgRpSi6NsEX8yOLq+J+spzLdtSNvbrR1J7rvp9pQwuTggYBYDgSSDDB6GnGA05Q78KhiTDBJEoAXJi4gQOpDpVPJd1Q1TzuV+y6rOICFBQ=="), PackedByteArray("fnlVlUuSOrbjn5HYbown3biVVyINTyylhWQDEMCPJSGDg4EAKK8/0Zncu5LoP2Y6PVdtca0wu6SAa6k/Vm1AChk+jXuTBKaNVgvKPLlyeziqMyXQlYBFnJKqFZSRk0glWZzqHSKqReacUHrow3uHPh+KstWKIYxTcbuaEg0OCL0XYCP7uTKM8B/sU4COUc4Qej7X/CQT7gTQAQ=="), PackedByteArray("fnlV+EtsBKZW/5lku43ccuJ2/U4I955cOzSkHL4rDWQiAAYwd1fCW0JpAz/XMYWEx8ZF1VtMsurhh/oAwLkAQfSqdGw1E2U3u/bcZsxffo2Dp7+gV4LGB69lL9Y6pCNNZQg9qz2d03terkthsOZyXlkhvr1FHXT3XqizublxYwVnd68AYW0Wl2JF6uAZ4VMwvrHBAgCAtVm0gAk="), PackedByteArray("HolV7SMQYPozENuN8YSq/uSnENYlcqliIeUYoR/RsgEwACOyPpOcyUzDwfRcnrwjZE6Z5iZ0htTl6+ScAkgTAvDY/hSFfEiDAYbMKxm97RVARnmHqy5nWbEHb3Xo7ZrGym7Gb7ELVxEPr5GIKLucTAJzBa1jAGVZ0yqmkRHlu4FWbZ9i6wFwiB9tPgXNwMgJ6AL9JssVARM="), PackedByteArray("3oi1gj0QoPlBtRvjoYqi/FiB9uIi+tGQYgMQEi00QBMzhTYYGODzFXlZh12qTsW0fK1HhpZOU5kIICUyesAJMl26imoFnkB7dmDYa4lIbPMJwiAyKSGLkbjA0KGp20yHBiY3niqHDRey5me8IRYKIvt0k8kUSDuP0t1rTYQxERx4bv10kaiIY8Fx/V0GQdL7recBBRT6+o93AYAE"), PackedByteArray("XolV+DOZBobtB5HdxJNO/TiyogkTRgiVoIkNoAl4OUKEBCIAEGseXodQllYxBq5VoyeTq7gkKFeu3LNAwcQBeJaM0AkQF9BnXYvUT3gM49kQApGYrspdrPySadhoSnZVBHWRmSxqzO13egnnTBem+ioWk+8ziihH4oP+zav2GSeUKhelzC8TNf0US6AmjOrqAkDUazDy4AEAALBiAQA="), PackedByteArray("folVlTO5J4btxyy12/DYCS+eQkqlA9sARvaMNkIwAKDZuf0fqSbGP0ZiTCVSMumywzYeYGovar4RBdIUISdHYSRh5CMOGiZFfonrf1UBi4HUyyBGWWsdSmQAmvnfH7aGtWEULgR/7WbTqEPOpny73cuBXoUztujZ05D8GzMMRAYJbf85J8AtbMDZmMEJla8y7kyTx+cC"), PackedByteArray("npnl+D14guYfqt2Gh9fm/B1g9hCqWDS5ACAsTPboiBAMAOjGkzZeTM7MlJfuprr+JrfSSxg4Tqkapq+UWnfQay5PUne68Mtv/EZaBSJtKa75FfNZhkNl8N2PzGU7kQD0uFDnvO+9Enrm8LI1uGNHEWWlZx4crR3gJOsIXNmwplJNxjlQsTX7ETtVGfjgYwAEoNEHqw8ofAkqRg42AQ=="), PackedByteArray("XpnlySOZdDD8oNnthBUAwKboUwHk8LxMESAYAEDLeICJQ2Zaj0OLpXqC6VdMkPmJts0HQ8VoUWEAvE9+Lz+dxpMApt9iegise3t220d7k42ZF2yl7gSupKOJVqwAYnZCUdE0e1CYkImi+VEU9zpQgkoaaDI4uUANA7zuc6i/TdJCGKV1hEMpvS+umcOSuaODxuE/gyHwdzxzGT8KAA=="), PackedByteArray("fpkl+DW5CdD8R7VbePTjNH6XQnrRiUkAG4C0KDlikBJABQDE8/9rfq+adWFpxri5LZ5EdXmBSDHVqxaBCVYsKDXqjUzX+QlAIVhEzQzO9evnMiiR5IXOTr9I2ZSMICDnFzpXrmOgJCtjNrkPi4rt1UeQER7RM7SP2kuyOaV+LTQ4DEnFlY62GgC5+5JnRAKzHgCuw/+4Qf75HgA="), PackedByteArray("3phVwzXIANs/sFt4ct/9cXyuTELt0lRXo4kNmhQCmwYASaMoggoAqCHZ5xpZGwdfbuHKNeGCXHFk4JS6gXbgouCuRMBBHOdImKXbKRAtliq/7PTZGUBYt9XvY/t9F2TSH4/Xeo3591m4sjYMDzlklpgmrZE4gCSnSq3cZK8IuN1lhFrzPitos0205DaAorNTwjxxD/xxL/8+BQA="), PackedByteArray("/qhVlSOZOnSjCbuJKwBAdLR+JGCMOBomIhgAwGpRAtvq7W3layVT5mWIbBrK0L+u0tYYkt9TMU9o+EdUjfBEgc+g0hyV4WWjmwKkwE0W6OelIJe7U0S65MZxxA+BxebO+fnMxVIJTZozPSIkfyCEqTBtbiezT8iVSYqBcuM8fnW2yMxu8019GHTBRiUVX78EJCZlpVHlDLjVjBoF"), PackedByteArray("HqklrT0pGU2Hmsi1wxM+uh3n1crUfhPSFAHkBg21RWnSk0UAFQBQVvqMaxBj+MuUNVPSRqqXiTqN4sr1SguugCKCMeNNibizCkOJ0YYjN64pzzBXlkzTp7DIfNaEFvSZMsi70Zk/x2GwoUv29PTYoD3Fvn9zVXP1Tj/GEFw0aAFop1eTB6N0/I34acDpCCZZNuACnBIAwKsDAAA="), PackedByteArray("3qi17G2MNJpObhLXHg9v7G8/VyKc5xNyJyRgjGDjyEJQAQBtcJc/mdUjKdOgSBASkTipiUky6Mr3fGSAvEEv0NdJmxxiEQAjJu/KBYdnG2uwQGjqiwmA8y3MMtr7enKnSKL7grdww+4Sqrv1mk3QafbX5StceumubrYtDgLBJ21AiczChxV9BL5HS76SAsCZ/nUMAA=="), PackedByteArray("3rjlgzMpGU0bEtba4woAEPdkzwDR+GGJjgAGBioA2sIFpB62pKq+PtmUDTZEP5ue56+Wjowk0QKCUmMJOHUPA5mltts/rArjhQvhT7EVpapeJzedSgZQW2hGRh9cuqV7kowj4VJx/wrv2xlbDSgQNaS7uBxX6URulhrJKeKn+61hx8SRuZcsBoOHmtub8pARiOfGSYAxANDLCgA="), PackedByteArray("/rglrCOZVWgia3HtYQUAELlUarR2IJowAwHoALkJG3RgoAIDIIx3gP3H1B76T5bLLZTC2ls04yUAAFYc7Z6C0JhLXY/d+9kQLTLFv513Kdk7H3ER6rENuRADJkqtoXAGlTt3zhvC5qGXh0kgtto0TudRiPqqadLptWsnh1pa98amCyhlVD/AXJU6X8QvCyla7OLsUzajAf5aAKAA"), PackedByteArray("vrhVM9skjKatullQezxU+l78o6Lhps+tbYBsAYsa/LQ7uA0qMADgerethHpGrpqbxqk6+Lg1xQ14UUzotnXHAF88OsNpcma/qRL90b7RG9nnZx06eBQZTbwZIboLxhFza3EnmptK5fqbpzGmsabchSeujw8eg0shL9Wn8z0HoAZgAINWGyFxKPVdTVQhM+MGfgjogmb6DvB/bjUA"), PackedByteArray("/qjlrCMYh5Z4TGHXjEdUNz0nqyA9RixVpIY8oEkBADSUkhGcQQUAAJL8Z/3+WHDjUkRsiYkY74mghs6nHXqPUgUOkU11NU2KDELohUPYAdluvA99X7M8PDBv5qrTW8mBgXmGlAFQmKNMf/hBdMW8P5mnP/DTF+4k4m6FoUUiocjbMGbs+AjhtF8CAIhR+Xcc/Fbh9+MnAA=="), PackedByteArray("/qjlrD0ZRtHkIK4ZT7i7n/ypisS7J1bPArAAoIGfGRJCAAAAPN2J58pxHSTh67NmxJKiUq1nFJh5culWCvghPxDvk4j81cg99j8WkZ29N3thUp531uH9iM0CcMwCm2wGjekQkoEoLf46zYkDcg6/Hl1naNdKPvb2Jg93KCenNB1xN1DixogF2Gy+0pqnL2AHaAA="), PackedByteArray("XqkF/JokDBqUgbR2uAIAWEultNY6aE0IIAENxc4IKQiQAgCwHkAbqcdZVkAni+Ood+kdMxxAMBECLopbQlbt/04+47BEc1bXBt7aE+IwUlZ2Stfmy6/CZ3KBnInvL7VeoL9smiYTD31KhABidqTURfVbhSL3MJKCudSdOkUErS9XYgy/Q+y6Nw8bh4P2+TrTu4AJ7scEwERjAQAA"), PackedByteArray("Pqkl1G1yadBNhqg9nuzHyf7fTyVqtbWJBmOEHjgk2AgA3HD1qd1rGWKD1E7rk8Cj6QuIwk0HPeP1amBgDGtNvhnJcHoNlB5jDHwST961oka1LqeM20KS6byUTJ9h7L7XlNhjl2tYkQsTPtYwtXJSlJyGqTjmV7SsK6y/oFcsDtp4AH/kSAaSAmxHAHBxA8ByqwE="), PackedByteArray("XrlF/CVJKE1nWAhqiqfdePe5WgtlDGsnAMwAJBh1CQk2YAEA9Z1mRpE0bwTBqMelyc82pRiUyMW7nyxayJvU6EuBQr4ERkmhzPg8PFmiCWcypLPzSOEGcDxzPQwVORV7azMEoBe5rhmtKysXLHXEsG7Q9N4m9I6uDavHAiy7/HExAay2wzYEusibCgCwhNNaJgA="), PackedByteArray("Hskl1FsyqTSd9pm4cQUAwOoZC4Yfpgd9AAAAWAdKsP8UT6S3hC2l3sAH8XB4OrkvkXAXcbQQMFwmOj/OUENCDOAJ2pvnnUSNaSO7db/ep7evmOkCSTJhrCoU6qeD4nAcMMt7UuiHhE7G/APJbYcUCpS47zkQMuW4WI++AiZpmLS0V0JK25xtD6J7tFYAAAA="), PackedByteArray("XslF/DUWYetIN6HceM3wKv+u2srAe6cNlVhQ/BKSYRAAAID7+iblS4xUJJyrbFfRtKQ/ddszy8skOEOsTZKbQB04N/WKKw3E9T5UZT86v29O7WDSHFY1AdFNMDAkRCT66lSAQ4pbhQgqe9ZqdV/zGNkjDLsoEamPcSo9Cdady7w8FyRIZAb4zAi2EgA="), PackedByteArray("PskllVusULY2TwSNKwCAtbGNGmzAksCPGSGoAQAAgDCuBAvq4QmL2C4pFkVZ+qJUtD4dqz//jp1x/5NiM30RdqdkQqADf1YCVo+aHvmeKuJB2V7XYQoJVC8ujAmxgzBWE070zvkS65HYhx/iXRuEYwFzLhVlB0i+VdowaWWu6RfYk6ZkQcIufGKLEAgeAAA="), PackedByteArray("vqkF4J7BFZqkSVorrgAAXVsKJBgm9oQOABUAQEo3gFtoqxSR1mdoSqWgLkN5jLsP1Q+FSIQ5w4gwI8zha5kCvQzskBvylPrbLUb3e2qTm74hl0/Ocq58OxjSzIEv3zz6Tpw1rOoUQfb1UiDIMAT/66moCXUGUGcXnM1iNkwcSm+g9vOU/cKvHBxehv1IxmzaJMOtAOwXcQA=")], [PackedByteArray("HnnllWsyNehBqD05YUKRdy9qWGkJtNWKiZnIBDAwgLsJ5vveqkPxwR6JrbxUvZrhAjLpNfq9dQc4XsDp/Cced63t5ZiUqfP1AmvNL0SCtz23HXfxCZBf7kfz6lpJCBllRiyzJsDurpOw7ZESQJmDvf+0IYWSswITrNC3/ERjS3OkkBcKFtMFPXmMewWcAyAA"), PackedByteArray("PokluGtGFBT/EdhNXAEAnGggtDT8TA8yOBgYAKQngaDRcJrQQ3HqgKzP9rOVnvUtZHDfHyENyohgjiB/7BGeHLDSuVlU9b2uYZS3rHon0rcdul3IxLVXqQ+lO7GhpRlzVvtg3U+tBBCq8ar8MMaQVTu1Nzpw+MgkxS/mYzccdrjGndZAftcMtEIdTQD2L2CrVO0ALSyGMpoAkAA="), PackedByteArray("fnmF5DaZO7TEh4km15RO/GI0lklpySaEGRBIi9/rhlBFkAAA3L8vIeTv7EZkrgVPXNycKSmRSYFZlFJkwg8owUdO5OlvdlZ+PVtuBJQ9mgMMjTg8maTUztII+sPB+HWWCBd4AEVKy1Uc23PkGA0AAOyRg84CNewzbnzNaKMkh+UndulkzVIOOS3IH+6SwN3HBDABjKLAVQ=="), PackedByteArray("PnklrUsIgzYFteLJnTDZkw0iCkHTDYY9YghtUIEkGID3ebJv/oY3v7PnESW8JffzGEfXG2IoW3KjBJkJF4aReDAmT9JWcCfVSB0/X2DHWMKDJXdqPWfAIuuC4iaLDggYsjnTJagYfi489K6O16GX0J1uXspMsYGRGvRKuHzbe5uBLTOuAuvqAKRhGwDgGe3BoT3IBA=="), PackedByteArray("fnlF/DWoQ6cH4iZHr1f76xsQSNCalH6YNiUFggADeNE8M92G1K/GZanj62kt8wxdTFfSQtRheR5LCXeZSiR8Gn2y21uin2t8Y/q2+AxgtNhXduCE5UCodJdd8C1qCF5EdHOso7HctGGX+f5a2dytT8LCDgxjPIrZTFzINlXDm2ACCWD5vTYqYGECIIHjBA=="), PackedByteArray("fmkl+Wcoge66oC4VTmRp0ocR6JDbgLYUu2eiAxowgOLbVnps2butNPF9deQa9g1iVoSKV/FpukIyHihdNCHyMEFFKlRLG+HT6NTO5KdNzY7Iei1aIFUQkLF29VuAOcaRtjZq1gDs7n6X6d3CRv0edYFqvR/5AUqls7LaBJWWLww426Obpa0qAAAAwKkGAIAH"), PackedByteArray("fjkF/DWEQ0u3oC6Km5hrRT8ONTG8tG32AUSAUPs1+472a6qHfWN938gV/6Yg2zrtpQSKb92npwkSel9MqzAbVObySqRMXuKbCh9Hqg9jYjEtARp4QqLXHl88s9By6T6e3cI1Ywv0HPXauoNDsydN7pmzbbJ6TWUG7wF0vDwAALw+FQDwyqPB6gWgAQ=="), PackedByteArray("3mjlg2dwhd5uqAqydSp6TcYtaXnZe2hAhQAY4Pf5a6FfmyON/Wvvoea3kKDG5J4D7JPO8UaB1Uri9M19zZpzq6evBtWJm7AJwap06KtUZe+5Zgb0Yo/1v4NNthUEUUhG8OhEyOUg5HPABxFGO5tRmGJLUmY15XEAglGKdSqjjhIfdQIffkiHDkAHBAA="), PackedByteArray("HnnF9jMSZmjrJtJqxlNeh1ThtVlkBrITNN2k3x0BAQDAzfMYpacY19gqJplxzXLvUnhLIFtB4IkRHI+g2dUe+2R1K9/05Lxzen0tODJhE8sGxHrVrj4ZzYITW2VFGSeHLoHkh3VXRlUABBdiBwAoA02MOQHaVSfLDOB8U0P2JfXrTNlw0Pg40R0AoCAA"), PackedByteArray("nlml9j1gNB12BE1OKvUedWezWScSAQrZpUyNABjADf+XvnkEk1yfyU0bJiWr6189wun+L698M5LuVYsMWCtKm5VbS1tllPkUitXWpJIc+7yOQDihmRUxtGqPGUJNpBDQbq2cVRFjpZ0BdBS6vZUR7Nc1rrcxNnI4/BV33g9Xe9tg/TOujU763ph1XgboABImAA=="), PackedByteArray("PlkFwTO4QKeOqKZkW5vk+byxdKZHBUMQIMAAeg4aXv8ljTuctx1TX/OJ1nWY9nniQE1efvglQZY4njnE7njSsTskHgAOL65W0QbV9LXqN8aHAFcrGCC6naobiYVQvvla6y5j/UxuVjVC4Ravhaiy/T+64p4KwN38Xb591VXPVMr5OEraiVD9LwMAkAAQQAI="), PackedByteArray("nmnF1iMI4bB9oXZ4a+vYeifrDLLuXgsJMmNJiCBJAACfJmk6+0GaZMZo5z1k93iGtmI6nFj0AH7+Ix2agXLg6naz9iMF4DASumGdBdvFNjfLsyaIetfnAbye6XTxV4lwKfTrqXz50uoVGFk0WCi/VBJrTuXU+C4wo2py3GK9EkfRJHtUySlrg78LPkHd8BAA9lTwzgMA"), PackedByteArray("vlnF/C1gTJ1BUGM8YYI4nTgiZZABaxvSxDRogQQLVIBfX88xz1W/45FoTAZpEDunX8IPbjzvrFUKKRnkK2T6/XkKFsf0hWlS+UMPcxCzSRL6ZGPcYsPCKDHbcDYpiStpwVEd7mo91MPAqs/TOa9L9s2RUwIZbNCvtI0XfMWJr+gAP6b9r3elUwBaMiwDQOb18UeVDgA0ZgA="), PackedByteArray("vmkV6jNSClunDlWJm2LT9qu+tNY7TcoWUAUAOfJM/Jcj/eMzpl7/ecrY1y/21T7/4BDAhZ5fTm25SOLNbYwnjlcVy7AMpdean3OWmFKsPp+1XoObSoNoClXbFe9h7OCKY2F80mo1Ks3wVVVUqPNr3xvvk1oD7vTgM+zgW+lyQXsng+5u/04AAHB+MQDg3AA="), PackedByteArray("nkmlyiOoQocONSUnehlXnoAIaGQmevZQhowIBoAnNtn9fkcYRkXtO+W029Mho7kmM3sS0+lBLPUNKukDtPYbh6MSqlettmPjHJn7SUg825vheBV7EAMT1cB0Ry31uOfFVaz3ShKYsMMm2hm59Up7k/QLV1iYkjfYhQiTExyLfPO/HzYztdamBgAAMEEBcXIPlgWAfw=="), PackedByteArray("/mmV/D0SYbLdiO0mHn2E+blPaHKQkFC8MFUjWmBArWYnWvfPDbPk8+v22TiYjrFjwKafMNWrCzKoMI3U9GBVehjNUjyIVIe9OG85bXFL4P+A6BIAxTK4sNq9+KNvtBzWJmbjBJkLY3CthCqYqOb/ykqC//n0ny2OU2lk0kF6PYcSrQ0nJxM9f7xCA8bhGGxtPlsEADjlfcIdrwQA"), PackedByteArray("fnll6jOg0Fkc5yZXRwzjOr0yVnYSBCRkxuLCIFIwYOqi4+QM8+ZJcsc9u4iqR6abJoOhPiXWQtrZUySL7MNjbNEKUyCqkv6IQwzBpP7pQjwfe4Z0iDOzSITrzXlhB47Pd9Woc4C+mDRl00A/ClEYLwFLMb0jgDuaLZ73xLH5N0wsdUsgHveOaoAFPJxDwtfAVxscbe+Qvb6P9TBgAg=="), PackedByteArray("/lmV/DNGCoeZ/hHEtcMt+zhsH0W5bTu9WIJsgRQR8OV0+AdzLJfFXt/f8q0pjKpEvx3W2YVa1cciX9iXZLoCKP/cbEGHmyn9Ypf5bN1FpDiM0czB+NA+7Gpk1hy/e/JtooJ8+Ky70VShVADScYoO5eApc0XuWmpif5roxLWKrzRs0+nq7MritR08wBUBAADggwcWcdqCIyQA"), PackedByteArray("3lmVxCtWGToJQV0Ut956xc1JRx5aerE3SEkBAoHyHSUu6z+tod061imaWpwIZvP/M8minE/RTnRqBsX9rHvv2o/7MLBbJ1D3bsOFZRd4g02+TWl0eFUPAlORlUmkOiS3lduZlPP91oAjpkaZHV7tKsjguuWRvruM/rYXshtKMeoNtNIAdvipFKvPy88JADCPIQAALAAkkAA="), PackedByteArray("nlkF6jtGCHvY6Umw2k28tnKMDxcprGwgAoaJPUS0QIlAveVb2rvNpKeZ9kt6kPIoPe5UMpXkQita8pkuI00tgGuOYle413crtLe0xxNn7MHdZBJ6dz8Y3zn3Ie5RxRgXW6rXLOP4sqz6S28MdjiSNdiRWTUr7ozdiX4f967Tf4JIUNO7MgegHsLkXPDo4QqvoU+wk4wJAHICoAE="), PackedByteArray("nlkV6jsIBk8Tsd2GW/QTnOSR0FlkOhQzAm7Pqjm2eem6aG71FgkiLzHH5Yq6nzVH+QxAkcjkjWXqJL2eRcfgRRRqrjifEDx9cjH5HIdSxLvSWb7fsfptsdvS4+Y/PBuhhGZWPw/0zk0wCYemvJLdbA6RAKig6j0RmkMEPhLg1WwmDg4JlPOy6T/AvjvvAAASGg3w"), PackedByteArray("1mjlrXdQhu6wkJs8j9MpE3H+t6+Xyg46ZOhadp3QS9ZyQSSAAMyhR2LfH855o+676mfN+d/kO9tGdHl00dvwlAuUrzgEx4rb0k33H2tbRpLlJGk5QupG3dsgGjOvbGAR1/LTbE9hVrIQMqMVXf09viHS+AwHd09W+XYVw28FoJ6fyNJX23AWmmJWEsCBQ3pf2QEdoACYcDYKAAUA"), PackedByteArray("NN1VXHb9UkZDAn7JLFEk3wM77lROdiR44iohKpkA"), PackedByteArray("RN8tTwW88GUaZmADuJzskCsyGi8TQ4OHfU8sAg=="), PackedByteArray("LN0b7IVku9qNBSQAbpMaiU9p3zXIimpZ4bMT7ECNBw=="), PackedByteArray("LN1bNlXNHsBgJc4DEDeBVGq2gSlNp9FX5F73N3nOVhJ8ALjAFgQ="), PackedByteArray("NOFVXM42zXn1bGdDBgC427nPY25rTk3URlDQrGk7g/9oFaC7Bw=="), PackedByteArray("2ojlg1syBDrDghrj1/t/zuev++p15aDNYmEFyIx1giMyGHBtMqbNpftfvfVEy9e+XDOT84xkK7nTG5hmwgXxPTUF9wmbujixC6cMZ1/VaBKG8Onci0tynTXKYTGVZa+XLjoFW2j935XTKjjFhnYOpVnMhzvrUvyGQzU4NBytDjU7xEBZCUaRQAdQiXG2Vp6PAAx2HH5MUAE="), PackedByteArray("fnqVxC2gYOQnIruFNxtNnZ3Ntt7GbHuhZNM7RGiBASHe9BvSma++sNs4Z8f92Muca49GKclmZLw4sEguQzH5MnmPA/RZ0cRtX1CXNVDt4KffNiLboVirjhlovrsczZ5UqiAzBQW/NmfjzrER2SWQQSFlMdzw1/AcUVmEDKLAmTOKsNvgjwI63jF68R0Gb0pnf9MzV2vAEQDcAOoA"), PackedByteArray("vorV6BowMD3BbsPLmJfjUSYr2RWaDWRmT8jUAgBuXmfLuEg474zG/sxZYRx5SW9UNbL4YmZwYwSvhXfyU38U/XISUxE4b5XaEoGQCp27Y8M4lgloMox39Wr5wR6ywiCxRprNf7I1EVXIISIIcAecJc9WpPg3N+9Agoxs4AeJpEervbHBgp/QFLQnF97uodzESN2tEgAqAwA="), PackedByteArray("fqqVxDZJGI3hH9hNvFq5tuutbEI2gpZNKiYcZAgmMgBUuqiPOO4O7OjYG6weefyLOV3NNBTnJQu7Md1KHAwMOuTkh6vwTmzH1RNv6M7DwJL3gLQJVVt4Da5UufyjJhpPAwFAwt9X/5bJhXPBPtZi2zO0OgttzDjBFI304wP8KMY28ZVXmAYfXqoUdbkT4J0HyoQeCQDv57YBAAA="), PackedByteArray("vop1xBEjnc3wBruJt4LePoYW2QmJAKXpIyHCAQC+viWer/un9warbowdeR1L7Th8YEK+U0fc7cOJBCaZyfngYAs9RXZYrPxYrpg6hWpib/hTPb32Kz1aLBX9DZfcZdLaG11pASStH/dIteJ7Buyj8MyCzzh1mr5fRDw3r5IolAWgWHFPfqxqLlgCYFMNZGM0EpNANXwPAACAKScBAAA="), PackedByteArray("Hmql/BErnMb0RsJujFd6zdjdMle0joAmAj1HCRkpqABAGWtZ2WccZlnScZjUCSY9N2leYhBUxhL/TJWMTgUOcJNumj4pIFEN0zncUI3NyAY4hDLtfc+2n3RCdiAZH04UzSiVVmaEg96izceZsyjcblIp6Zd3fk7Qyo3XlTKvD9h3zlsT3w4qS5GtcOKkmYkLTqllfAKGA+S2rqu6sUcFAA=="), PackedByteArray("Hmpl3JEknUHzg5DdGL91t9hnI5YUUghiBbL30TgYgiEweZ+cd11Wj6uP4O1z29Me0mNa7d5jlgkY2Re0Imra5kfLaHs5PX1ADI8pnr6lKpA4EeccTU7ZYCDTiOEEAl8hOmwBgBnUeL3ZmH0VkIcE37ReyNMQcu6VvnbwmTZmYACQX3Got4gFF6JNKYk28YTJB2XpGgD4SSKkAsKEAA0="), PackedByteArray("fkqV8EhGgOHHFruF22xt7ChysZnFTwQJQVKAAb7PL87s4+RmRgx0iu/nsNnyvNtvWttxATr3DNLxbiDk3Zjv8qkezFmqQSTAaKu7CiOgTBU03aR+wzRUOlDxcLh7rNM9xblaCjN+ysbmVdsXDnsl4IqMyQcX6SdaCZoapHWbhC+cUK1LW0cALVJRF3BRLSGQVADnBAAA8OAUACQA"), PackedByteArray("/lll5JrBBGi+YDfGrZSSySMkm737jY0UDAyI92uKGvO+s2waQv45t31E2djIcIIkw6Y+i06gOmK8VgR8T1c88FxJIrgtPt0r/+KLMcQ8EIciVrTuAkAQZ7XIlg5yj3QbIf/C37CoT1gTe6GisevRzKDWEDUG9sQacgroSmCqhry2JnRYiBRfl/W4J9cFACkWqwK3GgoB"), PackedByteArray("3lkFyjZGBrM6Dtgtsrd7Ru20bET2LB0i+wDg4dfra7aEoTaZL5/DjwUbjV/2dmPfwaCbiwQorK5pS6zWK3ULKEbich7/kim/jYJ0KHJ+eaqKGCYgELEbLTFD1zuODNrtXoAFz7Emsa6Uy1XFE4sdS1oINdDAgtwCbm9MpRdC8l59guFwH/uMdxu6XIONYpxa0B0A7JFNAAAA"), PackedByteArray("vlml3J7cBij5DXYLt4olXDtZNDq9JCcBiRYYEG6dXdNYI6Qv3v9omrvf8GZ4O7HZv8evyq//H25JrwpTWm8FPjYFxblvdPb/zfPvK3Kwb8fjxRa/dwuOIE6m8TCNPhO1b2JpcvRS8MI9l8zUuapH3nc7Bt+j7W6mDXOjgQPg+vDN4lFGo30Ak5uz0SiCMUBZAJAby9c9egCcjQEAAQ=="), PackedByteArray("HmoV3CUpKZMRnyztNtx9kOK4H8eSkcU3tYcEUgDAaReTmLzMedL16y/NNPOz93N8+7IRf5lScVEtv8Ju623fWx9d08tWdv6xySS8fVcot2l8zgLwlMH6ke62pi2SRN1RbLwccjRbaH88qZaqETNmBmAUhjBo9uj9zGtgX00DAOA7/zNbFeiRCLZQpwCMUBvyK7WVxJhvz+1LBQAAAA=="), PackedByteArray("Xmo1aE2ywaZ5ImG3E/cOyOfRNUZPz68hEkAFBszel2iHx3f8sUdp/xLj7WsOvfESj98+FyWh6f5iOC95YbKP3SFa794dMjUUwKv/VO4HZwpQGVdygNhB3+O2CQ4vioJd5iAFunNHtOJTt2G49wW3htfxI02AeF0qiCXlSQDgulQCC15sZukKBKWQexfvjuXajMd8kF8qFABABw=="), PackedByteArray("HloV3BIrk8H0RNJuJ171aCmOOEHs0rBCY3jdHxAJoAID3t8bJvlfiIfRVOzy/61SG1RpWLnAj+koSW3tXYgcrd08b+MXne99xus9HH2qLsTRTYBd5kkuhgwrStmf3U0j0NqyfjXL2IYGb/PcmBLqQbfL2e6rtHeTnGkdX49E9m4AggEq8CEvlTuyVSUAtv1d5jgd7G3bpzb9KiY7AAAB"), PackedByteArray("PmqVxJrMJs/qxBvsFu5ejWvr00XmMCYR1QBAveO+2OtKXNVf0sxbWm8ouKv1WxNB2M3sn6BiWRePg7VUF7YxSx6ZrnaH0vdsNPcMz8/7XhF049nHK/zkKRUovLJxGUI5SCbabt43VN46PgPszicUoBHv10rwRCUoi2EBxs9/puC8zk/vCXVkO36ABctTerwpkBvbqgAAAODPKwA="), PackedByteArray("/lllaEluk7ua3mA3yVUS+njmbsyjG0k0CEvJBiK0AaDvyr+5WyRNrWdr9IYgn/n0hS0i9l0acdfxZ9+RaVVj7A8PGDeBAqf9QaYVNBc5YIBeciiitsbD4sKQsE05N2sBdCKBehUNVWo0h6Kfnn0bx80oEOEAQaR1W+cJMYCfgD7mvChpenyd9GQxqpsCcM0i4dmyvDw9APDZUwEA"), PackedByteArray("PlrV5JLBFDfJ24Tdhnvr3oh9Nk4W20eSI2QEFQLO3TbPNf12lGZjb+bdEWJ7PdHiWZZ3iD8SXQyn2W0IbfHvGfd670mSQN3hE8bPfqRdALIg8oT5BpNMRZREaZnD+XlH/5yWScaCjDbkwLm27w2FBlnLl7yQub39Kt6ngc5ScDrRWQdSK+yWbj4cCV8Sf5WAeX90UO7PhQUA8MAD"), PackedByteArray("XlrVYM1AsKPmthW220neJ7uo9/yAjQwkEmTJESITwMCAN+f2tvP5xtKqVkJUo4mEL6nZVMTDe6w7iM9nswAR/piykOt/IiIxPlwxF049vzYAI6d69sbHJjxghG57vHgLnjZGB0+GF9Wz/3nn+Fa5PtmIH6psaCRFaJi0oq1OFl4Au5TR7cs9DKpcbSMol/emd37D8MMx7q/NDzs3CAA="), PackedByteArray("flp1eM2AM6pR/xkp2S28U5DPlont3KVmBgo5FgNtAhgYsEN4mW863ttt/TQ+b6Xqc3NRTd0U6oBvpiRBZCbytdi+HiuubB852UbZa6tVAdKgyH3SAS6Lcf24Ub39DEc/gAC48J9kWTM89+feuwCAxfrExKjdpHwwbCVDuL5lwSFjCcB+VQD2W7qd3CcARmpu4FQB0AA="), PackedByteArray("flr1YM9WOrsa/Q8Kdhv5DpJn527sigUCJDmNDy0GQyCWDUlPwxlNi5qoaXHV2d45tDXVmIq3GXhNOr5LqjT0rDnN16ZzKYTe2uIema9P6UCuW4UkQQGRoUJILnPBLXdHmJRdak17b/Km+/4N+iowqcDdNHuMUUwc5C5nLnYTs0In9oikCPd0aQQAyKqyo5U3gbMq7ggAJlAA"), PackedByteArray("HmrV6MyFNCat/oHdhltFNOrNQrI5XCZkByDwkiyuwe86uwlSP36PHi035d/SHNtccv3bDJo/ZTcYG/9gdhdSzpVZSQPjdn5lbPTxnALAJX0+SIrDtiXlfueXOyi0tcX65JH2yt3ou/3hgVWTDv0mfsfdqrqZbSBuE52B26Fu5lmUOQ72c+0I9dDzS9WXB0zloU2KAoAOaAA="), PackedByteArray("Pmo1eM2lDBqz+4eC3cLdT2LzsZFs6WE24ggCARZztLhnEmMW/W77fOJJj6zPL2tqr2zXv50mY6/Tac5Q3FV6zRV7LMto5UAy1Hdfvo4NJLySY+lDB4nXhHxLSidoQBc7yimg921JPKXW4PJxdQHAdICa0yN7aoFl8AdYVh54xPZL8Qz0WTAalmCpaEo1wJd6RjWd3AB3BwATLA=="), PackedByteArray("/lmV5JGNCQat3rjaV/EqJe535GJlArkkWUJTQDAkAECa3zBdj0PPbV1eXt814apynGI6iUUteErnx61zhns7OoGJQhKmEKF2t9/naPv2IQswywAzutnX1ARPRd9Y1U5uY1t3E+feYxB4cdanOl0OgsMmQ5xzvg/qM2stei8UVjtSZp/dObJ+L8CordwZXOGbra8efcZ42J8FAA=="), PackedByteArray("/lmV9GyucFD6L5K1J99zS9TxvQxstgUSDHLoJ0T0AeC+OEvs/HmsuMcvbJEjym8YdI/IRIJtjrWspUxwFQRkqdFDnRJh8+JPXGLXEkw3KtHmu7R7zcoCy4oF9inXcWaBdmlvst8OWDcilI7BlJ/ly7l1jgHRoejDhBKWbUhjpJvivjADqKrD5HYESgemKGmg7+EGAAAA"), PackedByteArray("flo17MxWGJPhi6TdGLdiYYQQzL2UnsjgABiw3OXrIf3So/15n8eP3nj4UycGpfl47quS5nNte7ujrALm4uSP2bKRWYcM2hLrzW3/5MRX3gRMKjHeCjVPaRj/xJAVmB7V8z7eBy6yJxP4Uvg6sTGdSl+4WbNpt9F+0fNSXFTwFkb1aGpe0jJMPRpx8v5LsGcbpoG2404ck+gR3Nq/uh0cHg8=")], [PackedByteArray("flr1+MyAU6qW32C34fsAm2UIYqiBaJAjSwgpBRA480xSl7EmY+ZEjvP7pwTZ+3zecjEMdb0dZb0EshyUSFSe5pUGtwJpAA/tj6LRqSU2ASGtwY3JPUdtDCYMYKw7/6hSPRgE0XURt6uBtN0+I4EqC5Rx7mQLfHsLkKJZfBMqrGPs6oKYyv/eX5tJo1MAvy3PSJNB0EcP9+9RxVpABw=="), PackedByteArray("Plo1eJvcGnqjPsFujHsnNequE93FD30PomEEovQz0vKarrbFy+b9+4E8GZ6sG0eteGLZufGfYSqdwyDt0soLmPerSMzhk3F13BSth1IEJEJw5tpE3wCnk1nVGQlKBT/+H9f0jbuLQAtqJbn2HDkJd85zO9v+eQ/AGOB0KTNbrOstOwAazORo5vhrx4RVD3gNHiYmwUSFcUAAEwA="), PackedByteArray("Xkr1eE1uAp2W3xIKzLUjNwGyHqPREppYMPywp4UEGwDuXXPSrOmVmjOcU0c+kz46sjilrHpdEz7mKv1wyYmGveVyEcDmLsWb7uH48mzGL4J2Almghqc6lCpzCrSC7eiiRzN1wAnqKZ5Ovl5oa8fZPzCEp/ZfjS07XS02BKMqwpg2RAHk4TNfsnsMX0WeYDxQKl24u+k1eHBEaCiMBgA="), PackedByteArray("Pkp1+MxWOij5a8jJbiO754U57xM6R46QIAggWOs7TYIsy1KJFfGNvOst9l42H+u2nfyz742fSo+nwthhzpWsXpmKmZmcCjm55mUOn36LWwDyLPg0vNISCM0SWwkyPBB1BwAAYPJLrfjzXNbYPZldIk93obpGaWW2SgE+xViOqCGYDbNSQ30LDljd9Yy40UI9YGTw76LBQwHWAw=="), PackedByteArray("3lk18Kgb6ejN+s+Yot3EO8uMa/TcmYRs0EDPsEdRIoBAXIy1DpWG0832CvLSqWZ8OVRUBtoZfnDUVxdFNdxVkaHqnrzV9CpmUOjjMynW6RmEgqvAmZGT7oTCKODV/s+1B0AYEcJn2+xps7oqloX30dlI3EAv1MmCHIe1+tlQ9r5PilhbcvIFjSN1cA8X6VUAwADn0zIAajigAw=="), PackedByteArray("HkrV6MxoDExfJO02/LbAxjxLhIBwAN0vgzpEUIEBFXOazwi1fxPO3431YN3+65MPtGwn9PuHoil9AEHVpmHGPZDnzi13yNfffGRlspxQCgxc2+bnzTPmA3hE1WI9bCVicmug9PPnKPafPfZWg6nPCZla9kQlqj+93gwidJqQ5zLAXYcUQoikCCeuksorTQGnij/FOBg+OwCA3gA="), PackedByteArray("vlllcJtBGvoOgtrjViUaxX7oTDaLNwUAWFtsgSFg3vykxPbYvuQmXVxiQ8C1CQ/y4Xr6fOOiGb8k6ejOM8vu8d1iEsbe+YkynsSGkt3XxM2wJNSSGFfm8iMAr46vWSFwMdznbE37u9/GH3h2R589pVkjL1baeTvmSDa8mThxzpE2tIWZYcU9uU3osgzACXsOoE8A6AAF"), PackedByteArray("FjkFaC2uZAD+gd0k++c/l7fl8XGfyfvMnDs5h5NsUiBw/eDNeditx+pff349ls16zsa3SmuRjh9C7o4nmwhsSIG/tCbVtfLQQyL9W7+sjvthBltgtih50noAWScp2ldT9/Mk9AMAi3qO8bp9F690Eu2VKRvAXsryklH6B/LkFnamhVfbFjTfak8LBXh98NEAgHuAZwDWBgAAAB4dQAI="), PackedByteArray("PN+NTwVBF/6VsutGAoBq67zc6lptgt/C8eoz89yfBbAA"), PackedByteArray("NN8bZaqaC988IRYCALzXaxYRw4nK5y1r3NXHXA=="), PackedByteArray("DN3HtbTXWeUGFABo7LPq7u2IgFwufye7A5TBpkwA"), PackedByteArray("LN21uxpM/gEYAOwA/FmifySWBH9cZf+qWFMTBGgE0QE="), PackedByteArray("POEbrPb7TSMbBAC4Tc4tEiHBk4bmd52WDcYt"), PackedByteArray("HNdV4Tvd65HHvFCmn8Ps4/wpsfrhh1Bi0iag81fuPw+SsRI="), PackedByteArray("JN+bNV/2Pj0O0AQS+K9zh2RK9eVWGPVAnmW37t/K6PluLREwDA=="), PackedByteArray("8kgFxFmvSQfNFwW7DUkFAMhSFgCA2aaCAAJ7MxCxmUDEBVUIipiZdvm6M2Ze67KPysx5uk5htnHy/s/bjN7fvfYGHBxpfFRueTRRvX6JT1RkpaqfisqO7BD/2lCZjpTu02PfaoSOq88kmMlEgBJOHvw3t0V/HqnGWrjanSRuHE69hXp2Ug5k5TmQ+PTnI5YXYDsYe/eZMQ5sqjrNi4WEpRdgPhYS"), PackedByteArray("LNlVDPP7fbITED76qOzVxfMCvm+Pawuar3eADg=="), PackedByteArray("POGdV7MfgACpAMhz69uqjSU99qKo7yVTkhaHvQg="), PackedByteArray("JN2DO9mf6rvSGiz8H3vKx4w8Hq/Desm4ycbG78mC8vowAgA="), PackedByteArray("JNfNxrFL9y8rTOhwNgEg4Y3IfUfzfSb60+l4gCrQ8c9qMP2hMCY="), PackedByteArray("NONVNZP9TU50wEgA0t9P1ppnazvWDYX+P0tY9zKn2Iep9RoA"), PackedByteArray("EjnFxJ5tcqx4gt0Y/+3HY4wxKvOniSJ0d+8mUoDM0ZMigwqBP5nj2tSed5zfyXvnbsbiifzmfk1me5NLLtSEt1Wq61IlMjcBUXK4airfO2uzdbaEatU1WYHsZP92JhssKuTCduPPFEALA90z8zOerGr+ZHxp0X8jrXLQi04PyyzLdrbPdKyAzNltUiQ3bwdVQF7HNPTO9OcTSRZAFR/CAIAG4AE="), PackedByteArray("NNstRpbfU53UAAFw9J9LpNeLudpk9PO84QviyCs="), PackedByteArray("ROM9VvP6jbKwCwlga7Q5KxZjN5LCPdT7I0BpJg=="), PackedByteArray("LNmdStX8B+C5KYH/uChR0I7trq8lP/O//i/KOLdhSy2m3b4esCY="), PackedByteArray("BOH7S19i7KyrF5oE3JL2HecZ1Iw0IylhMFE2LKYp2JrZUWTrgwA="), PackedByteArray("VOMbkQr077RqHxICjASQ5M6YLBlGtNVmmFmM2VLrqUyn1pvNCQ=="), PackedByteArray("0jjllD0bGWA4YP9O/J9+0Rkx39Hfym4Z7AIJesnuDKSIQDb/bRrS5J5/mpe8pFuC0Na8ajiiqjT10jg0aq0ySobV1ghvNsU4scuqaWLrTfz0uxZUkxycsDrBVd+ucuiaaAD0T5QABgBy3b/Q+Gjpyoo6XFbyOWd3TC/4aCSXKdhtozpmC4WcDADe7RcPubiw75yd+QjMuMSvavXrAXyAD1AA"), PackedByteArray("NOGdO+A/AASpAHyWOUcaCc67SHu+3bJZSgKdpwA="), PackedByteArray("PN8dh/w9xQx4QPNN/9dW8uTO03eOGU+zWyKnKQA="), PackedByteArray("LFm/+H94NqXYxBbY4MDG3aLco3rXtvW851XRAyZ/fIrbssYe9lhoAA=="), PackedByteArray("JOP7y8dd2t3rTZgOwHlZ5FT/k/wnvKQ4ih3XA5XNATws+XTDAA=="), PackedByteArray("0kgllSWXtkFzG6Zmsv/0jyvLHN/7epl+UrPZJgAgwySggqAE8r+TOX3civGac52xiDESoTxqvL7F+PHqfb6ptveTtTbr69nUejw7trKhBVVKcps6LXdUs/Ygm44hAuaRrZ8deqQbg/+xCqiBSxsX/zZOhRbU7wtF1l8JOgCjk7DMTvjbl1tWBwHRDnsUTBhxlyolW1fFQrUAEaY2QvodCVD9851nCYCEeRkA"), PackedByteArray("JFe7/7J2toq0QAB8OavNh5YXUadYa/s+0lSL3qA="), PackedByteArray("POENhrEHwANYLHDwU+1slwziXZX8CNkcQ8y5FC0T"), PackedByteArray("NN2j49jS++SMhOSYeb+vXbOHsflZJbmPxhkzbwtxF3c6IqYC"), PackedByteArray("NN/t+7ntj5NqWkgCAPyOm8b7vF560oM0FqMHNcPYNBFNogU="), PackedByteArray("0lhV+L1eyQLDG+w23N9+5Ku2z48/+ckcIbKY4SgUqBDsX98wSxzP+03yJ63Y+hWo9z/fDtiNznT/pZfeiAaM1Y9XU1R/7RbLEsqPn3hLduaupS4Q1U3XExJ08hbsdgxLwQbXik0lZ6ivXx+OcbUZQR10zh377ud6fyw+dtpy13qlLJfYN0IKMApI0Xzz9hHqVQ7v7N7lSBeQV3UEAEBAABY="), PackedByteArray("JNnb9B1hPbEgAHi0IFZc7mdbzSdMVxG6zjfvwQU="), PackedByteArray("NN914/K+m8wGBXiP7/u04rUcx7Dd/BSXXsQIqmOYAA=="), PackedByteArray("LOHN54UHwIN0DxjY4cHDBpSp02Rm+HliEEQQjwI="), PackedByteArray("LNt7gT+c3b0FtK4BuM1JNgybjJHEJXh9re2rALJiFbeSHaAC"), PackedByteArray("NOObNY4X+76ddtBaBwDwTGip3qTyGdnvNsLNsDZW3mMCBsW2Bg=="), PackedByteArray("0lhF/FwvZKBX8j/FFe0W7m//9C4Pv/75/9keoktmBm2CRQoE7uyn2dY5kvNc0h7/+WbzsdmoJ7nr3zY6kejKM0XKgbU7D282dseR9lm7HgULL7+crWJr0/Zme1w1vt5q6jh7LRJGIYhNC9jEk4YPjYBv2M1E7TZaq0fPjDADooxHY2o1PqIcd5GtjqwZYLzHlGwZe84Glq0AAAH4eaoAAABgAQo="), PackedByteArray("JFsP+7v3dzdzAALo7/jPEdufnZVLq66dt61LBA=="), PackedByteArray("JOF1ffEH4AGsBNBTf5evDjjzrOEZyrjRtByftQ3kCA=="), PackedByteArray("BNu7BceR3G+OGhDwz+faC/9L69i56TaTW1u0T6EA"), PackedByteArray("JN07Bf9w75PsIBU3/UwMXur2Xm6PEvH/37nPqrgmFgYaEQM8"), PackedByteArray("NOW7dbixa6IjyLkSAaTzV5umNzHnTEfTop6YmYvT+2ftBnEP"), PackedByteArray("8jhF5JRLUehbspCw2/AvP12nY3Lybsd77ExioQGZvYeyQQIYGDBaj0aM1LxRz/04IIk5phHPTXh9cxaRSgGzghpVSmYzeb4b0QdLn2iBqw1awBwsI3CwxmnNe6mH0GQOBkllQaMwiAGo6aaaoM/wl72WDmux59BlFmdrus2ptCjzzgPkTo9kTdmnE2YOWbHIBWzHsLS8vKxYDYDJAg=="), PackedByteArray("JNmbFjf6bHOAAgBzWEK10n8V1VhoRaFUxV31rKSfDw=="), PackedByteArray("LN2d+l/Snz4btgDA9D9bbkwx1batvamCe06QX8NYAA=="), PackedByteArray("NNud5107PW1LBBMNAPDFcyR9put3CRESSomw6+fvjoLtURRD"), PackedByteArray("FN+be5ZL3m9ysmuYtgQAUDWc64xbwp26lxgPI1uf6cF5m/8A6A=="), PackedByteArray("kkhV1TWXIhnaCEn7LP7bp86rH/O+/eanKRnMwgBYpImd0uoAEFi2dhOSHm9oP0fU/8AQ49G+trqqnw8kVOfS2iywlblv/4LV/ozE2Ml2funqAsuqBlgYvRYNvRly8zeCBD7mXU+mA9R05sloLT/MInUotnp9aC7+DzuCOXX+cbaF95flzreMwNI+UA0RAwDuFgAAuJ4GgMO7AAAA6IAGAA=="), PackedByteArray("HNubdjwLf8ojIAFAb0mKZYzrdfR/D6sf/6/1gvxPFPgO"), PackedByteArray("NN2dz7Kk21sdDQoAPG+1KF7r5F5WRzSiefMvfeO9TATgAQ=="), PackedByteArray("LN+dX2/7d9ECJ5ZT9W4IAAAhnHLevZypj4i5G+snzuK68j8D"), PackedByteArray("FN2b606+foBQT6R9DQAsASy8yiZt7OXOntaJ82/MSj3ckyWBfgk="), PackedByteArray("RONbZR95vpjoCBIBIRFMAgBmYe2vKae7YjRqOA9W39ovAA=="), PackedByteArray("slgl1KW8tAGK/1B73N9+/H5mx+Sdkz8VEXr0YvxkCjgwYJ4hZMv+bDw7fzVe+89i1zeTrOcu3uPrnLVRa7hnVtiiph991HJLL8myT7Cf9LW3W6pDF6AG5JqpOiSHL9Yzo07qZJ0d4Kn65PN3zWh60hNc/ZlRuBbG3uDpjNUS9tHC2nwaDFZGxZTGxV7rg/CQ4IG8wATQVj71I65JhusC4AE="), PackedByteArray("LNlVxHv0XU7qAARpzDPLJf6O9TzLMzZxQvi3"), PackedByteArray("NOE9RjDXP1RGABukfz3+XN5YAdlz4nPd5yOBkGMR"), PackedByteArray("JNmDY+H97npqbUpud8b1zqdE4vP9flEeX50Q9xN3F8SU/co3Cpg="), PackedByteArray("LOFVVT8Zm0+PxiZY2AZ5EpbdqNnMuTv9+vTFeZu5esEhA6W5AA=="), PackedByteArray("mljlrLVfmAQcqD3582nvPdavn3yVk8kYw8IGkGQzPGZsAEDX//ZHwn8E1ynvO41SLfzSJEe98Pe/iU2P6ol8vfqwuhpsgjpNWUrsXk6aWs3BZChIuAnnXT7rHakl8czH8gRIYMQ+X+f3ftda5HQ6UNkGyouNSTOYbfeNoUwCi+prRa1ymzLh/V0kAHxztmaZAMbtWbXfdc9dUEc15j7/iwIA"), PackedByteArray("tihF9lwvNgnKfZNDstsIqQAAJXOAW0ggBQgwRSQjZxP2ajfOrxr1bsNYg4f6aiT7m73xN/oY7L3eNR+sLAvXO3/6kVbiwZTZS4/K8bXCYOiYjsB/wz97YQGjNcmkawdQnlQ9ZSZj09oFtgBAjJxiGHka5fn15q3mNB+sBXhh+VNQ59tb225biQDLxwcwxp5bhYRj7gHTuI0fgBFMHhf92de8HxUkAHoHsNAA"), PackedByteArray("PN+14030xJkFCPj2cod6vUnOUv/WR7JJ2uUxFg=="), PackedByteArray("LNuN63Hu7yYbCLfMZ3tjsl8FUcRpyqL+FQBeANAB"), PackedByteArray("LN9blp57AAbAS0Bdb0sKHMe016WxUVNHZLZGEQj4qwA="), PackedByteArray("TN0VhXN9TQeE2xL/L3TtaRfizvhVuGOYbDQLvAugAw=="), PackedByteArray("JN0bjCDXv9wFIQkAcNFg1HgsKXE7rjmAN2U6KO/GAA=="), PackedByteArray("PN291knru5QJCizYZia5K2907wf2F7wvXnISAK7+EwA="), PackedByteArray("LN2tRpjrP2ZAAOzaTOI0b+3Mfmz+w7l3b2HsAA=="), PackedByteArray("DNvbCx/2D2CwoATM8dhWSlh/ONL3Nv9ru3tIYXCxYCDEvITGDAc="), PackedByteArray("PONbxXdcMdGBJIOWYIEVelJb5MpQ++D9320linJCfQtrq0AC"), PackedByteArray("GknF3FqMuYPkCXYLvz++zuQYn8qfIhhjtIUByFE8MYJHEGDe7V0rebGS/ukI70/FrcZPy/U1+TySWFzNYb9WeGF1aU8cokqtmi5lQ/r32x3ACKAB+6BCrRWm5uVWa+r0dYl6EgH0X1+vGXDWZU2/B4PZYykGcXTrqZ1KXpO2jZ8O7Yb6EpjFS0h1FDABUIshFBTeaeFpWlYDAADvHwnQAWgA"), PackedByteArray("3hmV/Jw8FSjli0e7SbZibnbdZ9CRJY5Q4EgKBFzzb3VJl2PBtr//6MR1n966mfuyShlu6XPz+2oLIKPPFDDLQqUUSLy9MDS/RmPbum2vnLKmdgtqkNEX7JXsv/32dNvv1V4AwEEbQ3Mxlet6nncr6TmJGfGYJ0UKaF/Y0B8ykWuNKUJyGEYE4G/VK1AmqAS0UhC4R8ePCbA9IQAAAEl3AQA="), PackedByteArray("vjnVaA0pQHNDbeR9qBEqOuDInNnNBDLdMAwhM3DV5Lo35fTovVLv65G2I+9RUq+X27MgqI+mc7IbsNgeXUT3SmmOjmv8jtCdbElQZ7IVI75tFDbk993NtIlOYwSQSmZ5Nd9uu72+1uoIY+p5A9/ymPlwKc6ORZJIA/5vuQC68zS2eN1ZkmAI5lD7u/UvfsX0kAxXKk4GSgAQWt4WB8AD"), PackedByteArray("djgl7CUpJUjpRx/IyT4W/3K3UcW855PvcRLmuUcuGAkyw7YBAI6CI0QgHHjcwy7rF3X08cZc9I5rnqEEt9tbjn4aVVx3f8mDaPTbFaoHbHCs8uicAMs0Al4j/qOSk7AGE75Z1aCwJK5u1J10y1JVDADprFW/7R9pzdTGTqWvdr1/j1SootEaPONMSmaDQhbTAeCRutgfew4YNRgAguVlBQAWoAE="), PackedByteArray("JNtbjEt9nTQIAAC9iZoRmOLsPVPDbj411qlSAw=="), PackedByteArray("LNl75g/pt84FAQAwbTmN1ip3FxdjMsIT3aZY6miXAA=="), PackedByteArray("LN2NZuRHfl0mJAAo0SDaKg/jWbwupX3maEcIXmYC"), PackedByteArray("FNdd+/Ku1tQyMbvWAdC0JDHpefZDz6Un58+MhYlrrCCYuAH8NQ=="), PackedByteArray("JN3bEXe6z2UtMRJwC1++I64nZvs2Mmn76zDt9Ms910wVbAIgAQ=="), PackedByteArray("kigl1TWDDTDGE+zG5C+/vI5ML5+/nQQ7BwkN6D0caVGQBIFAt7vNNp+UmCAhvW0nZh4xzSXN0LrYG8zpu7vDWD3VEK1umtwlrjpCYJjnceUf0wUBlE0qdgNqhtGyDJAZGgFMzaUadl7yUEk6QW1KH2qdxUX2YRuQuCAk7SKrzWDzW++Xg9251eTh/XKmk+MgO1LWJIHL0Y8owELBaJHIBQ=="), PackedByteArray("DNfbocP2myZmYADQnLn55zVYeT6bbovaCybT3bXTAQ=="), PackedByteArray("LN+t16sogAYAC8Dho2dLhQxZK7qu9jDMU3/4YmyQCA=="), PackedByteArray("FNWtZ4nS9a8UbWwKghIA9Lz0W0yi1YMO5fBa2mX+LnL+xc0fdfB9EA=="), PackedByteArray("JNlVnCP7+xA1KAAou61h/4qW/N0b70muS4evIJb8zycbRmZ/AQ=="), PackedByteArray("ROEbdry30zJAAQAtxPVLKjd6fraHFqzYw+ecZ2uvNSIA"), PackedByteArray("Mggl1T2ZTNSWRPWoFfe3v+8zYq5+fVVOjpGZPczaJgBVBMMeh679cr+hbZq3Bv82F908Z9jPvd+JObO6unp+tsyjGEZzTcSNb9SVADh3oZaOdlCXQ4J1AZaRTp1F/9iQnfF4Vg8Gm0pb7yVF171OM/oKXbwnvSc2CToEJS157qA/sYwsSaMFcNZV4j8GeMiB1A8GAAAAAtC7LgDoAA=="), PackedByteArray("JNut+2V/AAhgAXjIx1MixA5FFm1wLkZILWcS"), PackedByteArray("HNn1w/Ph75kGD6g+xhnlpf39tzYBbi6W7SMBBQ=="), PackedByteArray("9NDD18Z8371YYY0adQCgkONscrS5nmfqanPTfrEzv9yMgcNBTw=="), PackedByteArray("JN27ZXq+49ba5DQWnQAw3uSYI6TkbObhnXuqVyf9r25dxQaOAA=="), PackedByteArray("kijluD1bApTyNrnaLdwvv3w/Okflc1NxElrPOKIFEVQIVFL3P74c73OVf9/dvfVEu/fz2z2dDbs2aNz1s8hTM0xqMlQ/EbU3d2KU7KsIzo6aJgNZxlfKpur02XiG8Wp+nmPbtelGAHQqVn3Q6kFdb1XfUgGyfm66EnYaTq47sPhCElj4UubsHAB20N5BI3tzl2IC4KxmA/J0AECadAA="), PackedByteArray("HNfNV+fCYvoACQAt69M+XP2RY87xq4bRxqUQXesRNws="), PackedByteArray("LN+DZjj3AAwAHAFfXjOatllh670O654C76dktrSQ"), PackedByteArray("FNUt5pb5VTvlIgUtAQAoeXB+H74gVy+rjm8PbmSJa23LpjAWOg=="), PackedByteArray("FNmNri1397ZybsAeTQLAcrJf1yHWREmGQt/u16t2+AItyHZKTQo="), PackedByteArray("Uhgl7TM2OdaO9jCgpviXX/1TYb1R75TM7Ju0BJ1AydBQNxAR7IzjrJAcOWlHkqS6fVnv7/qv1T5RyqbZR15Kjfc5D3moWckkqU1OTUEUFl1Dkd1ujcZXN0sO2ST0b7U4D2+YYxlB2ynyfnuLzWGdeSkJg8FOXkhRdz4JXLItvzW64LVSSZRQASCntgyUNU8iNgAAAAEwAIDer2GZgctxAAk6"), PackedByteArray("JNf1l2zkqkxQAGCb3voRfG3lrHUXTz7Hj81G2qaalh0="), PackedByteArray("BN1VXMkmCsCDVJ0AXu/pj01/cO7n8ZVBWn99kcvUDexqAA=="), PackedByteArray("DNetZmbcfyoiFwosvN2aWYLgOqMqOeePQA/bDwCQ36IA"), PackedByteArray("/NBHk/d6mvOhkbpmsF+d/iDl/p9QyvVgbSMe1hNQAmwWYPcC"), PackedByteArray("JN27Je/oemJtytYJQEqPsI/RBqxFlliv19/Mb7pNazZIPgA="), PackedByteArray("kgglub24JKGpLCPqYWS//Pg9JydH1edm+knQ3cQFADBEhKACEKz8/F59Wt9q1cyTAjyioHDr/e23noj23v/9lmQD8tiNsy6Rr0soKldXF0d9rjlj3MzPn3PoPGlr6arYVbUpqx8Vr0lSzGZbK/tmH1l7whduWw8yapePFrdKzAk3hzXvQpaam695eEfy/Fe6/gF8PP0NAIBn8GYNjfIJAA=="), PackedByteArray("FNUbzMYsrKgYBAUA2vt1k6JjopLAxc238ui883sF3wA="), PackedByteArray("LN0tV43vtzhmjQQA0rblUrLV8NlQdW1m3e1nwioFBA=="), PackedByteArray("FNMtx8L+plm5OChgYqJOs0qtvZY3NH84H2GLitJajUDkJ+4V"), PackedByteArray("DNe7lne/n8QgoK4PFHDsdITlWIqK6WIwlVeLqfpYc/hA/DY="), PackedByteArray("RN+t97t2esNAAuBfavT23Xqv16un5XmdnnqOivV/+XCMAA=="), PackedByteArray("Mvgk1T2DTNBM9bCb+G9/3dQR87T+TOa4SRZ0gswcIRSTAsHWMxUrWZeW7mWtE0mF7Mw/idtWC/kZ2ou1zAqkRoSK9h+u/DBBMpG1e8lv0qMaO4W52aEuaJahnd0QkqZUd1cYAAxDjz3o8FKnqqbPwLD7TDGv3DTxn3qH8UMV9fqOWPJMtmvimZHzC30k2c3efVoCJoAx+ovPAgAASPUgYApY"), PackedByteArray("HN2tz0aLAhgAbA54rV1ClgvryPRzH7zFkXD1n4EJ"), PackedByteArray("JNstTs/t20lYKADg35oeGgtobaZS/RiorpMDpAE="), PackedByteArray("DNdVthb2+tPiSMKpa4g9AKD09YuS2iU9r/0TwwZE+M8nH9gfFt60"), PackedByteArray("DN1ndW/0PdebiHPRa+sEAMA8V5LaltOTv2R+7lUeZLd3Xpsq"), PackedByteArray("kgjluKPYakKDaaYejvzlp2snJ/usz6afBOY5GkjQs+6hbAAEgr28NXz65X9RNTTi2fpo7fM1botWz0c1j4+Pb9ldp6iE9siZXzwvIHgYXZpB/gPhJzVnspwPQntT9RV0UXGAiBcja0iqAXDT+WzrV+XVaI/OLTTeZL6XbtkWtGopRolCL2YpTEEKUAL3hwatlkABwDktaw1oSgXHFEwA"), PackedByteArray("HNPtpryeXpEgAcAzTTU5tJLx9cV8WNt8+L5KnnuMIQ=="), PackedByteArray("LN0t10t9thcgAYC+Sv5b8GevWXdY8SvmcVBX0IIA"), PackedByteArray("FM+lPHALp5xZkACQ3XsxwajbTcikb84oTMQECiAwAQ=="), PackedByteArray("HNe75Te2/VPXILSjgwA8PxsS0oq/uc2NavNsDO6Eb70pkptWBw=="), PackedByteArray("ROE7/AubHWVNrARM9xnKCvsEp24PK7kLz3u4eSqDHR0kJA=="), PackedByteArray("Mgi1lDN5C2hCs7DdxH97m6odc8X1uxxjZM7mOZMG9GxGIjgpQCDYXQ8/3YYvh1ZvJseXPTEa/wO8gFqPnSj7Q6sb1tBhptXPiQ+xoVzzlPdfONAAVGCupUPOm1eLS3M3xaCH8OLip24g60Ay2r5Zs3axCqIJzr6J2dhDCTgkLSxGA4INV1A50asgwPE+YjpdcTeAlnlPAAAAhjGMOfzACGgA"), PackedByteArray("JN0d540PkABgB+DFkveCcKzobeqfS+Oqpm6Xx2zoXQAP"), PackedByteArray("LN2l8kb4p5MABgCoYyS2pHat+b0PTip+s7FbOA=="), PackedByteArray("9NT7UcP9VVvFkamjHa9T1g0ArbU2o8/SVm1rfkdbwf82+Z/p5DVJi74D"), PackedByteArray("DN3H7TZm/bql4EiOyDkBAHD0cZd8Lsg8WTRZl6NrLBpy9TwuZhw="), PackedByteArray("chjlrLWOMoH5nwyy9uQvP37PkX3355h+gp1nDTpBN3FERiIi2Kv+63GTD91GyoTDaIm08Cdx49RRr2GaOe0yoz5cZRc2HFckZ9OpvWkTspeVWLUV1MvHggvXRhOSFsIj4cEMJMh7rS9vOZnYAKoNDXQKqLh6ktGOP8TyNS91gxQJesHVtoQZlYCrUwAEGACuJvkUALuDIADYMifjTKAD"), PackedByteArray("HNPNQ16fFAl4wApXD22+oN+WO29ii2GocXUU"), PackedByteArray("JN2NhrEPwMACsPTnArVqnTjNvBwGJ6lvQuTxDe4T"), PackedByteArray("FNMtw9nutpQE7eWm69OjTezV3zgRgN6jUSvssbPhTwmpt3IGJg=="), PackedByteArray("JNtVRT8Ye49aEKEOIObIYkPMnFVnD36CsuUfzxuRd/nASRTOFAA="), PackedByteArray("ROFblt7b6WRNiOS0m1rt12799dwPNVmR5Ky47YvGeYjJhwk="), PackedByteArray("Mhi11G3GCsCxYLeRf/uFqhFzlfpP5Rgjc+0MDcisFwDARs0oISBv/YOJ6THMa9+SrN9q1eLnobiiTcCpSAFe/8MnGJJdcFyv7gtYZ1kvzYaG6kwXyrLxDWAY9xW0RNlP4mPVyjlAgjiKgjWH8OM5GD7GS08gmOkjdcgjFxu3pbxx6t4Lp81ESwqw099iWKpnQLIPffMRG55mzpa9EKvn8H7sgCwA"), PackedByteArray("JN2N6qIPQAFYAN6XvDNIVw6HOWvmOT2t4Y/+GQSYAA=="), PackedByteArray("LNsd+kb/nkNAAYA+jmHpruV8M2tr4n9K+1NrBkAH"), PackedByteArray("BNe7jMs/wFKHPQBLwMcX7F7zeGnGaLJmLdG4QdCeLz7RB1HYFTL7TQ=="), PackedByteArray("LN+bsRrzHbdmlgKw9TzbsZxp7mq4mH9Ol/rONjjO6EnGUQA="), PackedByteArray("UihV1CMbTRTBP1WE7Bb+208/nZZlV325Kk7CMM9zwAwYphkeiwACwY7jLsn6L0nvU/3bOmfuX2tHczyjteIzPX2IlpVZTWattfZaDeeIG+97vgk8Xt20KTEd9t57v9tAwdoPBjM+RANrSwVgZJ17f3vjGQ27utJkPGwBS1Bn5h4H2BEx1eBfUE5yPPhNLDnqh3MB2OmUV7sTkgPQUB44AgACGv0elARY")], [PackedByteArray("JNWNhrOeanoSJAD476mVqs1EPllP0hLt7wkMMJkW"), PackedByteArray("NN+tZsT2pmMGGnCbrS5N+cwcTHIFEqu5S78VnCQA"), PackedByteArray("HNUNy/n+tJztypSUzTHPdffTf47Xg9pFEdx9IEptn3uGRDo="), PackedByteArray("JNu7xXetTxctJAHHel6T8AnizjbSCHSFr+i+nkL+RqOsAQ=="), PackedByteArray("kigl1TWjDEyhHHWByG6Sv3zyftIZn4uvLJMew8IC0msWAECPRCRABOQQ+48c7plXV0/zs0nsrZIvMBVw1Q6iQIbXNxr2LxjI5Bw8QVaW2WZIzuvjvUaeP/dmdZWF0qTL2mhNJ7nOJIXp0vdHbkIzKCRP+3IUiZ7kq0i39k4aFuJRtfs7AmqbjuTsZRToOmOtOsImnui4PYCzRDM/9gdAdbQACw=="), PackedByteArray("HNlV1EvumNLAgKctjeeCxe7VKr21ZRCNMVL9AA8="), PackedByteArray("JN2t6uoBaAALwIRP/hCRDPI8RBzu35xZ49KIWgE="), PackedByteArray("FNsNx9XeXC+S1umMwaRJL5/9eQrg1zibp9iMcTM+BPA2AOx2Ag=="), PackedByteArray("FNnbtZdL5ne7YhNC2xxWrzY20bD9kDjWYzlx1ZKRNqJfKPtpAzQuAQ=="), PackedByteArray("FOO7211463wyaaGFXQDT75MeroK0++Wm4rctlIZV52wC"), PackedByteArray("UihV7W0yDSD9GGUUasV/+9v5mW7vN2+bTGYjxwgA9AyGBYqICJaENKT5HvtV/t/+vrXKGm8jHtEzyqEeGp3e72LJoUOolkV+hr8MFNnDFz5eslm4EC2rYy4oPGJx6n/3e3JqDkhsDesapdArZUD2Xm4lvWLh7KJKxXRVJ1jzLp8wYcVKU5CEXREwsDKkq7ATAABwNTJiwAngjicALEx4AA=="), PackedByteArray("LNuN65hG+Na5gIBH49+lvRL96sf+KGs0VBRhoAA="), PackedByteArray("JNsHQ2N+f3QmIEhJmojRxmzeM0Z+MbnbGM0b0gI="), PackedByteArray("DNebxc+xqpVHppAc+y0Yt3fzCmcbVzl64+h2uCs4zbDgQb48wTNkAQ=="), PackedByteArray("FN3HMr23N64ZTAsLWHj5jry2bVC1vsctbV+Pm3QrORVA7693BA=="), PackedByteArray("sigllbXISbrSFJaRu1bylx+/n2aZlV+n04vAPEcDQM+6Sz5IYARb4iffOu+6yqnCk31+9ckbutnq0WjUlMf1+AuME6Fyhs2y+pS9msHj0cXEzBaX3lchWT3o0NTu10xX7zLLHzHWEgxkxSLtevLMyAYB23+93L35CCEeB7ud8r0tsbDksia2pPzqbLk7GgPcRY1sFgAAgKb74+P94+P+A+D07Oj5jVBMgAke"), PackedByteArray("JNl1a5ALT6ocNAkAhnQ547VSVMIQb91u3f4/0RPmUwI="), PackedByteArray("LN+t3pXab/FEQgGAwxVkicmQZn4qLz1+/jTPoU+v4AE="), PackedByteArray("FNclZhnD7AHMrt1OYBcg+7iLt1hiKd2CSBJpz8Z3O6YRVgnWJ1Vi"), PackedByteArray("HNu7dgfu+kPUSUs8Zw2TvOB68NQIf77liHNjEu7UayaBFBUA"), PackedByteArray("RONb1kf6nU5G0hLA04+W646pz/45j+hNksJHk5/gfncB"), PackedByteArray("MhhV7D25OsjpbXSwG+O//aiqRez0/lP2GGOw99AJ9LDuCR0ZQDAJXrp9Nel3mne+3pajoXKT7DMDWfc3w3pcD9/nKpMD2jVF9uj7wmEtIp8QbwhK/gX0pZDc3qW905V1zRVFRwkfaTxlH9U0ejwwtAeS9VaEE8WfhygSKC0e9/YjVlEwSrmYm1Vm+80OrQARhiZMJzuMYMK/A4SCClEDOAF+AUwA"), PackedByteArray("JNub9LvlDqABC8CHxefEpg1x9bT104huusWFN7R0GEo="), PackedByteArray("HNsb1KH9KWqgAZf7p7eUW5nDE4itH/fzIcQ7osED"), PackedByteArray("DNW7sUbeuuqEpJlZ+qtJMwWKNmqDz1ToFAcIo8ym/xsC23oB"), PackedByteArray("HOG79RnZbk8ylwBbSxkNYPg/M6Om9NnyTPcK/Lq3kgomCQ=="), PackedByteArray("chjllCODCBTyPzVCtce//HSdle3j7V+MhJEjgQTDeJ1aBJC0EPiW1KuniZFszjaazMcIWWZefStaja8yffozU9nTAL2ngf4eFF68r7ccf9ZiGV1Wx7Ms3DdJG6IbcFEdG5K4G4ARkNHw7mwnYLXPNXfzpjVIfpMWVzQe5dTXdTxAgyRbnatyh2MA2LUBgOoEfPqbqwIAsABTKEymDg=="), PackedByteArray("JNn1VzoNf80uSPC4Jme4o8lhpew9MOPTNTPAwHaDAQ=="), PackedByteArray("JN1b7M71r/cACgCP6bAT35X3BDj8pJzUFc6DFwAwAA=="), PackedByteArray("HNct1i2z/lSpYfYQHIDNHM9DclXVxvMzLzZjbnqUeCDAVjrQAQ=="), PackedByteArray("LN3b5Wns9pw2SVsHEYDL0uUcM6knW87bX0T2ZrXR6m8BqGIc"), PackedByteArray("OiglwzmjCWQ5PdVb2i+TvT/+eLT+9t2fToJ5HiamxwSBIdizbfx3zHic1oftwcvvYwbZOLxJn7OArAdrOnlyrqROcdYDFLv3Hrwms7zHzHeNz8WV6niQali/ZDAnDktk3gnrdXWJvyHoJ9a1ToYA2PHIeuctwu+VnnMebbg6Z2sTjCpWa+iVpwqAT2tlExT4/goZMnJJacbFVgKoxDRNeAA="), PackedByteArray("Vvi0lG1ym2C6wf5F7mzzXXfjOIpvzXYcIrCAnoUc0YZgCBZJlrjN/5flTuK6E6sjnbMv5QEuq72yO/5FvJB0y/aIRUZ/jULC9/PMTjkeQDJTiELkd6gDU/zuQGxySHCwGVgFpLTteaQ2u+WW6uVcJzgMAHP32t7a0CK2Qf88jVNxgwZOT7OsAAAfXF1J7QA18OabW5poYwDwhrE6eAA="), PackedByteArray("LNmN10pZeDIJFAB4Y07fQrzcpFu2+xzcHzv+DEYB"), PackedByteArray("FNe7rDf6P90sCgAMSc9zM/Hwndq3Ny39iCSznQrbAA=="), PackedByteArray("NNu1e4oPp0wsUADg8ZaEjC7dvsWhfug202u0AV8A"), PackedByteArray("JNut1uwu/MWrBgoAfMc3aoU3JiX1CQj+0m90y1HoAA=="), PackedByteArray("LNm1a4iGHysXaACwFW1eSEjsO2G2K6pSvqjwDw=="), PackedByteArray("JNsbzMg9gABgAZjZ+0lFUG10eJWf8umxXIdzGYy7sAk="), PackedByteArray("HNnN+yr8NgtAAF82Kbm8Im9Jp7XTI352GAA="), PackedByteArray("/NTtx4a7D2BuJ8B9jxV5o7ESP0ra6tZWNmptlXR0Dx34OtkM2A0="), PackedByteArray("HN27Je68uDVbJACuchzLn6Q3lY2obgduPTKHPhNy/w773AE="), PackedByteArray("WghV+G22HiC6jbCvkv389LEco6d+3itOwugFAANklkSKoEJgte8sWsjn369+f4war5Swr4uXf/u/t0+EvXV+uyfZgDlTXc2ryT9zmFgYFa8yer6lxECS1WRXawGaLnQFiE/+PamPcRZGdYZ2/8i7niePoXfUoQOfz7SDXLMYRgG+i/SSgsvu6dUhOTuDCfCrm79dwBmco0CVK4HZ8ygACmAB"), PackedByteArray("NthU1UsGk2C0t5n6Hu8t7u8sc345Xh016k0NEug9w46CiGB7rRDaLdrfWNLFePiXP5WbJP9C6drOXuJZLp+4G8TuyreDGCAOw6uxE4mEjBMcsHFy8q7Pyjzo7bn/m3CyLbltKKiY3d6GL0cey2v1dl9t4D0uAx22s/M6VNJdj8lsEKIYbEq4P0XcJiZBBIgK3rAAexfg/281ALRTVAC83tDPclLsP10B"), PackedByteArray("FNfbkXq/f2hkAg8XbUkZ8ftYlcVe6+6u2OugpT4oAA=="), PackedByteArray("FFMffnb/vhVN0hII4NwtVkMDCRkkpf0EbrvmFBMOAQ=="), PackedByteArray("LNt1q/Hhp4oFHMC4EwlLcSam8+FmUvhSqdbRGg=="), PackedByteArray("LNslZsKFH84EiwY8l2qy4i7uWL6Y8COOtSwbJA=="), PackedByteArray("HNWtZzIX9pQkEQBQ0tfUMfXpP/8lAy9srU1/uV0H"), PackedByteArray("FNl7lt6LAhgALADzOnsKv6JSI/853/hpOQbUa8xAmQA="), PackedByteArray("FNmNVj3Xf46w0AAgyZEuLSr/YmLnubtONpXWeQWWGQ=="), PackedByteArray("DNUlcsv+pq4OFAA0DtJDjP2aoJRX2/iwB2TwmOATj1FrJSs="), PackedByteArray("5Npn+yqfzPbmootkg9gAAJgcwSa6JAL7/Ztn+ry57198vV1KXn+lBg=="), PackedByteArray("EuhUiLslgDRoiAfq0eTPTx93StY//N1RzDAjMAA9TXoWRchg9pS9elhzcgNdD9ZKu4nx897eJ5wD6/jKOZ8+qhYAWydYyc+3iwEeYk31qBbVMSifqOAcvzu+9pQxOy9+oppEgCViVz86+yoi11oE7VUI+BDIrTIxcQXCQJupjgEASevO5PKrd9vH5L+PPBaADlAMKAAWSiJMAy0/R5Y1LaY0SEPjBA=="), PackedByteArray("7M77kdkkCpAA4BGwMVwvssFEV79ZPVv0/uP2CQsKDAA="), PackedByteArray("/NhV0bPbB1AAYBXgmBdOiiCldfgT79CKotZXoOlEgA4="), PackedByteArray("DM8tZykY6u4sGxgAtP3THfH98X6uNrm2Xm48nNArg9kA"), PackedByteArray("FNUbPI3rPolGK+A8RpLed+P1yv4qO6FK/Meno/wTxusj4Oy8fSo="), PackedByteArray("JNsbcRbanZ52QjMvCgCgfW8vmF9Suzwv3+JX/NSD6dH8txkA"), PackedByteArray("GshE/LVeqENrnCaqGT+/3VmTnls39+VonhOzmAHoGTOEIYIjWErmX0Ylc/Y/9m3DUekxCBrjPiIcQr2McF1qyQyR9exFJHzJyKyWc5EwmIOM9pycXZuUeasK+1HhV/vKeU6uh7xdgwd/Iw9K/xtYh0nIfewm4FGpLEL2f9yCTq+cFZgzhFGUwk6AabN0t/JK2DEAAdRJhIBJg9JAjrreDNAK+pZrPZ2BBQ=="), PackedByteArray("9rek6JokDGQ/1lQF/sP376e6yXzGzVGu5yUkAMiMxhAYaAhgfbS/9bWZNF2mXZclXZYWh6THo7WU1j/fhAaX2fFkZmmJ7aBRwDh8BdQqb0wBSACvmXCKtVReT1tv8LJKzvlfirYFRvhzK5A2RzqN7PriMdWple8gDqG42QNQ5YZi5W/mWqb6KyHZm2c5GABgXiIhAAAAn5UC6coIkAEs"), PackedByteArray("FM+dplT4UilAAYB8ld5ISMrCWRR+jktll2YBZAI="), PackedByteArray("DNUlquH+tEoLCgD8TKKzTkSFcwO29c+vXvRPFNgE"), PackedByteArray("5Mz9pqFIXdmgAGDez8OEgNmPLF0TQRk6Hn5rAK/QBA=="), PackedByteArray("DM0Npqt9PAEKANLlC9Ico9wkWfPN6BRj//p2Ak0ICw=="), PackedByteArray("9M7tKnkeAAWsAPp+KUX4Vcz5C5V0lC/2avyhgg8A"), PackedByteArray("DM8dQE/7F5kSGvCuwYd3FyHdibzLA37kW+JuEBk="), PackedByteArray("9M7Qn0H6h04ACBOxaVgQT3g9uQ85MGCF7ssD"), PackedByteArray("BNUdqVL2AELqAN0F/FOnoaWp9SvamaYxFDZftYu9dGur+5/7fIx/fR0="), PackedByteArray("FNu7JTbsb8pEB1bAxnYS89hJ52il21tCnT3Ix3M+w92i9EH0pFsA"), PackedByteArray("POFVUUfmN79ksAwW5G2kmRkdPDY7rQkuz4VxENVT7+zzbQA="), PackedByteArray("OjhVgktxYQwwwX4Zr77jrzy9b7uZmDLSPI8lRxqAUhfPQwjBEMD8g7p2nu1c5JjfnuJjOT5XtBqVR8XLUHMEmN6zVtLTW/09XgFh+rR68tIoj9nHAv7M6Ew1BfbrqMnu+wjd9d5ZRegf0nWrTvB0UEj0AJEKh0al1p51VKnLjjLvcRdg/WnqKzhTDcyR1iZDBmnWmJrgfJ/rPgDgsDWwAA=="), PackedByteArray("dvik5BmMg2xYsK/h+/7V228fOV+3r6QeY2EwA93PYiCBACoE+0biiUd9S5e0/TL3VfexW0+6UkwrPPrPPTPzYHdTGbJPDPLdHV3JFbncor4EZBnnVCrkVDxfiS5S1mSHh4dFhDB/lxRKdsE189VehBmBrL32bVdNZgfbaKvJJzOSZqqnBOOVDZo72xnlLKNWIYRSCvCV0CfTkLFJ+80CoJlm9QCJKxYA"), PackedByteArray("BNHgv9D3yaQE4dgzJhdVd/ztofPFQV9Tkh42jQFn"), PackedByteArray("HNkNhvl9t6WABAwhxkgwNEvwWf5plKs10ICgDi46"), PackedByteArray("HNMlHGQ9ccYCAtqZJrE8qB05W/438SJfVc4OAQ=="), PackedByteArray("BNHNR5h25S3AAOB+83zqk0m+FVHG/kI4GMfYTg=="), PackedByteArray("JNstTOfCsxUBCgA8r+YtMW43vevkQ1KKa+fBLng="), PackedByteArray("9NRdRpb3ADRg54D/yxuE30oRUeBz5znYVE4ZTYMh"), PackedByteArray("BFHbL69/NCJA4KXbPoKLhnfIbLzNgdy4nL80BQ=="), PackedByteArray("BNNVgYHdBwgESsDLnbOMiro6xQNy+7s/OBIwm5TCcteZx3xvb5IOsBE="), PackedByteArray("LN+boT/M69OskcItiLlGztGyw4kquBLsuV3Cy2Saqdu/LTIA"), PackedByteArray("MigN1LO48gAMhO12I+dvf7Xc+v954183E2PkggjQ7T5CiOCIYH+u9Utljex18nmrhBA1nn/aGkC1e1Lr4b3nSqx9NaYaafYvicgnrGXO381eZKYXxBrqS6MWrp7zGFf1/MMsI5wpgN4hD4fX4fHJmSDz5XivPl7Ch4Kb4RSlzTBgmSxY0wlYmkcySHlux4CzQblADYBKsRN/2NjKP2UlAJxDFQC8hQ4="), PackedByteArray("JFn7/0T7zGTQaMC0FpVUiFihdWAppgr7CKekAA=="), PackedByteArray("LN+N+gF9ADxgBdD7vBQdK4hubycHDUmtQYiuuFwDHQ=="), PackedByteArray("FN9V1J0fgICfAXg8n0iOFAr5+ZiuzfVqj6KtZcE2wg0="), PackedByteArray("JN0N6+b++2Uh4CpqN6VP7uVzxPSX/SGbC0YQ"), PackedByteArray("HNkN6ks8O2t6SxAhFrb899MlA20F/PUYu+20h/zf0xN3I1K6"), PackedByteArray("JN2bsTa0uXuA5FYzm2CjOXKezKKGe3A4f52z6HwiBNdLKDAB"), PackedByteArray("WjhV+EsydQTFcc7YLVwBAOaYO4UFDJMlIkJSIJiZZ4lZoN3dkpuyfF97A+z6v15erWx/r4PJGbfOzcvF6fTuofL6YFVwgvu0ptbKy8RJs1x+glZncfFgNqE1OjN9C+ihG/G4PLv2UixGdlfVHoMOCCF9F1urqKu90SAROfFIagPljFbQlDTkavgL2mavBtt8geowsHTC9lLWbqsJoG9dAAAACoDpAQ=="), PackedByteArray("tigV7EwmFPAfaocrAMA8xkiIBjGbJkICyACIBBiCsVdi2oCMzyQRWnpSLQAAAMQOdCx9pPcvjj9PcfUoTYN22LMWHAq9L+zTz+NuI4c44fV9xR+aktJs1aTkD11QVHzErGGsGWZKU6EcK3rTIVJKSpRsX2pNJWBVZvX3JMz0rsAioQSy6mKHwa2+UtXSbFixEmYZPKA+GQC4HxOeNz0eWAA="), PackedByteArray("FNENSnc9/cwCAyYrp0rwkPTT5Upj7B8knIxnMiEB"), PackedByteArray("DNl1U6l7AAEA6wS0qotushInvIGWojk8UoIS0Ut3xwQ="), PackedByteArray("JNmNpLHwLpMBNGA7fVqnl8Wdrb5WfkZnvRMUFA=="), PackedByteArray("HNc9Okn77hWrgYBxrnJKVWopb2tG8/RK7StCvaIB"), PackedByteArray("JNWtpdHI208SIFyO4F+Y3kliocWlHsiXjoEG"), PackedByteArray("BNelrPMfwPIC8NIfJ9waFE6zaxS24v225jezwkOmnOGVc1theUYc"), PackedByteArray("FNmbVKPfp9sjIcGGI2nHOtpa7kvpqNJXZbvtD9jq8RRTYJh3shXXHg=="), PackedByteArray("HN+7pTf2Vs359qbU3Ljt7tFEqdAbbPCy3/ezD73JY9L4+KVoCgA="), PackedByteArray("GggN1VtxJRxJyrehJFK9T/bm+5s/TprmM6afBDpNU5AAkhYYsKiuffn4qLQT27c/vjW2KdX/vQukijm4rmA6vK5ToLOB5KGF32UBz8ec/N5+Sb0za+3AlH9ehYcF7JpYCbN/MyoV6ksW69/MlnNADvweIJOIp10PdZyQbPhfLgDd18NJOxd4x0xqvRCAuB1DiJ8nmwMA7l4JsGgA"), PackedByteArray("/un0eA0iQXPbUveR2+i0dgX26O6EXpB+M0IkggQbwVjTsCbr54nx2i3LLyUHFb4jBqTmG/iT/36GtfCI7zIWIWq++4tzq0UJp9a0FKWzXFbiZPUi0S7Lsauv2sOfwGq5ORkGYQjTH8Wd2BFCyGqtAljzku3VVYU0Pdx58PiqJwUOr+FwVs8mgwBgRRMDAFz8eXUWgs+c8JtUAAKACegAnQ4="), PackedByteArray("Ptk0dI9Vp8AxYZ9GjqfUw0a0dlgCgB57mEgggkAw0nG/lx7xWk7pbcmW9A4DYxCj14ODT6t6WndB0itpAtn4Ea3xWyc7aIHEuDT7tmie3vI5WEGnUvq3kSuqagZco9iXAGx5+seQP5pjl8LINawTu1QS5GVURqZNNr0AulHONhFqYGyaD/+aXQAA4JdDCABQeK4iHCTZV5YEEg=="), PackedByteArray("9rdkcAk4EJ5Q95MbL/+srN2LLEgmLW1tQA/rjJZPAIFgFcO5xJC870yZ6zhMlBY+G2uxkdhCLvWmSyReSkQCcEHZsVrEUsnhaRZdfU7pa0fRiu6twUF18uenz4xWOdtzt9onlPzDKEGKO1o1dmVq6HVLFynODz7FegKfuIQBABA27wPAqwcgn20AAAB+TJOC7doPAEjRhycKeRpaDzQA"), PackedByteArray("BNEN20n/0GkCAUy89XRg2f5WB3aqp2v5FfoN3wE="), PackedByteArray("DM+dIJv0pw0aHHDPwb7rknHChM2GPs4evkYwAQ=="), PackedByteArray("BFNrwmkUgAcvAK/r08kMLimqz3I5wigRXBcDXwuKBQ=="), PackedByteArray("9M4lodDNBxAAvAu4KaOjyCrikI8lyboiL4FfcLuhGiCfGA=="), PackedByteArray("9M67hpFd/103m0LqAG69vqQdpnTRLYCbBc7d/av7yQq+Yv5/HB0="), PackedByteArray("DN/H6j/MfXMcNY4EC99/SU0418j7HxoxzxqpnSvgBI/42rZ+/cMQ"), PackedByteArray("mji10TbXSNAMA+z/id/Teqqbrf/96l9zJGlY2AgwMk0iOHQIxPVoLd9lCUEmkvjXHtvi/z8kKtnA50o9HH96rgTTW5NpyGOv07CeDdWrl21dLW8UhzorUXsom8UUxc9thFb/9kyEH4Gnt9ccPbP6iSy6GlqvabadFxW0rjDciQALmgcWbjVA7XRgNfUJt4D7geDLMLRSEKwlHakCwP74+AAAZoEJAA=="), PackedByteArray("nvmk+IgxharkWytT/yc3G9Qtu171vmQdtAWk0oQILjAEq2n+Ws/eR9fJWcf7e/Muil0CINNmik38xgP1Wwfi0dbwUZVng+rV6mzIrUH1NVF9WIrbDYBDD0Pcs6e1tUPY0Gz6GIdGD8yjlDHYmHsdr5AtjhR9Da3ywNCYKgA8gLiz92SdGN6308zteNgLzWTBYAAQF2AV8AA="), PackedByteArray("vhll7BYTRiLk/9bUDo+TZfRLoKXdCAjQXXaDCJKkQDBvL+wv2nT2JYa7COZ1He76N8+RWqe3lA3zR9Sh3OHqpnumKjO/lZ2+IGP2vX1PI5v5XXLpn2dHYV2ONoNCrTbA0EpOU+xRZOyJDMWdD/842+K4FWowHFz1CTDUhE4xG0NpzzkAAIDvZgGuAAAADpRZoANMAA=="), PackedByteArray("dujE4kxuHPADtcPnZP7IO1mcyJcgY5QWAKIdU2iDsBgsiZVlOfNqUjkxmSQvbdFsp5qIyne21DXruXsfSItmeb8JsSnFD14+PovsdDo5WZ4PiTbm4zGJyv3pqAEm0sNnlzTqq9O3lL6it1bi2BxqTgVGFePP8RF37+gGeiGi1yDhU0p3KigAALebBAAsSiMUuwd/NegxGwQ="), PackedByteArray("HNU1Ul6/vUwaHgC036n2VPSqvyfl1zwORh0KCg=="), PackedByteArray("DNGlkJn0nwcNAh7hoAR55AWms9gyT0r55diEMig="), PackedByteArray("FE9rJB3eMREA4Xw9tJosRdyy3iIEsn+0N5cTAA=="), PackedByteArray("HNMbULYO/zgBBKZ2Ldtbyenu/W1H9E4tl+LhwBE="), PackedByteArray("HNllwtg+LVikzGX5xcM/67Byj9RsRaFPmMeWx3Wghrx/CRU="), PackedByteArray("BNGbhg23/RGbkIGd7i8mrLHMWvtRwO3/TYF7GUB8SeUbX6FuFAA="), PackedByteArray("/N5nK85qSL+9fhqpwYKc90v3XWMv/jjHmb72DPl8HFm8sTTbAQ=="), PackedByteArray("UghVwGkANAAb7C9y/bbv7+RR9enpJ8FsI7JZAUqSTYQQggoMzGdO32MlxhqmlWCz/1rypWOgJEZPt/ztg6vChOldmaZ36ksIlWDvWjzBcDUJ0eHmA0joerOVTnmyenCtPtRGaHAkHmEuPrYF8Y90idjy60JeAM9Rp8qb4r0C1zx4MVQAxHzFe2zSdXuzCX9sCadXAfwSLdl/XO+B9Qw0EgA="), PackedByteArray("BNO7AXkPQADLABzPM91kJOyMV23LodvHYuuJbbIK"), PackedByteArray("JNutRoh/AAJeAF5pusIwkjGNPYFSyKtfMvrXKZzGc8ApAQ=="), PackedByteArray("9Njd+5EegACA1QfQTJNBFqI7xa/8WoLVdOtaZ2cA"), PackedByteArray("FNkdZ7i/tzopkQbnxZf204T3q8zm/TyQWmQEKrpt5U0+G/AP"), PackedByteArray("FNX1Y+R+Uw41K4HpWUdm6qsr//lha9clf17rwBp2alxDWwU="), PackedByteArray("GuhU7OtIxoH4h1b3kRUAYNISICCmKYk+EREMt4a1YIbH0c4A7aVNIkvaK6JiLeb06JvbY+Iix76kf0pj8Bf9o3gVXULOD+2tOuFF8argPX5eH6lDWSVSbLZ3fD15z5YdympXYAYQinX/eqaADlzKqJI+3dOq7opRpmOdwTC8NscEpkQDuAsCANRYAwCAAvBKAAAYwP2YACZwyj1sElPABQA="), PackedByteArray("Vuhk9KwJA8HTKrUjd9I/4mSivnHTudud9RgA0DMs0UIkBYItH/9v//9I69p151OGUcQr2uANbajd//JkqHQyvUBT6WxKNaTOf+djRDVHSAhzfocJtjKwIQfWXuUkmxv3pPqo6UXWSyrwkjOnR9xbXH1pUsJxpaI2/rHvxmJp3owAuJyI8yXTotFGgfODszsBAMD1GAKAF0pD+lxAAQ=="), PackedByteArray("/M7thtm+PbkkPODh83ehe3XPXeEYv9pbduB2gtYT"), PackedByteArray("DM81XGCZKIAAPoB5ZQjVJRQh+zlIGi25xtu+VxQ="), PackedByteArray("/NQN29soAAewBpz/QN7U+E37xq1KuOM2fjtnd2YlAA=="), PackedByteArray("FNE1U6bPVkvQ4P/4kzDK56nAfUpU3PeRvska7qn2AA=="), PackedByteArray("9M7dOkT6Uw8AAaN7TlTq7plY+PTuYvg29V4A"), PackedByteArray("/M5Nhum+mzKAQEs3N1jukk5o1OG1EW0kRsyekg=="), PackedByteArray("/M5tVNn+y1KAAJrPpv2MygojJtOVl/p/Epuiu/Em"), PackedByteArray("/NAtW8/2t7I1EtyMpp/H43EkxSqYf/q1zXIPtYTYwOLuGQw="), PackedByteArray("/M67xMJlPxIOguZIABvOZ76epL51qRNDaBqQKYvlhGDlURzmbY9PAA=="), PackedByteArray("HN+7JUqcfm+bfHptJjfSeY88V+dqKmzXKDxU+Kg/LE5M3yyVTAA="), PackedByteArray("+ifNWdt+FYmGLRn7Y7ICAFgSK0CxPS+EjmAhwHWPXAGMJ4kfEL50DIdK6tWWH/RQLMlwxaFjlFH/qyG6cvnbKioY5tzJNL2TL4YZqyQ/QVefJLx2KqGXbYZQuwS5Hj+s1g0pM5wS7qn2C8fzi5YokuCX+hdtGADAYQvcL59oizoQL+HZAvspwgAYTOfoBpN+M6xC9nPRLvUJ22IBICngaQk="), PackedByteArray("vhktbE0unBGITynY18jNPhFr5wW9egAgdhXKBIgIxh4v22C8RpvHy33z15Fpaw4o8uoxY52POzpCaO9NL83pv2sxLGCm855+MycLs0Knzi2tRaoX7gqKXZ8s4gzzZUJe8pkLyek0P0UK3ql1uTvljixG+sWcZ7EnC5L+Ug18enowmAbD8KuxAlA7Je/8JiBAFScBUKAeAfwEAA=="), PackedByteArray("XulMZgnC2UQ/RtSOXMZJaltnkNkDIAJ6rAtlBKsiGMN+qf92vsol66Ij3AoMM+sUJECJfH2brpY6tUN3kt6c0mLUUrFCn15py5Ht4v6Uzex8zd0Ipn21Wj2362Nyc5MEWYTPYurMNlo9sAQyo8l+fYrjQ5yAs/2VUGPcHCC0GYYCZwnb56AAuAUAADifFgACArY4gUmaAA=="), PackedByteArray("1rcUcS23MgA/UDuyAgDIAAvomR4VBRUKzOi2gx0BS/xbC6G21NCKLX6h+XX+eMYlN79/d0/9mV1yMlqnjBE71S0VauLlH9ax4Vns9+g1wLejRbV4w/XFMswVTYhtpWZxN5zYRjJWmYKIUPpI1VobrSiItEWJ1f4WLcPLAlxu+pDiFLh4YdVhy5oJ8DGP35K95wABANa1HwAKJsoQdjjIVEmrXFmqQO5RJg=="), PackedByteArray("5NBdpt5EAQKwp4DHZwxSrIyc2CW6vEQz+r1UhxdMluzSAA=="), PackedByteArray("9NCAnyRRAJ5TAxabNThKKSrRb31mVpuoVdiOoV+KAEYA"), PackedByteArray("BNGoP/K13zoPNimw4Xwi/HfR86BQXdsvIkB5KZl7PncOEYDPCisA"), PackedByteArray("JN/bEWXD3q4KB2QExgYS8S56i5B0Y3Vz/F06XPP4OXEOg699gMIZAA=="), PackedByteArray("TOMbkWXD/F6mSGRyW4fpUb01yNcHDuGkIi0kethTQXu0YVQD"), PackedByteArray("Wki1lD2XBFAn2O3EFQCAfWIByDReWghugQF4WQoHoGmy1vpGYt09xlj5bL7eW5tL/OvE/3WurXMnLlpGagHUqUJCdfV64u/ohSGY9hcbxaqK/komzgm1NbH4sp32/j4FcoUBHsfLFuirxxzVBwVXFAFlP2MiaSskCgpziWt1gBQFzNIAQD999IkhgKh2BNyABXV4WJeZfllHJwsAQFoA")], [PackedByteArray("/iktbAwyQPC2xb4OL+ZajtSbbS2xS+aCnmEREiCowMD4j8TfWHfq4zziahL/13XEZU6ZVmocex/ocFtokjoZU6u87+iTXscHrXi8BkaPMhIZ63k97BF3ZtiUWMC+xXf0muHlLBUv/8PHdV4OewA0Zb9JdjbYH8OfAnaaq+5HgVDk3U2pYQZ7CZnLKKIKzshOuxNzF8gFAECADg=="), PackedByteArray("PvlMtMXY4lBtC/YvvOFFzuH2Qu62hgV6hh5FCMEQDOULJtr+4u7Nmya/3170OIaD3KZGny8OR9kzz4FTzAyKnFusa7GG0D8QU8+CR5oglo4h+VF7Vh+8NrImzpfMJaG3483JxxYoLVLfjOnN+4mpZDW3QqJc0f1xcNtJ0VpZ/Rao3KonM5sA56RBEu8Ob1S3Akiji36JrsMC"), PackedByteArray("XrmcfMtok0GITxTqPbza1RvtWNgnEikAJW0/REZEMOxf6UbNFIgtWTVRr2HS+hIt7/dscW31UKj0Z49Y2u+G66XQ2AVuyY+eVrZ198RxvOUnOS260Y7L/Ahr5UVipx6RcPrbNWxMqg48WZNqFLFjOND7VV3JCGvvGi+2gWW4DH9hHcJkFww2OAA4B2DPHwYDHZiFUlx+LEUT3Ghn"), PackedByteArray("Hrlsbc5IcCj+I1knxpOfWy+bsEeCTqCQTSYyUEUwn4sNe/kIofJaaubIM/X0JteF4r4f/YfZ5etAOJO1etKx9elBeP0g8Q+jfJ+ikdM1M/rW0vnz+P4VmSC2xCUhJGXUWe3xClZvz4qfQ1ejiY73NlIzipieuLT71eigMG621ZR7Blb3Y+IyAgCm+RMAABBpeaLNYRe0LHNRfA0="), PackedByteArray("/rhcx7HZZg46G6E6G6/zpgg1OxYOAnUC2anvQRtUoEKwur6oDWmL5ozSyWTJnS8da+oeIfp4KGBpplqmO0WKU4Q8koxWQIkqM0Rht1c8QuiBpAumrcS1YPpwpJ/eiYxzjJ5gDS4tRA1xm4kkwTYEY8+yh8WqXuPu1UAzorsDMoB5fwR8IwAAsFiA6wJ/qyMBAHGZNHsA"), PackedByteArray("vrhc25wxMwZdOFA7vPXG09YcvYzROjEDplADgO+KkIIkCpRhHmFp54Z+Zref6XV6HhyuCQrxnbbPhlbcXgVEquwfVzi6NsvOtdoL9Z5ubVAHEpeXgITnuW9w3lxKq/likd7uoalCTvAyZgc2t/PafdYRnsH33p9FzUm37+zumAHjr27ZcipWCcCLCAAAboHV0Aq8vAuxbdtyBf/vlQsD"), PackedByteArray("Prgc65LBKhMa1IyX7rZcy8ZqsSEzLSAzerYBJYIhWBTz+rRb5dNF7zGzXYZ8bTkiquhlej5/Eh2cEM28OiX5ACS0QjDmg+Qxnf9qXD8DVGFu6zg6CKMW3bO0/d5K3wdgydVSMVLRSvwxN+J7svGOv5ucgdlpuTD5rsCOiBG0itTizwDxEoO7+zTGSQAwJjhlRWo66AgE"), PackedByteArray("frhc+pJcGAOYqQHdYq5So22YbdjYRjYjIpj2xJ7qx2mq32lmjJhf7276zY9Tujx1g2X0vvQSocv8UmWSnYVFlQq1k+nXLthaO/tZvLkcZXa2I8dx8v1uH227Cbcyuft9/sg6ML9eL9V2Vnayt9uCb/RME53UatA+zrprxcbO/uQP0cRhA4N2zkAVTsApcByMg60wA8DuIFgT"), PackedByteArray("frhcxim5GwOmgGhy5vIEzARXAUigh9FQigTLAisb/bB2LHme9Ca/8RZCLfkTCd48DAivF+BAkphMty1eYiFzWJGvBchTxnjrvmguWtXLD5ehGGU5v37QTmrkdQ5zy6v9RhxW8tfaYpQboh2ihx38tFQnwIFwb42mpASpcI4klAfXMEFnpAGAxgzACeBTBwABth6IDg=="), PackedByteArray("vrjctjHJjUEQoKZk660Tdu1uZ5biLEZGMNq6/JahIaw7rt2nPLXddt7ew0YPn7f+aR+//N//wTATo/E0Ql9QyuNmBTgqqxTKhI8HYjc447bQZvNVZOf6nrBspsubi+6/3RbDPB05H0iPTriu88g8V6I8ETItMeu+dxY8XP+t/IWiNYOZodmO09Czc2rBrLH+ryAK4G4BThqgC11iRo+2"), PackedByteArray("nrg85yk5BghQA7K1Y5KMsb31RjpjomNIEWx/aR96gz3HeZzbhvz0hD1XbHMj05oZrg3xNb9+byblDRghuxpD+5O1X3v6F2K8X3OYPZX3FJeosTzK1Zuod8JMG15yzhSk3mlUFRwjRWEQ3Eoc7LNGgE0Xi993tdfo1Ht1xkf+vyT8MqKKkwCA6t9m97rTBHgFAF4vq4AGs4M4Aw=="), PackedByteArray("Xricl7XcltJoMUPNZGvnE3RaoTPTZIyIFoNhj9Hhjj8JZt/x959/7f1x1pc8/daJN6qxtYTa+k/45yHYlwekYR0i+vVI0JVgbm0PST2DsLJmtuyJdk2nS/Skf8XDoRhvM6PzRrwxc5lK6/xJutRY7UEUPmL1vEwURQgE7h3u+jsJlc5pHJ5T83cIwJ5DQoVdTnjdg2EHYWJMQpsET8PyCQ=="), PackedByteArray("vrdsdcrQjEHRoIbIXe2zJZLtJEkakD5NUUZkMCl9UY775jI0uSMkt3dT8dcVREkpXVltHgCWBclyyL9NXlnhSoc9qDBa0PsGtmaP9oE5pb0rObcW/6V4nFc6I6W2syWzGGcpIXxHrNdeXPzTaeRMBqdlnKqOTWMnNDFxy3s0LnAGVGLgBCcGg16JwZw19jE5sFZhoBLAOwY="), PackedByteArray("Pric65xUCihQA9xGXJWwYdNmZpQEAhHMX9bf4qvNYbdhtt47P8PYvDv4MdTAR2R2vH2tzffPpxKSTBi7F6GB2bNUooFib4ILuG0VuR0VKW+zOg1gjlCzo3dn3CnbTdj7dyffD0MXl1iHYlxzU+b9mui9yZbZ/06sDVF1E3ZCO/ao0owOBuGUABZUAckPbjod0OgA"), PackedByteArray("vrjclzl2GiBAjch13A9sWPWawQJkZhYHIRJAgPVzug1L2PqH8/qwmoqk69Yk2v+2Mfl7Xfn5Msz2pBy0HpHycH9nE2D4KIitVUS1lSeR6tEJ8wvBvDlHsB0K/alQWBT0OIarsTkMmp7LExt3vfwv9CBhhrlayAxUYuMMn6HZyFjmi41cvwleAMQxtkYBbKoBkwTHTIOAUAA="), PackedByteArray("/recxymZGwgCcpOto6yCiNncoinRc8wERLDWjRy3/Ihud670i5g1fB2PvaOU0tvhnJP17ueVSMaEja12O+RyN4aNT+/XdQzKkYXFk0QMEfQIIbeJKU293bf8U8yJXSqollQG76pNMqFoZm5v6RCVSqtQdTv05Yt/CQ60oa/HTJMIgAbuWpjXgDYfwC0xrgKcKQMAaa8TEAA="), PackedByteArray("Hric2hTbjQagyfVcPyLyodGZADSNyYxCRgarkxPJamZIbUvpt/U8Qr1dwrMm8PAYjMJFxj2FOIoH2bbyf3913XQSoCtexs7UWVLJgpwQtB2bTvEXkr6JR5zhNtbdcL1zlV2e483FA1BkMhG7JEyJ+0WlJkY3ZU4LvsqaEOzIbAMpfAGKF//3N8CTLaAe4IF9WA2BhHMm4AE="), PackedByteArray("3rdsZQ3NwAgRmlzMZVVsq4/ONJrQAMXLGKRUBART0rInba/Y5CVjNKNp2l80TAmIU4MF1U4BMPuzgLz2F2QSLTOGNU8mF2u7zhFzaunZzj8A1eygVpAaVPIPBrXdJiRGSieQ25k2NFl6ZqRhLgyzdx1bTnQaJedjl2eReF9JMLIjHLbLBJ3GhT0pAObxtOGMkC7KzgHQyKjbAgrDcCcWAA=="), PackedByteArray("vresbgnNwBCgxmTb3auJE/ORZIbRdgwRwVD+9llRTeJs3Y/O74HMLA7YScBfsPO4sQLfK06cIL5bxK6C7Og0U+sCq5QjvCrLKaYoP3DvMmKvsu91Wk2mARoTKwvy9/biZyuW4kvfk6D+RsmKV4rSAZ+5U1O5Oq3+IuPQNC5Sw5VdEFMxuKkpOHYV1HFKAMvFA3sC"), PackedByteArray("Prf0fg1NwRChZtyss63t0LmZMUsXZQsRLNQ/1lWWzWjrwuvnua3gtG57hHCyZ2PNPdULKc4YvjXbH7l9B6xD9eoQftSkhiyA58i2fTCpqA1JBIA1U5lg3oM0CiHcBK7piZljoh5K5rVYX9aEk9NaEGSTPRVE7JUPnSolv7eiSyEXMLRhMGwbkPFyv/6SXE3U8ZUb4ApGAPKGa2YHAA=="), PackedByteArray("Pricxil0B0NBuMmJ8RrImjq72V6AJGekzjEjWIjDLMdJDE/rbJ309Oh36zxDD7/h/nFBPQYRSH/FX00fl8qRwbXvReui5znJAJSEVFnYTWUxVHJ7tlx+wmTO4QDSqoLzdcvYGtInq5nV06p1BHHw7NMs28ZAkMQW0K+Ynhhnd3HpN9kD2eQKt0HIb8MGhdX2dQCgwg/Kwid4EAA="), PackedByteArray("Pric05QKo9AUaHpdxyQ7AiJiD2CB9KKRLAJaYHr+/Z3LYp6nS0vTmU6pJ9TioSaLTK1Gu7baRyJivnfm1bRLl5sNpQhqn5Ca3o8cBXao1rEM+OBAA/kNqH/I1gbz5lNg5Mje22Ax+uSuYW2EWezVSpV0I7NLxGqxkxDY6+ZAzc7n62EEAOCvufcjO6HSOM4cbycAE8CjAw=="), PackedByteArray("vrdsaY12YZJEqBE5RVSnDeaQswaQbPEyjRARgt0Yfxineng7Kkfpyp22C4uJcW12uofcMfDOVwA0u1CeJ0d7pjn+oMPhEHFEm8wgMkz7VA5rc0XV9+QZYbw+ye2ryahWT+omdy1iBIdSuDIaLwg8b48iMKpLCPxS3ozrCOado3StTJw8X/yAG4xxLqgBuAfoeEqtBkgA"), PackedByteArray("Xrg8eo9EGTCgySYmZuy20NI5SqljRDDpnrYQzehpki7f8f2Xq5ntO3sN9lXn8VOg/S/XufUGS+WpyuJx7kp44ONrbnqwR+MgimFiUSyuIU+L/xwiD+9GfCP7gv8bmaVm2yhtdbvDMcYuJzIp75LsF3OkVBSATGn0uN9tGpqRVegvOwEQcMqSYBB3Bwtjwt/NMBRAAg=="), PackedByteArray("vrdc6xRCab2AammNyM1zDBg5YEhYCZRMIwiRESymfvRoGWF9cs1mLzW2LknSqBGs4PoQKayAodpMi57Dt8BQXS3Gf+8AbOJBRpq5pUwmn1TFTXe9PvFLRvoiwwiU5GY+8XLJd7M0z39+bX8c+0rLJchO8oMWuPOMsmbSBsv5cXXFu9VLXEcA3BH0s2Tn4jEBGAynjwFnCUgA"), PackedByteArray("3rXcfC/s1A74Qk2RGREBAAAAAAAfrl3pwrEsQJnFYNVDFYyRgK/hB4NbgFGApjMB"), PackedByteArray("Dg==")]])
@@ -5037,6 +5213,19 @@ size = Vector3(1.7524414, 1.8286133, 0.4189453)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_enmrc"]
 size = Vector3(22.725586, 12.385254, 2.9832764)
+
+[sub_resource type="Gradient" id="Gradient_440k8"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_7ispu"]
+gradient = SubResource("Gradient_440k8")
+fill = 1
+fill_from = Vector2(0.5, 0.48290598)
+fill_to = Vector2(0.07692308, 0.06837607)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rf2qo"]
+shader = ExtResource("145_ge6nt")
+shader_parameter/offset_image = SubResource("GradientTexture2D_7ispu")
+shader_parameter/strength = 0.6
 
 [node name="chapter 2" type="Node3D" unique_id=2096731063]
 
@@ -8078,7 +8267,7 @@ transform = Transform3D(0.037673704, 0, 0, 0, -1.3473159e-08, 0.54703885, 0, -0.
 mesh = SubResource("ArrayMesh_7edvv")
 
 [node name="Cylinder_052_Material_0_596" type="MeshInstance3D" parent="FORESTmore/trees" unique_id=158975317]
-transform = Transform3D(0.027903894, 0, 0, 0, -9.979206e-09, 0.40517688, 0, -0.02790388, -1.4490254e-07, -0.14794338, -0.019836985, -24.551474)
+transform = Transform3D(0.027903894, 0, 0, 0, -9.979206e-09, 0.40517688, 0, -0.02790388, -1.4490253e-07, -0.14794338, -0.019836985, -24.551474)
 mesh = SubResource("ArrayMesh_7edvv")
 
 [node name="Cylinder_052_Material_0_597" type="MeshInstance3D" parent="FORESTmore/trees" unique_id=1668765099]
@@ -13329,7 +13518,7 @@ transform = Transform3D(0.6859207, -0.3240135, 0.6515582, 0.7276763, 0.3054208, 
 transform = Transform3D(0.52775246, 0.096823625, -0.007623998, -0.10313207, 0.48888093, 0.04252764, 0.016882235, -0.040256128, 0.4981297, 0.8031057, -0.10104823, 18.32011)
 
 [node name="StaticBody3D2" type="StaticBody3D" parent="." unique_id=1044386605 node_paths=PackedStringArray("anime", "hide0")]
-transform = Transform3D(0.04532512, 0, 0, 0, -1.9812227e-09, 0.65814096, 0, -0.045325093, -2.8768255e-08, 2.875924, -0.27174854, 1.3670082)
+transform = Transform3D(0.04532512, 0, 0, 0, -1.981223e-09, 0.658141, 0, -0.0453251, -2.8768257e-08, 2.875924, -0.27174854, 1.3670082)
 script = ExtResource("56_pbqlo")
 anime = NodePath("AnimationPlayer")
 hide0 = NodePath("../hide")
@@ -13402,11 +13591,12 @@ transform = Transform3D(-0.36889136, 0.18625407, 6.7040794e-08, -4.926263e-08, -
 [node name="274dd0b7bded4078bd970d47150e9067_fbx" type="Node3D" parent="bed" unique_id=861937127]
 transform = Transform3D(1, 0, 0, 0, -3.5762787e-07, -0.99999994, 0, 0.99999994, -3.5762787e-07, 0, 0, 0)
 
-[node name="RootNode_008" type="StaticBody3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx" unique_id=80210461 node_paths=PackedStringArray("bedbed", "bedbed1", "script_chapter2")]
+[node name="RootNode_008" type="StaticBody3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx" unique_id=80210461 node_paths=PackedStringArray("bedbed", "bedbed1", "script_chapter2", "script_chapte22")]
 script = ExtResource("66_gdhr7")
 bedbed = NodePath("../../../CanvasLayer/bedbed")
 bedbed1 = NodePath("../../../CanvasLayer/bedbed1")
-script_chapter2 = NodePath("../../../script_backuptrial")
+script_chapter2 = NodePath("../../../script_chapter2")
+script_chapte22 = NodePath("../../../script_backuptrial")
 
 [node name="Cage" type="Node3D" parent="bed/274dd0b7bded4078bd970d47150e9067_fbx/RootNode_008" unique_id=1717480057]
 transform = Transform3D(1.0000001, -2.9802322e-08, -5.684342e-14, 0, -3.5762787e-07, 1, 0, -1.0000001, -3.5762787e-07, 0.8999996, 0.06656575, -0.39999866)
@@ -13473,38 +13663,6 @@ mesh = SubResource("ArrayMesh_20kvg")
 transform = Transform3D(-0.017704558, 0, -0.008939071, 0, 0.019833263, 0, 0.008939071, 0, -0.017704558, 6.3111978, -0.43957615, -1.9833704)
 script = ExtResource("73_63cm6")
 prompt_label2 = NodePath("../CanvasLayer/boxes")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="boxes" unique_id=1800173162]
-transform = Transform3D(50, 0, 0, 0, 50.000004, 0, 0, 0, 50, 127.0957, 51.008446, 3.227375)
-shape = SubResource("BoxShape3D_orsoq")
-
-[node name="Box_Material_001_0" type="MeshInstance3D" parent="boxes" unique_id=246527339]
-transform = Transform3D(8.883582, 0, 0, 0, -4.236022e-06, 8.883579, 0, -8.883581, -4.236021e-06, 102.76336, 41.355915, -3.4354286)
-mesh = SubResource("ArrayMesh_4a585")
-
-[node name="Box_Material_001_0_001" type="MeshInstance3D" parent="boxes" unique_id=108813179]
-transform = Transform3D(5.2826705, 0.44342047, 1.7385436, -1.7434471, -0.008074655, 5.2996325, 0.4237287, -5.5613933, 0.13092278, 113.92404, 55.24507, -6.10585)
-mesh = SubResource("ArrayMesh_4a585")
-
-[node name="Box_Material_001_0_002" type="MeshInstance3D" parent="boxes" unique_id=772289793]
-transform = Transform3D(-5.4388595, 0, 0, 0, 2.5934503e-06, -5.4388585, 0, 5.438859, 2.59345e-06, 99.16424, 55.50772, -6.6296997)
-mesh = SubResource("ArrayMesh_4a585")
-
-[node name="Box_Material_001_0_003" type="MeshInstance3D" parent="boxes" unique_id=847390252]
-transform = Transform3D(7.9165277, 0, 0, 0, -3.774895e-06, 7.9165277, 0, -7.9165277, -3.774895e-06, 119.47914, 40.401535, -4.339676)
-mesh = SubResource("ArrayMesh_4a585")
-
-[node name="Box_Material_001_0_004" type="MeshInstance3D" parent="boxes" unique_id=1251633469]
-transform = Transform3D(8.883582, 0, 0, 0, -4.236022e-06, 8.883579, 0, -8.883581, -4.236021e-06, 152.7023, 41.355915, -3.435419)
-mesh = SubResource("ArrayMesh_4a585")
-
-[node name="Box_Material_001_0_005" type="MeshInstance3D" parent="boxes" unique_id=2118494956]
-transform = Transform3D(3.5781348, 0, -5.936424, 5.936423, -4.6393498e-06, 3.578135, -4.172325e-06, -6.9313917, -2.3841858e-06, 136.19429, 50.4563, -3.4354362)
-mesh = SubResource("ArrayMesh_4a585")
-
-[node name="Box_Material_001_0_006" type="MeshInstance3D" parent="boxes" unique_id=825386557]
-transform = Transform3D(0.028613979, 4.7311215e-07, -5.2631354, 5.263135, -2.04173e-06, 0.02861398, -2.0391276e-06, -5.2632136, -4.842052e-07, 154.4647, 55.49716, -6.829458)
-mesh = SubResource("ArrayMesh_4a585")
 
 [node name="Box_Material_001_0_007" type="MeshInstance3D" parent="boxes" unique_id=297346141]
 transform = Transform3D(6.8101196, 0, 0, 0, -3.2473185e-06, 6.810119, 0, -6.8101196, -3.2473183e-06, 9.996315, 84.08221, 106.20871)
@@ -13862,14 +14020,6 @@ shape = SubResource("BoxShape3D_f30uj")
 transform = Transform3D(0.020000001, -3.330669e-16, 9.313226e-10, 1.110223e-16, 0.020000005, -5.77316e-14, 9.313226e-10, 4.685141e-14, 0.020000014, 0.0081477165, -0.015687704, -0.3527851)
 mesh = SubResource("ArrayMesh_ahyu5")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="boxopenable/ToolBox_FBX/RootNode_009/Box004/Object_4_003" unique_id=815721471]
-transform = Transform3D(50, 6.82121e-13, 0, -4.5474735e-13, 49.99999, 2.3976554e-10, -1.9073486e-06, -1.1823431e-10, 49.99996, -65.078705, -103.0089, -147.48953)
-shape = SubResource("BoxShape3D_kpdiv")
-
-[node name="Box004_07 - Default_0_001" type="MeshInstance3D" parent="boxopenable/ToolBox_FBX/RootNode_009/Box004/Object_4_003/CollisionShape3D2" unique_id=802358743]
-transform = Transform3D(0.020000001, -3.330669e-16, 9.313226e-10, 3.330669e-16, 0.020000005, -9.581225e-14, 9.313226e-10, 4.685141e-14, 0.020000014, 0.012066364, -0.018676937, -0.33033562)
-mesh = SubResource("ArrayMesh_ahyu5")
-
 [node name="CollisionShape3D" type="CollisionShape3D" parent="boxopenable/ToolBox_FBX/RootNode_009/Box004/Object_4_003" unique_id=1656294568]
 transform = Transform3D(-2.0980835e-05, 6.82121e-13, -50, 4.6679816e-10, 49.99999, -2.2737368e-13, 49.99996, -1.1823431e-10, -1.335144e-05, 118.55344, -106.88443, 118.23157)
 shape = SubResource("BoxShape3D_l5jtb")
@@ -13994,7 +14144,7 @@ mesh = SubResource("ArrayMesh_abji0")
 libraries/ = SubResource("AnimationLibrary_tcdkc")
 
 [node name="fencedoorleft" type="StaticBody3D" parent="." unique_id=188608501 node_paths=PackedStringArray("anime", "dooropen")]
-transform = Transform3D(-0.0022821797, 0.0009859604, 4.309771e-11, 0, -1.0866887e-10, 0.002486055, 0.00098596, 0.0022821804, 9.975731e-11, 3.272448, 0.43746924, -4.274227)
+transform = Transform3D(-0.00228218, 0.0009859604, 4.309771e-11, 0, -1.0866887e-10, 0.002486055, 0.00098596, 0.0022821804, 9.975731e-11, 3.272448, 0.43746924, -4.274227)
 script = ExtResource("19_mn2o7")
 anime = NodePath("AnimationPlayer")
 dooropen = NodePath("dooropen")
@@ -14013,9 +14163,10 @@ libraries/ = SubResource("AnimationLibrary_kpdiv")
 [node name="dooropen" type="AudioStreamPlayer" parent="fencedoorleft" unique_id=217793638]
 volume_db = 7.34
 
-[node name="hide" type="StaticBody3D" parent="." unique_id=273260654 node_paths=PackedStringArray("prompt_label2", "prompt_label3", "script_chapter2")]
+[node name="hide" type="StaticBody3D" parent="." unique_id=273260654 node_paths=PackedStringArray("cave", "prompt_label2", "prompt_label3", "script_chapter2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8833761, 1.1920929e-07, 1.8360405)
 script = ExtResource("99_ugfyi")
+cave = NodePath("CaveOne")
 prompt_label2 = NodePath("../CanvasLayer/hide")
 prompt_label3 = NodePath("../CanvasLayer/hide2")
 script_chapter2 = NodePath("../script_chapter2")
@@ -14025,12 +14176,19 @@ transform = Transform3D(0.9953213, 1.7763568e-15, -0.09662056, -3.5527137e-15, 0
 shape = SubResource("BoxShape3D_isoxm")
 debug_color = Color(0.70196074, 0, 0.14336367, 0.41960785)
 
-[node name="StaticBody3D" type="Node3D" parent="." unique_id=433639514 node_paths=PackedStringArray("camera1", "camera2", "camera3", "script_chapter2")]
+[node name="CaveOne" type="AudioStreamPlayer" parent="hide" unique_id=359496459]
+stream = ExtResource("122_e8h78")
+
+[node name="StaticBody3D" type="Node3D" parent="." unique_id=433639514 node_paths=PackedStringArray("camera1", "camera2", "camera3", "script_chapter2", "horrr")]
 script = ExtResource("102_ehdu8")
 camera1 = NodePath("StaticBody3D")
 camera2 = NodePath("StaticBody3D2")
 camera3 = NodePath("StaticBody3D3")
 script_chapter2 = NodePath("../script_chapter2")
+horrr = NodePath("Horrrr")
+
+[node name="Horrrr" type="AudioStreamPlayer" parent="StaticBody3D" unique_id=1636444684]
+stream = ExtResource("108_ct8tx")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="StaticBody3D" unique_id=1537993225 node_paths=PackedStringArray("script_chapter2", "place")]
 transform = Transform3D(0.08895305, 0, 0.045687586, 0, 0.1, 0, -0.045687586, 0, 0.08895305, 5.082358, 0.81098413, -4.105139)
@@ -14059,7 +14217,7 @@ place = NodePath("../../CanvasLayer/camera123")
 [node name="camera333" type="CollisionShape3D" parent="StaticBody3D/StaticBody3D3" unique_id=429217328]
 shape = SubResource("BoxShape3D_lrrgt")
 
-[node name="Character" parent="." unique_id=1664366571 instance=ExtResource("101_kpdiv")]
+[node name="Character" parent="." unique_id=1664366571 groups=["player"] instance=ExtResource("101_kpdiv")]
 transform = Transform3D(0.24813877, 0, 0.10642911, 0, 0.27, 0, -0.10642911, 0, 0.24813877, 4.906559, 0.14960885, -1.2497238)
 base_speed = 1.0
 sprint_speed = 2.0
@@ -14090,9 +14248,12 @@ script = ExtResource("87_a5aop")
 prompt_label = NodePath("../../../../CanvasLayer/press")
 ignorenode = NodePath("../..")
 
-[node name="script_chapter2" type="Node3D" parent="." unique_id=2059193365 node_paths=PackedStringArray("objective1", "objective15", "objective2", "objective3", "objective4", "objective5", "objective6", "objective7", "objective8", "dale", "dale10", "dale11", "dale12", "dale20", "dale21", "dale22", "dale30", "dale31", "dale32", "conf1", "conf2", "conf3", "conf4", "conf5", "end1", "end2", "end3", "tobe", "chair", "knife1", "tool1", "screen", "hours", "camera1", "camera2", "bedbed")]
+[node name="script_chapter2" type="Node3D" parent="." unique_id=2059193365 node_paths=PackedStringArray("begin", "end", "bush", "objective1", "objective15", "objective2", "objective3", "objective4", "objective5", "objective6", "objective7", "objective8", "dale", "dale10", "dale11", "dale12", "dale20", "dale21", "dale22", "dale30", "dale31", "dale32", "conf1", "conf2", "conf3", "conf4", "conf5", "end1", "end2", "end3", "tobe", "chair", "knife1", "tool1", "screen", "hours", "camera1", "camera2", "bedbed", "gojo", "tree")]
 transform = Transform3D(-1.1802075e-08, 0, -0.27, 0, 0.27, 0, 0.27, 0, -1.1802075e-08, 3.6919842, 0.2997715, -5.648113)
 script = ExtResource("104_l5jtb")
+begin = NodePath("CallStart")
+end = NodePath("CallEnd")
+bush = NodePath("BushRustle")
 objective1 = NodePath("../CanvasLayer/objective1")
 objective15 = NodePath("../CanvasLayer/objective15")
 objective2 = NodePath("../CanvasLayer/objective2")
@@ -14129,15 +14290,31 @@ hours = NodePath("../CanvasLayer/few_hours_later")
 camera1 = NodePath("../CanvasLayer/camera_win")
 camera2 = NodePath("../CanvasLayer/camera_regret")
 bedbed = NodePath("../CanvasLayer/bedbed")
+gojo = NodePath("../Sky3D")
+tree = NodePath("AnimationPlayer")
 
-[node name="script_backuptrial" type="Node3D" parent="." unique_id=1986541539 node_paths=PackedStringArray("script_chapter2", "conf5", "objective8", "objective7", "objective6", "bedbed", "screen", "end1", "end2", "end3", "tobe", "sleep")]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="script_chapter2" unique_id=1584850819]
+libraries/ = SubResource("AnimationLibrary_mvhdj")
+
+[node name="BushRustle" type="AudioStreamPlayer" parent="script_chapter2" unique_id=895209872]
+stream = ExtResource("114_rf2qo")
+volume_db = 9.658
+parameters/looping = true
+
+[node name="CallEnd" type="AudioStreamPlayer" parent="script_chapter2" unique_id=584953736]
+stream = ExtResource("116_l6bau")
+parameters/looping = true
+
+[node name="CallStart" type="AudioStreamPlayer" parent="script_chapter2" unique_id=548024076]
+stream = ExtResource("117_2c556")
+
+[node name="script_backuptrial" type="Node3D" parent="." unique_id=1986541539 node_paths=PackedStringArray("script_chapter2", "conf5", "objective8", "objective7", "bedbed", "screen", "end1", "end2", "end3", "tobe", "sleep")]
 transform = Transform3D(-1.1802075e-08, 0, -0.27, 0, 0.27, 0, 0.27, 0, -1.1802075e-08, 3.6919842, 0.2997715, -5.648113)
 script = ExtResource("113_nqwq0")
 script_chapter2 = NodePath("../script_chapter2")
 conf5 = NodePath("../CanvasLayer/conf5")
 objective8 = NodePath("../CanvasLayer/objective8")
 objective7 = NodePath("../CanvasLayer/objective7")
-objective6 = NodePath("../CanvasLayer/objective6")
 bedbed = NodePath("../CanvasLayer/bedbed")
 screen = NodePath("../CanvasLayer/black")
 end1 = NodePath("../CanvasLayer/end1")
@@ -14146,8 +14323,56 @@ end3 = NodePath("../CanvasLayer/end3")
 tobe = NodePath("../CanvasLayer/tobe")
 sleep = NodePath("../CanvasLayer/bedbed2")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=110110975]
-environment = SubResource("Environment_mn2o7")
+[node name="Sky3D" type="WorldEnvironment" parent="." unique_id=1247848717]
+environment = SubResource("Environment_nf0ut")
+camera_attributes = SubResource("CameraAttributesPractical_degj3")
+script = ExtResource("136_l6bau")
+editor_time_enabled = false
+game_time_enabled = false
+current_time = 5.823
+minutes_per_day = 25.0
+cloud_intensity = 0.715
+wind_direction = 1.5708
+metadata/_custom_type_script = "uid://deo0gxkmk2ahd"
+
+[node name="SunLight" type="DirectionalLight3D" parent="Sky3D" unique_id=500550439]
+transform = Transform3D(0.37394378, 0.10860384, 0.92107075, 0, 0.99312025, -0.11709923, -0.9274514, 0.04378853, 0.37137115, 0.9210707, -0.117099226, 0.37137112)
+light_color = Color(0.98, 0.523, 0.294, 1)
+light_energy = 0.0
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 600.0
+
+[node name="MoonLight" type="DirectionalLight3D" parent="Sky3D" unique_id=1056502973]
+transform = Transform3D(0, -0.53104997, -0.8473405, -0.9832305, 0.15452732, -0.09684622, 0.18236744, 0.833131, -0.5221445, -0.8473405, -0.09684622, -0.5221445)
+light_color = Color(0.572549, 0.776471, 0.956863, 1)
+light_energy = 0.0
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 256.0
+
+[node name="SkyDome" type="Node" parent="Sky3D" unique_id=1228117664]
+script = ExtResource("137_2c556")
+sun_azimuth = -1.954054
+sun_altitude = -1.6881648
+moon_azimuth = -5.2646465
+moon_altitude = -1.6677946
+fog_density = 496.6705
+fog_end = 10.0
+fog_sea_level = -864.576
+fog_falloff = 4.05
+fog_rayleigh_depth = 0.25520086
+fog_mie_depth = 0.00049245957
+wind_direction = 1.5708
+cumulus_intensity = 0.715
+
+[node name="TimeOfDay" type="Node" parent="Sky3D" unique_id=865902422]
+script = ExtResource("138_gsb1g")
+editor_time_enabled = false
+game_time_enabled = false
+dome_path = NodePath("../SkyDome")
+minutes_per_day = 25.0
+current_time = 5.823
+day = 2
+year = 2026
 
 [node name="SharpScare" type="AudioStreamPlayer" parent="." unique_id=1954295466]
 stream = ExtResource("114_7nxy5")
@@ -15414,5 +15639,328 @@ texture = ExtResource("119_ybh20")
 transform = Transform3D(1, -2.9802322e-08, -7.450581e-09, -8.940697e-08, 1, 3.7252903e-09, 3.7252903e-09, 0, 0.99999994, 0, 0, 0)
 texture = ExtResource("119_ybh20")
 
+[node name="streetlaps" type="Node3D" parent="." unique_id=661847785]
+
+[node name="singlestreetlamp" parent="streetlaps" unique_id=2043287599 instance=ExtResource("139_6vfop")]
+transform = Transform3D(-0.275, 0, -2.4041263e-08, 0, 0.275, 0, 2.4041263e-08, 0, -0.275, 2.276231, 0.04448712, -10.848558)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp/lightsocket" parent_id_path=PackedInt32Array(2043287599, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+distance_fade_enabled = true
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp4" parent="streetlaps" unique_id=2010461075 instance=ExtResource("139_6vfop")]
+transform = Transform3D(-0.26994747, 0, 0.052472465, 0, 0.275, 0, -0.052472465, 0, -0.26994747, 1.4734323, 0.04448712, -6.160403)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp4/lightsocket" parent_id_path=PackedInt32Array(2010461075, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+distance_fade_enabled = true
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp6" parent="streetlaps" unique_id=4257771 instance=ExtResource("139_6vfop")]
+transform = Transform3D(-0.26994747, 0, 0.052472465, 0, 0.275, 0, -0.052472465, 0, -0.26994747, -1.1540768, 0.04448712, 0.0364846)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp6/lightsocket" parent_id_path=PackedInt32Array(4257771, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+distance_fade_enabled = true
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp8" parent="streetlaps" unique_id=54625760 instance=ExtResource("139_6vfop")]
+transform = Transform3D(-0.26994747, 0, 0.052472465, 0, 0.275, 0, -0.052472465, 0, -0.26994747, -3.8747144, 0.04448712, 7.652232)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp8/lightsocket" parent_id_path=PackedInt32Array(54625760, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+distance_fade_enabled = true
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp10" parent="streetlaps" unique_id=1043706104 instance=ExtResource("139_6vfop")]
+transform = Transform3D(-0.25841546, 0, -0.09405553, 0, 0.275, 0, 0.09405553, 0, -0.25841546, -2.732576, 0.04448712, 17.36642)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp10/lightsocket" parent_id_path=PackedInt32Array(1043706104, 263482062) index="0" unique_id=937557498]
+light_energy = 6.608
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp13" parent="streetlaps" unique_id=957054611 instance=ExtResource("139_6vfop")]
+transform = Transform3D(-0.25841546, 0, -0.09405553, 0, 0.275, 0, 0.09405553, 0, -0.25841546, 0.47807872, -0.1, 26.042301)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp13/lightsocket" parent_id_path=PackedInt32Array(957054611, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp15" parent="streetlaps" unique_id=1315417784 instance=ExtResource("139_6vfop")]
+transform = Transform3D(-0.25841546, 0, -0.09405553, 0, 0.275, 0, 0.09405553, 0, -0.25841546, 1.6938914, -0.1, 33.35372)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp15/lightsocket" parent_id_path=PackedInt32Array(1315417784, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp17" parent="streetlaps" unique_id=1058540455 instance=ExtResource("139_6vfop")]
+transform = Transform3D(-0.24716836, 0, 0.12055203, 0, 0.275, 0, -0.12055203, 0, -0.24716836, -0.22166312, -0.1, 40.74692)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp17/lightsocket" parent_id_path=PackedInt32Array(1058540455, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp19" parent="streetlaps" unique_id=1282026967 instance=ExtResource("139_6vfop")]
+transform = Transform3D(-0.24716836, 0, 0.12055203, 0, 0.275, 0, -0.12055203, 0, -0.24716836, -3.2077057, -0.1, 47.55878)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp19/lightsocket" parent_id_path=PackedInt32Array(1282026967, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp21" parent="streetlaps" unique_id=396912028 instance=ExtResource("139_6vfop")]
+transform = Transform3D(-0.27473825, 0, -0.011995352, 0, 0.275, 0, 0.011995352, 0, -0.27473825, -4.3712606, -0.1, 57.080803)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp21/lightsocket" parent_id_path=PackedInt32Array(396912028, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp23" parent="streetlaps" unique_id=823137239 instance=ExtResource("139_6vfop")]
+transform = Transform3D(-0.27473825, 0, -0.011995352, 0, 0.275, 0, 0.011995352, 0, -0.27473825, -0.7724266, -0.1, 67.01037)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp23/lightsocket" parent_id_path=PackedInt32Array(823137239, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp11" parent="streetlaps" unique_id=2030047475 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.24502677, 0, 0.12484738, 0, 0.275, 0, -0.12484738, 0, 0.24502677, 0.5001707, 0, 21.518822)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp11/lightsocket" parent_id_path=PackedInt32Array(2030047475, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp14" parent="streetlaps" unique_id=778123684 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.26624057, 0, 0.068854496, 0, 0.275, 0, -0.068854496, 0, 0.26624057, 3.027534, -0.1, 29.43265)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp14/lightsocket" parent_id_path=PackedInt32Array(778123684, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp16" parent="streetlaps" unique_id=170924230 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.25758484, 0, -0.096307024, 0, 0.275, 0, 0.096307024, 0, 0.25758484, 2.8213654, -0.1, 37.375507)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp16/lightsocket" parent_id_path=PackedInt32Array(170924230, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp18" parent="streetlaps" unique_id=1059917657 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.25758484, 0, -0.096307024, 0, 0.275, 0, 0.096307024, 0, 0.25758484, 0.14255571, -0.1, 44.74456)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp18/lightsocket" parent_id_path=PackedInt32Array(1059917657, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp20" parent="streetlaps" unique_id=277687281 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.25758484, 0, -0.096307024, 0, 0.275, 0, 0.096307024, 0, 0.25758484, -2.4473953, -0.1, 52.3883)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp20/lightsocket" parent_id_path=PackedInt32Array(277687281, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp22" parent="streetlaps" unique_id=1368400891 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.26367542, 0, 0.07810421, 0, 0.275, 0, -0.07810421, 0, 0.26367542, -1.1868944, -0.1, 62.5168)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp22/lightsocket" parent_id_path=PackedInt32Array(1368400891, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+shadow_enabled = true
+distance_fade_enabled = true
+spot_range = 2.1626444
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp2" parent="streetlaps" unique_id=1786952176 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.275, 0, 0, 0, 0.275, 0, 0, 0, 0.275, 3.4295807, 0.04448712, -13.58949)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp2/lightsocket" parent_id_path=PackedInt32Array(1786952176, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+distance_fade_enabled = true
+distance_fade_begin = 30.0
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp3" parent="streetlaps" unique_id=1482268795 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.26353872, 0, -0.0785643, 0, 0.275, 0, 0.0785643, 0, 0.26353872, 3.6736336, 0.04448712, -8.28486)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp3/lightsocket" parent_id_path=PackedInt32Array(1482268795, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+distance_fade_enabled = true
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp5" parent="streetlaps" unique_id=527565409 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.23791665, 0, -0.13791546, 0, 0.275, 0, 0.13791546, 0, 0.23791665, 1.887, 0, -2.2909727)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp5/lightsocket" parent_id_path=PackedInt32Array(527565409, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+distance_fade_enabled = true
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp7" parent="streetlaps" unique_id=999537325 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.23791665, 0, -0.13791546, 0, 0.275, 0, 0.13791546, 0, 0.23791665, -1.0386277, 0, 4.036626)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp7/lightsocket" parent_id_path=PackedInt32Array(999537325, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+distance_fade_enabled = true
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp9" parent="streetlaps" unique_id=165109517 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.27270958, 0, 0.03541879, 0, 0.275, 0, -0.03541879, 0, 0.27270958, -2.2699947, 0, 12.19212)
+visible = false
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp9/lightsocket" parent_id_path=PackedInt32Array(165109517, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+distance_fade_enabled = true
+distance_fade_begin = 0.0
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="singlestreetlamp12" parent="streetlaps" unique_id=537213270 instance=ExtResource("139_6vfop")]
+transform = Transform3D(0.27270958, 0, 0.03541879, 0, 0.275, 0, -0.03541879, 0, 0.27270958, -2.2699947, 0, 12.19212)
+
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp12/lightsocket" parent_id_path=PackedInt32Array(537213270, 263482062) index="0" unique_id=937557498]
+light_energy = 3.518
+spot_range = 6.2635174
+spot_angle_attenuation = 13.4543495
+script = ExtResource("140_c744i")
+
+[node name="Cabinet1" parent="." unique_id=1088641687 instance=ExtResource("141_khnkx")]
+transform = Transform3D(-0.04226182, 0, 0.090630785, 0, 0.1, 0, -0.090630785, 0, -0.04226182, 3.9950135, 0.19618568, -1.7963088)
+
+[node name="Oven" parent="." unique_id=1065750441 instance=ExtResource("142_v5awf")]
+transform = Transform3D(0.03592255, 0, -0.077036165, 0, 0.085, 0, 0.077036165, 0, 0.03592255, 4.209, 0.22, -0.797)
+
+[node name="Refrigerator" parent="." unique_id=364855883 instance=ExtResource("143_4fv7u")]
+transform = Transform3D(-0.08660254, 0, -0.05000001, 0, 0.1, 0, 0.05000001, 0, -0.08660254, 4.471263, 0.3114085, -0.92232454)
+
+[node name="Lshapewithflaucet" parent="." unique_id=198478008 instance=ExtResource("144_oqemf")]
+transform = Transform3D(-0.08930745, 0, -0.044990875, 0, 0.1, 0, 0.044990875, 0, -0.08930745, 3.6032279, 0.20398241, -0.5495401)
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=165251211]
+layer = 10
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=482494803]
+material = SubResource("ShaderMaterial_rf2qo")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Playercar" parent="." unique_id=639259667 node_paths=PackedStringArray("tire_points") groups=["Vehicle"] instance=ExtResource("146_440k8")]
+transform = Transform3D(-0.37599462, 0, -0.9266219, 0, 1, 0, 0.9266219, 0, -0.37599462, 4.6700015, 0.18149903, -6.6536784)
+mass = 120.0
+center_of_mass_mode = 1
+steering_model = 1
+steering_acceleration = 1.38
+steering_return_speed = 1.83
+shifter = true
+gear_ratio = [0.0, 12.5, 10.5, 8.9, 8.2, 7.6]
+differential = [0.0, 48.0, 43.0, 38.6, 34.7, 32.5]
+reverse_ratio = 2.0
+ratio_limiter = [700, 920, 1100, 1500]
+max_rpm = 110.0
+shiftdelay = 0.3
+accelerationvalue = 0.512
+nos_tier = 3
+max_energy = 80.0
+wet_grip = 3.0
+burnout_slip = 1.0
+can_puncture = false
+tire_points = []
+
+[node name="bmw_m5_09_cockpit_steering_wheel_plastic__plastic_0" parent="Playercar/mesh/sterring/bmw_m5_09_cockpit_steering_wheel_plastic_" parent_id_path=PackedInt32Array(639259667, 331206493) index="0" unique_id=486606094]
+surface_material_override/0 = null
+
+[node name="bmw_m5_09_wheel_wheel_tire__rim_0" parent="Playercar/LFWheel/leftwheelfront" parent_id_path=PackedInt32Array(639259667, 1654588386) index="2" unique_id=1204176979]
+surface_material_override/0 = null
+
+[node name="bmw_m5_09_wheel_wheel_tire_002_rim_0" parent="Playercar/RFWheel/rigthwheelfront" parent_id_path=PackedInt32Array(639259667, 777784223) index="2" unique_id=1484442655]
+surface_material_override/0 = null
+
+[node name="bmw_m5_09_wheel_wheel_tire_002_rim_0" parent="Playercar/LBWheel/rigthwheelfront" parent_id_path=PackedInt32Array(639259667, 386501517) index="2" unique_id=1113743546]
+surface_material_override/0 = null
+
+[node name="bmw_m5_09_wheel_wheel_tire__rim_0" parent="Playercar/RBWheel/leftwheelfront" parent_id_path=PackedInt32Array(639259667, 1267492941) index="2" unique_id=301608544]
+surface_material_override/0 = null
+
 [editable path="FORESTmore/intersection"]
 [editable path="Character"]
+[editable path="streetlaps/singlestreetlamp"]
+[editable path="streetlaps/singlestreetlamp4"]
+[editable path="streetlaps/singlestreetlamp6"]
+[editable path="streetlaps/singlestreetlamp8"]
+[editable path="streetlaps/singlestreetlamp10"]
+[editable path="streetlaps/singlestreetlamp13"]
+[editable path="streetlaps/singlestreetlamp15"]
+[editable path="streetlaps/singlestreetlamp17"]
+[editable path="streetlaps/singlestreetlamp19"]
+[editable path="streetlaps/singlestreetlamp21"]
+[editable path="streetlaps/singlestreetlamp23"]
+[editable path="streetlaps/singlestreetlamp11"]
+[editable path="streetlaps/singlestreetlamp14"]
+[editable path="streetlaps/singlestreetlamp16"]
+[editable path="streetlaps/singlestreetlamp18"]
+[editable path="streetlaps/singlestreetlamp20"]
+[editable path="streetlaps/singlestreetlamp22"]
+[editable path="streetlaps/singlestreetlamp2"]
+[editable path="streetlaps/singlestreetlamp3"]
+[editable path="streetlaps/singlestreetlamp5"]
+[editable path="streetlaps/singlestreetlamp7"]
+[editable path="streetlaps/singlestreetlamp9"]
+[editable path="streetlaps/singlestreetlamp12"]
+[editable path="Playercar"]

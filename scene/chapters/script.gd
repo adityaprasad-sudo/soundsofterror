@@ -1,5 +1,8 @@
 extends Node3D
 
+@export var begin      : AudioStreamPlayer
+@export var end        : AudioStreamPlayer
+@export var bush       : AudioStreamPlayer
 @export var objective1 : Label
 @export var objective15: Label
 @export var objective2 : Label
@@ -9,53 +12,54 @@ extends Node3D
 @export var objective6 : Label
 @export var objective7 : Label
 @export var objective8 : Label
-@export var dale   : Label
-@export var dale10 : Label
-@export var dale11 : Label
-@export var dale12 : Label
-@export var dale20 : Label
-@export var dale21 : Label
-@export var dale22 : Label
-@export var dale30 : Label
-@export var dale31 : Label
-@export var dale32 : Label
-@export var conf1  : Label
-@export var conf2  : Label
-@export var conf3  : Label
-@export var conf4  : Label
-@export var conf5  : Label
-@export var end1   : Label
-@export var end2   : Label
-@export var end3   : Label
-@export var tobe   : Label
-@export var chair   : StaticBody3D
-@export var knife1  : StaticBody3D
-@export var tool1   : StaticBody3D
-@export var screen: MeshInstance2D
-@export var hours   : Label
-@export var camera1 : Label
-@export var camera2 : Label
-@export var bedbed  : Label
+@export var dale       : Label
+@export var dale10     : Label
+@export var dale11     : Label
+@export var dale12     : Label
+@export var dale20     : Label
+@export var dale21     : Label
+@export var dale22     : Label
+@export var dale30     : Label
+@export var dale31     : Label
+@export var dale32     : Label
+@export var conf1      : Label
+@export var conf2      : Label
+@export var conf3      : Label
+@export var conf4      : Label
+@export var conf5      : Label
+@export var end1       : Label
+@export var end2       : Label
+@export var end3       : Label
+@export var tobe       : Label
+@export var chair      : StaticBody3D
+@export var knife1     : StaticBody3D
+@export var tool1      : StaticBody3D
+@export var screen     : MeshInstance2D
+@export var hours      : Label
+@export var camera1    : Label
+@export var camera2    : Label
+@export var bedbed     : Label
+@export var gojo       : WorldEnvironment
+@export var tree       : AnimationPlayer
 var timer = 0
 var  K =0
 var J = 0
 var L = 0
 var I = 0
 
-func _unhandled_input(event: InputEvent) -> void:
+func _unhandled_input(_event: InputEvent) -> void:
 	if Input.is_key_pressed(KEY_E) or Input.is_key_pressed(KEY_I) or Input.is_key_pressed(KEY_K) or Input.is_key_pressed(KEY_J) or Input.is_key_pressed(KEY_L):
 		$"../clickclick".play()
 
-	
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	
 	if timer == 0 :
-
+		gojo.current_time = 8.000
 		if objective1:
 			objective1.visible = true
 			objective1.visible_ratio = 0.0
 			var tween = create_tween()
-			tween.tween_property(objective1, "visible_ratio",1.0,2.0)
+			tween.tween_property(objective1, "visible_ratio",1.5,2.0)
 		if objective2:
 			objective2.visible = false
 			objective2.visible_ratio = 0.0
@@ -76,7 +80,7 @@ func _physics_process(delta: float) -> void:
 			objective15.visible = true
 			objective15.visible_ratio = 0.0
 			var tween = create_tween()
-			tween.tween_property(objective15, "visible_ratio",1.0,2.0)
+			tween.tween_property(objective15, "visible_ratio",1.5,2.0)
 			
 		if objective3:
 			objective3.visible = false
@@ -94,14 +98,11 @@ func _physics_process(delta: float) -> void:
 		if objective15:
 			objective15.visible = false
 			objective15.visible_ratio = 0.0
-		
 		if objective2:
 			objective2.visible = true
 			objective2.visible_ratio = 0.0
 			var tween = create_tween()
-			tween.tween_property(objective2, "visible_ratio",1.0,2.0)
-
-			
+			tween.tween_property(objective2, "visible_ratio",1.5,2.0)
 		if objective3:
 			objective3.visible = false
 			objective3.visible_ratio = 0.0
@@ -109,8 +110,9 @@ func _physics_process(delta: float) -> void:
 			objective4.visible = false
 			objective4.visible_ratio = 0.0
 			
-	elif timer == 2:
+			
 
+	elif timer == 2:
 		if objective1:
 			objective1.visible = false
 			objective1.visible_ratio = 0.0
@@ -123,7 +125,7 @@ func _physics_process(delta: float) -> void:
 			objective3.visible = true
 			objective3.visible_ratio = 0.0
 			var tween = create_tween()
-			tween.tween_property(objective3, "visible_ratio",1.0,2.0)
+			tween.tween_property(objective3, "visible_ratio",1.5,2.0)
 			
 		if objective4:
 			objective4.visible = false
@@ -131,6 +133,7 @@ func _physics_process(delta: float) -> void:
 		
 			
 	elif timer == 3 and chair.chair1 == 1 and K == 0 and J == 0 and L == 0 and I == 0:
+
 
 		if objective1:
 			objective1.visible = false
@@ -150,31 +153,33 @@ func _physics_process(delta: float) -> void:
 			objective4.visible = true
 			objective4.visible_ratio = 0.0
 			var tween = create_tween()
-			tween.tween_property(objective4, "visible_ratio",1.0,2.0)
-			
+			tween.tween_property(objective4, "visible_ratio",1.5,2.0)
+			begin.play()
 		if Input.is_key_pressed(KEY_I):
 			I = 1
-	elif timer == 3 and K == 0 and J == 0 and L == 0 and I == 1:
 
+
+	elif timer == 3 and K == 0 and J == 0 and L == 0 and I == 1:
+		
 		if dale:
 			dale.visible = true
 			var tween = create_tween()
-			tween.tween_property(dale,"visible_ratio",1.0,1.0)
+			tween.tween_property(dale,"visible_ratio",1.5,1.0)
 			
 		if dale10:
 			dale10.visible = true
 			var tween = create_tween()
-			tween.tween_property(dale10,"visible_ratio",1.0,6.0)
+			tween.tween_property(dale10,"visible_ratio",1.5,6.0)
 			
 		if dale11:
 			dale11.visible = true
 			var tween = create_tween()
-			tween.tween_property(dale11,"visible_ratio",1.0,6.0)
+			tween.tween_property(dale11,"visible_ratio",1.5,6.0)
 			
 		if dale12:
 			dale12.visible = true
 			var tween = create_tween()
-			tween.tween_property(dale12,"visible_ratio",1.0,6.0)
+			tween.tween_property(dale12,"visible_ratio",1.5,6.0)
 			
 		if Input.is_key_pressed(KEY_K):
 			K = 1
@@ -203,17 +208,17 @@ func _physics_process(delta: float) -> void:
 		if dale20:
 			dale20.visible = true
 			var tween = create_tween()
-			tween.tween_property(dale20,"visible_ratio",1.0,6.0)
+			tween.tween_property(dale20,"visible_ratio",1.5,6.0)
 			
 		if dale21:
 			dale21.visible = true
 			var tween = create_tween()
-			tween.tween_property(dale21,"visible_ratio",1.0,6.0)
+			tween.tween_property(dale21,"visible_ratio",1.5,6.0)
 			
 		if dale22:
 			dale22.visible = true
 			var tween = create_tween()
-			tween.tween_property(dale22,"visible_ratio",1.0,6.0)
+			tween.tween_property(dale22,"visible_ratio",1.5,6.0)
 			
 		if Input.is_key_pressed(KEY_K):
 			K=2
@@ -240,12 +245,12 @@ func _physics_process(delta: float) -> void:
 		if dale30:
 			dale30.visible = true
 			var tween = create_tween()
-			tween.tween_property(dale30,"visible_ratio",1.0,6.0)
+			tween.tween_property(dale30,"visible_ratio",1.5,6.0)
 			
 		if dale31:
 			dale31.visible = true
 			var tween = create_tween()
-			tween.tween_property(dale31,"visible_ratio",1.0,6.0)
+			tween.tween_property(dale31,"visible_ratio",1.5,6.0)
 		
 		if dale32:
 			dale32.visible = true
@@ -337,7 +342,7 @@ func _physics_process(delta: float) -> void:
 		if dale:
 			dale.visible = false
 			dale.visible_ratio = 0.0
-		
+		end.play()
 		if screen:
 			screen.visible = true
 			
@@ -356,8 +361,9 @@ func _physics_process(delta: float) -> void:
 				hours.visible_ratio = 0.0
 	
 	elif timer == 3 and I == 2 and K == 2:
-
 		
+		gojo.current_time = 19.000
+		end.stop()
 		if screen:
 			screen.visible = false
 		
@@ -408,21 +414,26 @@ func _physics_process(delta: float) -> void:
 			tween.tween_property(objective5, "visible_ratio",1.5,2.0)
 			
 	elif timer == 5 and tool1.tool == 0 and knife1.knife == 0:
+
+
 		K = 0
 		J = 0
+
+		tree.play("SCARE")
+		bush.play()
 		if objective5:
 			objective5.visible = false
 			objective5.visible_ratio = 0.0
-			
-		
+
+
 		if objective6:
 			objective6.visible = true
 			objective6.visible_ratio = 0.0
 			var tween = create_tween()
 			tween.tween_property(objective6, "visible_ratio",1.5,2.0)
-	
-	elif timer == 5 and tool1.tool == 1 and knife1.knife == 1:
 
+
+	elif timer == 5 and tool1.tool == 1 and knife1.knife == 1:
 		if objective6:
 			objective6.visible = false
 			objective6.visible_ratio = 0.0
@@ -460,7 +471,8 @@ func _physics_process(delta: float) -> void:
 			tween.tween_property(conf3, "visible_ratio",1.5,5.0)
 			if Input.is_key_pressed(KEY_K):
 				K = 3
-		
+
+
 		if conf4 and K == 3:
 			conf3.visible = false
 			conf3.visible_ratio = 0.0
@@ -470,8 +482,8 @@ func _physics_process(delta: float) -> void:
 			tween.tween_property(conf4, "visible_ratio",1.5,5.0)
 			if Input.is_key_pressed(KEY_J):
 				K = 4
-		
-		
+
+
 		if conf5 and K == 4:
 			conf4.visible = false
 			conf4.visible_ratio = 0.0
@@ -482,9 +494,15 @@ func _physics_process(delta: float) -> void:
 			if Input.is_key_pressed(KEY_K):
 				print ("KKK")
 				timer = 6
+				K = 0
+				knife1.knife = 0
 				print (timer)
-				K = 5
-		
+				conf5.visible = false
+				conf5.visible_ratio = 0.0
+				tree.stop()
+				bush.stop()
+
+
 #	elif timer == 6:
 #		
 #		if conf5:
