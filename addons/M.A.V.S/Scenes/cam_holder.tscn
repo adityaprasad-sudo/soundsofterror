@@ -24,4 +24,5 @@ spring_length = 4.0
 [node name="P_Cam" type="Camera3D" parent="Cam_Holder/Cam_Pose/Springarm_Positioner" unique_id=901098067]
 cull_mask = 1048063
 current = true
-fov = 88.0
+fov = 80.0
+near = 0.005

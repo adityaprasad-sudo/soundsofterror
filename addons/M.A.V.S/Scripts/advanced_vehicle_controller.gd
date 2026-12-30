@@ -27,7 +27,8 @@ enum steering_type {DEFAULT, OSH_QRD_STEERING} # Types of steering system that c
 @export var engine_pitch_modifier : float = 50 # Sets the modifier to adjust engine pitch sound accordingly
 @export var engine_sound : AudioStreamPlayer3D # Reference to engine sound
 @export var tyre_sound : AudioStreamPlayer3D # Reference to our tyre audio stream
-
+@export var dooropen : AudioStreamPlayer3D
+@export var doorclose: AudioStreamPlayer3D
 @export_subgroup("Particles settings")
 @export var smoke_particles : Array [GPUParticles3D] # Array of our particle nodes for easy access
 @export var skidmarks_particle : Array [GPUParticles3D] # Array of our skid marks nodes for easy access
@@ -96,7 +97,7 @@ enum transmission {automatic, manual} # Enum for transmission. Allows to change 
 @export var shifter : bool = false # Allows to switch function for manual shifter instead of buttons if desired to use steering wheel instead
 @export var gear_ratio : Array = [0.0, 4.5, 3.8, 3.3, 2.9, 2.4] # Adjustable Gear ratio for cars, works along with differential Note: First value which is 0.0 is for neutral gear only!
 @export var differential : Array = [0.0, 28.0, 24.0, 21.0, 18.0, 16.0] # Differential so that vehicle RPM does not get limited by RPM limit, Adjust Carefully along with gear_ratio
-@export_range(0, 2) var reverse_ratio : float = 2.5 # Reverse Ratio defines how fast and how many RPM will car get when driving backwards
+@export_range(0, 5) var reverse_ratio : float = 2.5 # Reverse Ratio defines how fast and how many RPM will car get when driving backwards
 @export var ratio_limiter : Array = [320, 450, 580, 750] # Tells us at what point our RPM will switch to the next gear, modify along with Gear Ratio and Differential to prevent inconsystency
 @export var manual_ratio_limiter : Array = [150 , 400, 550, 720] # Tells us at what RPM our gear should start limiting our speed, this is separate to Automatic since automatic does not prvent gears from driving faster!
 @export_range(0, 2000) var max_rpm : float = 220 # Vehicle MAX RPM that will be modified by gear ratio, commonly used in transmission to limit its engine force based on current gear, lower value might cause gearbox to ignore engine force and allow for infinite acceleration 
@@ -104,6 +105,7 @@ enum transmission {automatic, manual} # Enum for transmission. Allows to change 
 @export var shiftdelay : float = 0.5
 @export var steer: Node3D
 @export var maxsteer = 180
+@export var maxspeed = 30
 @export_range(0.1,1) var accelerationvalue : float = 0.5
 var shifting : bool = false
 var shifttimer : float = 0.0
@@ -143,7 +145,7 @@ var punctured_tires : Array = [false, false, false, false] # Array to check what
 var wheel_def_radius : float # This is the radius of our wheels that we set when we make them, we need this to imitate the visual of a flat tire, for some reason we can't decrease its value directly and when we try that it sets the value instead
 var acceleration : float # Controlls value of acceleration, range from -1 to 1. Note: this support controllers too!
 var veh_speed : float # Displays Vehicle speed, not very accurate but can be adjusted below
-const speed_modifier : float = 3.6 # Modifies actuall speed to be more accurate on speed o metter
+const speed_modifier : float = 1.2 # Modifies actuall speed to be more accurate on speed o metter
 var gear : int = 0 # Displays current gear based on gear_ratio
 var can_reset : bool = true # Switch to allow player to reset vehicle and set cooldown to prevent spamming it
 var energy : float # Variable in which we store vehicle energy or fuel and exports it to progress bar in UI scene
@@ -157,7 +159,11 @@ func _ready() -> void:
 	var physics_engine = ProjectSettings.get_setting("physics/3d/physics_engine")
 	if physics_engine != "Jolt Physics":
 		print_rich("[color=salmon][b]WARNING:[/b] It is recommended to use Jolt Physics with M.A.V.S! [color=white]")
-	
+	if Chapter1Variables.isstartingvehiclescene == true:
+		entercar.call_deferred()
+	elif is_current_veh:
+		assign_vehicle()	
+		
 	
 	
 	if is_current_veh: # Sets viewport to use provided camera. Read comment on is_current_veh variable to learn more
@@ -207,7 +213,7 @@ func _physics_process(delta: float) -> void:
 	if can_puncture:
 		puncture_wheels()
 	
-	skiding_effects()
+
 	
 	
 	# Applies basic controlls and displays informations of currently driveable vehicle
@@ -449,7 +455,7 @@ func _physics_process(delta: float) -> void:
 
 # Here is where we give our car some force
 func _apply_torque() -> void:
-	if shifting:
+	if shifting or veh_speed >= maxspeed:
 		engine_force = 0.0
 		return
 
@@ -630,16 +636,6 @@ func puncture_wheels() -> void:
 			#print(tire_points[i].name, " Hit: ", tire_points[i].get_collider(0).name)
 
 
-func skiding_effects() -> void:
-	# This checks if any of our skidding wheels is actually sliding
-	# and if soo then apply tyre sliding sound otherwise stop playing it
-	# Checks if wheels are skiding or if handbrake is applied within speed then play sound
-	if (wheels[0].get_skidinfo() < 0.85 or wheels[1].get_skidinfo() < 0.85) or (Input.is_action_pressed(key_handbrake) and veh_speed > 5.0):
-		# Plays tyre sound when car is sliding and if sound does not play already
-		if tyre_sound.is_playing() == false:
-			tyre_sound.playing = true
-	else: 
-		tyre_sound.stop()
 
 var currentplayer: CharacterBody3D = null
 var invehicle : bool = false
@@ -650,6 +646,7 @@ func interact() -> void:
 		get_viewport().set_input_as_handled()
 func entercar():
 	currentplayer = get_tree().get_first_node_in_group("player")
+	dooropen.play()
 	if currentplayer == null:
 		print("nope")
 		return
@@ -668,6 +665,7 @@ func entercar():
 func exitcar():
 	if currentplayer == null:
 		return
+	doorclose.play()
 	is_current_veh = false
 	engine_force = 0.0
 	brake = 5.0
@@ -680,5 +678,5 @@ func exitcar():
 
 func _unhandled_input(event: InputEvent) -> void:
 	if is_current_veh == true and event.is_action_pressed("interact"):
-		exitcar()	
+		exitcar()
 				

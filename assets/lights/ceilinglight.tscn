@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://8d3ia0615eme"]
+
+[ext_resource type="PackedScene" uid="uid://cjv5nhliymjdd" path="res://assets/lights/ceiling_light_with_led_light_bulb..glb" id="1_dbba8"]
+
+[node name="Sketchfab_Scene" unique_id=499535571 instance=ExtResource("1_dbba8")]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="1" unique_id=34807817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03230107, 0)
+light_color = Color(1, 1, 0.70980394, 1)
+light_energy = 0.15
+light_indirect_energy = 1.242
