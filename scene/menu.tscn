@@ -6,13 +6,22 @@
 [ext_resource type="Script" uid="uid://ppqo1y1mby1j" path="res://scene/quit.gd" id="3_svl23"]
 [ext_resource type="Script" uid="uid://bm7d71jtenrkd" path="res://scene/settings.gd" id="4_hsxey"]
 [ext_resource type="PackedScene" uid="uid://d0fyikcdxqibr" path="res://assets/map1/FOREST1.glb" id="4_svl23"]
-[ext_resource type="Texture2D" uid="uid://dxu6ylqgfar8t" path="res://assets/envoiurment/hdr.exr" id="5_b8bfm"]
 [ext_resource type="Script" uid="uid://btty5kkbjakrs" path="res://scene/settingsoptions.gd" id="8_dn7le"]
 [ext_resource type="Script" uid="uid://dpsrmxrku1vpo" path="res://scene/graphicsoptions.gd" id="8_r2vjx"]
 [ext_resource type="AudioStream" uid="uid://wvrg6cycbdvk" path="res://sounds/clicksound1.ogg" id="9_eq31s"]
 [ext_resource type="Script" uid="uid://uowm0odchawv" path="res://scene/tab_bar.gd" id="11_03ll8"]
 [ext_resource type="FontFile" uid="uid://cyl6qt12irxmy" path="res://font/BBHBogle-Regular.ttf" id="12_uhgn7"]
+[ext_resource type="Shader" uid="uid://cvd0x7lon1ur6" path="res://addons/sky_3d/shaders/SkyMaterial.gdshader" id="13_8pci4"]
 [ext_resource type="Script" uid="uid://c38fs0ns6cuv5" path="res://scene/terror.gd" id="13_kj6gs"]
+[ext_resource type="Texture2D" uid="uid://cfqk60lpl5ljv" path="res://addons/sky_3d/assets/resources/SNoise.tres" id="14_o854k"]
+[ext_resource type="Texture2D" uid="uid://cecwdqjol0ckd" path="res://addons/sky_3d/assets/textures/noiseClouds.png" id="15_ahy0u"]
+[ext_resource type="Texture2D" uid="uid://2r8ylu6rg5dp" path="res://addons/sky_3d/assets/thirdparty/textures/moon/MoonMap.png" id="16_bh37c"]
+[ext_resource type="Texture2D" uid="uid://djpfuyxkryegn" path="res://addons/sky_3d/assets/textures/noise.jpg" id="17_g0o0q"]
+[ext_resource type="Texture2D" uid="uid://bm7dot7t7u1q4" path="res://addons/sky_3d/assets/thirdparty/textures/milkyway/StarField.jpg" id="18_ro420"]
+[ext_resource type="Texture2D" uid="uid://c1vwcdcdvb74a" path="res://addons/sky_3d/assets/thirdparty/textures/milkyway/Milkyway.jpg" id="19_t04dq"]
+[ext_resource type="Script" uid="uid://deo0gxkmk2ahd" path="res://addons/sky_3d/src/Sky3D.gd" id="20_sd7bm"]
+[ext_resource type="Script" uid="uid://b4tkplvh7fq40" path="res://addons/sky_3d/src/SkyDome.gd" id="21_b08iv"]
+[ext_resource type="Script" uid="uid://cjmkcj8hwm7ts" path="res://addons/sky_3d/src/TimeOfDay.gd" id="22_dow5n"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ex4iw"]
 shader = ExtResource("1_svl23")
@@ -30,27 +39,6 @@ size = Vector3(0.6834717, 0.4794922, 2.418068)
 emission_enabled = true
 emission = Color(1, 1, 1, 1)
 emission_energy_multiplier = 1.64
-
-[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_hsxey"]
-panorama = ExtResource("5_b8bfm")
-
-[sub_resource type="Sky" id="Sky_j64g3"]
-sky_material = SubResource("PanoramaSkyMaterial_hsxey")
-process_mode = 3
-
-[sub_resource type="Environment" id="Environment_r2mmv"]
-background_mode = 2
-sky = SubResource("Sky_j64g3")
-glow_enabled = true
-glow_intensity = 2.99
-glow_bloom = 0.21
-fog_enabled = true
-fog_mode = 1
-fog_light_color = Color(0.33289698, 0.24770436, 0.16629624, 1)
-fog_light_energy = 0.72
-fog_density = 1.0
-fog_depth_curve = 0.6830204
-adjustment_saturation = 0.9
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_eq31s"]
 size = Vector3(6.2001953, 3.2028542, 0.93859863)
@@ -81,6 +69,102 @@ viewport_path = NodePath("Audiooptions/SubViewport")
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_03ll8"]
 viewport_path = NodePath("Controls/SubViewport")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_cals8"]
+shader = ExtResource("13_8pci4")
+shader_parameter/sky_visible = true
+shader_parameter/color_correction = Vector2(0, 1)
+shader_parameter/ground_color = Color(0.3, 0.3, 0.3, 1)
+shader_parameter/horizon_offset = 0.0
+shader_parameter/atm_darkness = 0.5
+shader_parameter/atm_sun_intensity = 18.0
+shader_parameter/atm_day_tint = Color(0.807843, 0.909804, 1, 1)
+shader_parameter/atm_horizon_light_tint = Color(0.980392, 0.635294, 0.462745, 1)
+shader_parameter/atm_night_tint = Color(0.069669865, 0.08263193, 0.103694804, 0.41315964)
+shader_parameter/atm_level_params = Vector3(1, 0, 0)
+shader_parameter/atm_thickness = 0.7
+shader_parameter/atm_beta_ray = Vector3(5.804544e-06, 1.3562913e-05, 3.311258e-05)
+shader_parameter/atm_beta_mie = Vector3(3.038e-08, 3.038e-08, 3.038e-08)
+shader_parameter/sun_light_color = Color(0.98, 0.523, 0.294, 1)
+shader_parameter/sun_disk_color = Color(0.996094, 0.541334, 0.140076, 1)
+shader_parameter/sun_disk_intensity = 30.0
+shader_parameter/sun_disk_size = 0.02
+shader_parameter/atm_sun_mie_tint = Color(1, 1, 1, 1)
+shader_parameter/atm_sun_mie_intensity = 1.0
+shader_parameter/atm_sun_partial_mie_phase = Vector3(0.36, 1.64, 1.6)
+shader_parameter/moon_color = Color(1, 1, 1, 1)
+shader_parameter/moon_texture = ExtResource("16_bh37c")
+shader_parameter/moon_texture_alignment = Vector3(7, 1.4, 4.8)
+shader_parameter/moon_texture_flip_u = false
+shader_parameter/moon_texture_flip_v = false
+shader_parameter/moon_size = 0.07
+shader_parameter/atm_moon_mie_tint = Color(0.137255, 0.184314, 0.292196, 1)
+shader_parameter/atm_moon_mie_intensity = 0.0
+shader_parameter/atm_moon_partial_mie_phase = Vector3(0.36, 1.64, 1.6)
+shader_parameter/starmap_color = Color(0.709804, 0.709804, 0.709804, 0.854902)
+shader_parameter/starmap_texture = ExtResource("19_t04dq")
+shader_parameter/starmap_flip_u = false
+shader_parameter/starmap_flip_v = false
+shader_parameter/starmap_alignment = Vector3(2.68288, -0.25891, 0.40101)
+shader_parameter/star_rotation_offset = 9.38899
+shader_parameter/star_rotation = -9.642794673515237
+shader_parameter/star_tilt = -1.2915436464758039
+shader_parameter/star_field_color = Color(1, 1, 1, 1)
+shader_parameter/star_field_texture = ExtResource("18_ro420")
+shader_parameter/star_scintillation = 0.75
+shader_parameter/star_scintillation_speed = 0.01
+shader_parameter/noise_tex = ExtResource("17_g0o0q")
+shader_parameter/clouds_night_color = Color(0.090196, 0.094118, 0.129412, 1)
+shader_parameter/cirrus_visible = true
+shader_parameter/cirrus_intensity = 2.0
+shader_parameter/cirrus_coverage = 0.5
+shader_parameter/cirrus_thickness = 1.7
+shader_parameter/cirrus_absorption = 2.0
+shader_parameter/cirrus_sky_tint_fade = 0.5
+shader_parameter/cirrus_size = 1.0
+shader_parameter/cirrus_uv = Vector2(0.16, 0.11)
+shader_parameter/cirrus_position1 = Vector2(0.17993604, 6.609349e-07)
+shader_parameter/cirrus_position2 = Vector2(0.17993604, 6.609349e-07)
+shader_parameter/cirrus_texture = ExtResource("14_o854k")
+shader_parameter/cumulus_visible = true
+shader_parameter/cumulus_intensity = 0.715
+shader_parameter/cumulus_coverage = 0.55
+shader_parameter/cumulus_thickness = 0.0243
+shader_parameter/cumulus_absorption = 2.0
+shader_parameter/cumulus_noise_freq = 2.7
+shader_parameter/cumulus_sky_tint_fade = 0.0
+shader_parameter/cumulus_size = 0.5
+shader_parameter/cumulus_position = Vector2(0.8996225, 3.3044153e-06)
+shader_parameter/cumulus_texture = ExtResource("15_ahy0u")
+shader_parameter/cumulus_partial_mie_phase = Vector3(0.957564, 1.042436, 0.412)
+shader_parameter/cumulus_mie_intensity = 1.0
+shader_parameter/show_azimuthal_grid = false
+shader_parameter/azimuthal_grid_color = Color(0.87058824, 0.72156864, 0.5294118, 1)
+shader_parameter/azimuthal_grid_rotation_offset = 0.03
+shader_parameter/show_equatorial_grid = false
+shader_parameter/equatorial_grid_color = Color(0, 0.75, 1, 1)
+shader_parameter/equatorial_grid_rotation_offset = 0.03
+shader_parameter/moon_matrix = Basis(-0.27347708, 0.92461705, 0.26512972, 0.4571069, 0.36745188, -0.8099584, -0.8463236, -0.10031242, -0.52313846)
+
+[sub_resource type="Sky" id="Sky_0j4pb"]
+sky_material = SubResource("ShaderMaterial_cals8")
+
+[sub_resource type="Environment" id="Environment_mpkr8"]
+background_mode = 2
+sky = SubResource("Sky_0j4pb")
+ambient_light_source = 3
+ambient_light_color = Color(0.35, 0.22108197, 0.16747431, 1)
+ambient_light_sky_contribution = 0.7
+reflected_light_source = 2
+tonemap_mode = 3
+tonemap_white = 6.0
+glow_enabled = true
+glow_intensity = 1.54
+glow_bloom = 0.34
+glow_hdr_threshold = 0.65
+glow_hdr_luminance_cap = 12.7
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_tucx6"]
 
 [node name="Menu" type="Node3D" unique_id=1786745252]
 
@@ -190,59 +274,56 @@ shape = SubResource("BoxShape3D_b8bfm")
 [node name="FOREST1" parent="." unique_id=860088971 instance=ExtResource("4_svl23")]
 transform = Transform3D(6.093235, 0, 0, 0, 6.093235, 0, 0, 0, 6.093235, -1.5726924, 0, 6.260187)
 
-[node name="annex_window_left_shutter_2" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="2" unique_id=5356643]
+[node name="annex_window_left_shutter_2" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="2" unique_id=642085435]
 transform = Transform3D(-0.39073128, -5.3035913e-15, 0.9205048, 1.7508775e-15, 1, 6.5048154e-15, -0.9205048, 4.153326e-15, -0.39073128, -7.159, 1.2650001, -1.0089997)
 
-[node name="annex_window_right_shutter_3" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="3" unique_id=611869768]
+[node name="annex_window_right_shutter_3" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="3" unique_id=719735730]
 transform = Transform3D(0.3907307, 3.2269304e-15, 0.9205049, 5.003287e-15, 1, -5.6293755e-15, -0.9205049, 6.805121e-15, 0.3907307, -7.159, 1.2650002, -0.35099947)
 
-[node name="windows" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33/fascia_sills_and_ridge_10" parent_id_path=PackedInt32Array(860088971, 494552764) index="2" unique_id=121114204]
+[node name="windows" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33/fascia_sills_and_ridge_10" parent_id_path=PackedInt32Array(860088971, 573130244) index="2" unique_id=1058830187]
 material_override = SubResource("StandardMaterial3D_hcs7d")
 
-[node name="front_attic_window_left_shutter_11" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="11" unique_id=1855339169]
+[node name="front_attic_window_left_shutter_11" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="11" unique_id=897213856]
 transform = Transform3D(-0.92050475, 2.1684257e-15, -0.39073136, -2.1684243e-15, 1, 1.0658142e-14, 0.39073136, 1.0658141e-14, -0.92050475, -0.33839965, 4.2120004, 3.6620002)
 
-[node name="front_attic_window_right_shutter_12" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="12" unique_id=1780355572]
+[node name="front_attic_window_right_shutter_12" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="12" unique_id=2098517031]
 transform = Transform3D(-0.92050475, 1.5003876e-16, 0.39073136, 3.4026762e-15, 1, 7.632202e-15, -0.39073136, 8.355011e-15, -0.92050475, 0.33840048, 4.2120004, 3.6620002)
 
-[node name="front_window_1_left_shutter_13" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="13" unique_id=1891412601]
+[node name="front_window_1_left_shutter_13" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="13" unique_id=1203000550]
 transform = Transform3D(-0.92050475, 2.1684257e-15, -0.39073136, -2.1684243e-15, 1, 1.0658142e-14, 0.39073136, 1.0658141e-14, -0.92050475, -2.9999993, 1.4400002, 3.6590002)
 
-[node name="front_window_1_right_shutter_14" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="14" unique_id=953893337]
+[node name="front_window_1_right_shutter_14" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="14" unique_id=133090194]
 transform = Transform3D(-0.92050475, 1.5003876e-16, 0.39073136, 3.4026762e-15, 1, 7.632202e-15, -0.39073136, 8.355011e-15, -0.92050475, -2.0599995, 1.4400002, 3.6589997)
 
-[node name="front_window_2_left_shutter_15" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="15" unique_id=268008648]
+[node name="front_window_2_left_shutter_15" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="15" unique_id=1354132982]
 transform = Transform3D(-0.92050475, 2.1684257e-15, -0.39073136, -2.1684243e-15, 1, 1.0658142e-14, 0.39073136, 1.0658141e-14, -0.92050475, -0.46999955, 1.4400002, 3.6589997)
 
-[node name="front_window_2_right_shutter_16" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="16" unique_id=1336412119]
+[node name="front_window_2_right_shutter_16" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="16" unique_id=1034315249]
 transform = Transform3D(-0.92050475, 1.5003876e-16, 0.39073136, 3.4026762e-15, 1, 7.632202e-15, -0.39073136, 8.355011e-15, -0.92050475, 0.47000003, 1.4400002, 3.659)
 
-[node name="front_window_3_left_shutter_17" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="17" unique_id=145732551]
+[node name="front_window_3_left_shutter_17" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="17" unique_id=325905103]
 transform = Transform3D(-0.92050475, 2.1684257e-15, -0.39073136, -2.1684243e-15, 1, 1.0658142e-14, 0.39073136, 1.0658141e-14, -0.92050475, 2.0600002, 1.4400002, 3.6589994)
 
-[node name="front_window_3_right_shutter_18" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="18" unique_id=1319478141]
+[node name="front_window_3_right_shutter_18" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="18" unique_id=987016775]
 transform = Transform3D(-0.92050475, 1.5003876e-16, 0.39073136, 3.4026762e-15, 1, 7.632202e-15, -0.39073136, 8.355011e-15, -0.92050475, 3.0000005, 1.4400002, 3.6589994)
 
-[node name="rear_window_left_shutter_23" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="23" unique_id=23965653]
+[node name="rear_window_left_shutter_23" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="23" unique_id=660408512]
 transform = Transform3D(0.92050475, 1.4302844e-15, 0.3907312, -3.4607238e-16, 1, -2.8452375e-15, -0.3907312, 2.4838335e-15, 0.92050475, 0.3619002, 1.5895003, -3.659)
 
-[node name="rear_window_right_shutter_24" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="24" unique_id=1397052986]
+[node name="rear_window_right_shutter_24" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="24" unique_id=2143382754]
 transform = Transform3D(0.92050475, -3.7673506e-16, -0.3907312, -2.1530923e-15, 1, -6.0365455e-15, 0.3907312, 6.39795e-15, 0.92050475, -0.36189985, 1.5895003, -3.6589997)
 
-[node name="right_window_left_shutter_25" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="25" unique_id=1274055897]
+[node name="right_window_left_shutter_25" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="25" unique_id=1850049350]
 transform = Transform3D(0.39073074, -5.751337e-16, -0.920505, -4.127848e-15, 1, -2.376968e-15, 0.920505, 4.728459e-15, 0.39073074, 4.469, 1.5870003, 0.0353994)
 
-[node name="right_window_right_shutter_26" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1942894904) index="26" unique_id=1703209151]
+[node name="right_window_right_shutter_26" parent="FOREST1/Sketchfab_model/root/GLTF_SceneRootNode/izba_asset_root_33" parent_id_path=PackedInt32Array(860088971, 1708115844) index="26" unique_id=1748937509]
 transform = Transform3D(-0.39073116, 1.1502665e-15, -0.92050487, -8.255693e-15, 1, 4.7539377e-15, 0.92050487, 9.456918e-15, -0.39073116, 4.469, 1.5870001, -0.73540026)
 
-[node name="05ade0e713892be558511d706fa6c547-no-bg-preview (carve_photos)_105_Material_0" parent="FOREST1/Sketchfab_model_013/8487a72de1e44d0180e1c3e69ca9c229_fbx/RootNode/05ade0e713892be558511d706fa6c547-no-bg-preview (carve_photos)_105" parent_id_path=PackedInt32Array(860088971, 1905379494) index="0" unique_id=546179355]
+[node name="05ade0e713892be558511d706fa6c547-no-bg-preview (carve_photos)_105_Material_0" parent="FOREST1/Sketchfab_model_013/8487a72de1e44d0180e1c3e69ca9c229_fbx/RootNode/05ade0e713892be558511d706fa6c547-no-bg-preview (carve_photos)_105" parent_id_path=PackedInt32Array(860088971, 266777604) index="0" unique_id=2118260253]
 transform = Transform3D(1.0000001, 0, 2.9802322e-08, 0, 1.0000001, 0, -2.9802322e-08, 0, 1.0000001, 0.00035071373, 0, -0.00039744377)
 
-[node name="Cylinder_064_Material_0" parent="FOREST1/Sketchfab_model_013/8487a72de1e44d0180e1c3e69ca9c229_fbx/RootNode/Cylinder_064" parent_id_path=PackedInt32Array(860088971, 1783076635) index="1" unique_id=1371634519]
+[node name="Cylinder_064_Material_0" parent="FOREST1/Sketchfab_model_013/8487a72de1e44d0180e1c3e69ca9c229_fbx/RootNode/Cylinder_064" parent_id_path=PackedInt32Array(860088971, 559493874) index="1" unique_id=410344471]
 transform = Transform3D(1, 0, 0, 0, 1, 4.5474735e-13, 0, 0, 0.99999994, 0.0002593994, 0.00015258789, 0.00013256073)
-
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=72777749]
-environment = SubResource("Environment_r2mmv")
 
 [node name="Marker3D" type="Marker3D" parent="." unique_id=876860597]
 transform = Transform3D(-0.34819603, 0, -0.9374218, 0, 1, 0, 0.9374218, 0, -0.34819603, 13.497658, 7.521219, 19.744392)
@@ -422,7 +503,7 @@ transparent_bg = true
 size = Vector2i(512, 58)
 render_target_update_mode = 4
 
-[node name="TabBar" type="TabBar" parent="Settingsoptions/SubViewport" unique_id=1612297248 node_paths=PackedStringArray("graphicsoptions", "audiooptions", "controls")]
+[node name="TabBar" type="TabBar" parent="Settingsoptions/SubViewport" unique_id=1612297248 node_paths=PackedStringArray("graphicsoptions")]
 anchors_preset = 10
 anchor_right = 1.0
 offset_top = 2.245
@@ -445,8 +526,6 @@ tab_2/title = "About"
 tab_3/title = "Controls"
 script = ExtResource("11_03ll8")
 graphicsoptions = NodePath("../../../Graphicsoptions")
-audiooptions = NodePath("../../../Audiooptions")
-controls = NodePath("../../../Controls")
 
 [node name="Audiooptions" type="Area3D" parent="." unique_id=1509819443 node_paths=PackedStringArray("sprite", "viewport")]
 transform = Transform3D(-0.32890356, 0.0003525434, -0.9443629, -0.013961985, 0.9998891, 0.0052359607, 0.94426, 0.014907323, -0.32886192, 16.309242, 5.799341, 20.85982)
@@ -744,6 +823,59 @@ text = "Sounds OF
 font = ExtResource("12_uhgn7")
 font_size = 137
 uppercase = true
+
+[node name="Sky3D" type="WorldEnvironment" parent="." unique_id=252632583]
+environment = SubResource("Environment_mpkr8")
+camera_attributes = SubResource("CameraAttributesPractical_tucx6")
+script = ExtResource("20_sd7bm")
+editor_time_enabled = false
+game_time_enabled = false
+current_time = 5.84
+minutes_per_day = 25.0
+cloud_intensity = 0.715
+wind_direction = 1.5708
+metadata/_custom_type_script = "uid://deo0gxkmk2ahd"
+
+[node name="SunLight" type="DirectionalLight3D" parent="Sky3D" unique_id=1914934840]
+transform = Transform3D(0.37490776, 0.104906, 0.9211074, 0, 0.99357677, -0.11315963, -0.9270621, 0.04242442, 0.37249967, 0.9211074, -0.11315963, 0.37249967)
+light_color = Color(0.98, 0.523, 0.294, 1)
+light_energy = 0.0
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 600.0
+
+[node name="MoonLight" type="DirectionalLight3D" parent="Sky3D" unique_id=653779671]
+transform = Transform3D(0, -0.53266907, -0.8463236, -0.98210764, 0.15937994, -0.100312434, 0.18832034, 0.8311809, -0.5231384, -0.8463236, -0.100312434, -0.5231384)
+light_color = Color(0.572549, 0.776471, 0.956863, 1)
+light_energy = 0.0
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 256.0
+
+[node name="SkyDome" type="Node" parent="Sky3D" unique_id=2124234095]
+script = ExtResource("21_b08iv")
+sun_azimuth = -1.9550936
+sun_altitude = -1.6841989
+moon_azimuth = -5.266033
+moon_altitude = -1.6712778
+fog_visible = false
+fog_density = 496.6705
+fog_end = 10.0
+fog_sea_level = -864.576
+fog_falloff = 4.05
+fog_rayleigh_depth = 0.25520086
+fog_mie_depth = 0.00049245957
+fog_render_priority = 65
+wind_direction = 1.5708
+cumulus_intensity = 0.715
+
+[node name="TimeOfDay" type="Node" parent="Sky3D" unique_id=1876084580]
+script = ExtResource("22_dow5n")
+editor_time_enabled = false
+game_time_enabled = false
+dome_path = NodePath("../SkyDome")
+minutes_per_day = 25.0
+current_time = 5.84
+day = 2
+year = 2026
 
 [connection signal="input_event" from="Quit" to="Quit" method="_on_input_event"]
 [connection signal="input_event" from="Settings" to="Settings" method="_on_input_event"]

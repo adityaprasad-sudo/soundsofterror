@@ -158,6 +158,7 @@ func _ready() -> void:
 
 
 func _process(_delta : float) -> void:
+	labelshow()
 	if pausing_enabled:
 		_handle_pausing()
 
@@ -498,5 +499,19 @@ func _handle_pausing() -> void:
 			Input.MOUSE_MODE_VISIBLE:
 				Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 				#get_tree().paused = false
+@export var raycast: RayCast3D
+@export var label: Label
 
-#endregion
+func labelshow() -> void:
+	var target = raycast.get_collider()
+	if target != null and target.has_method("toggle"):
+			label.visible = true
+			return
+	else:
+		label.visible = false	
+
+func _unhandled_key_input(event: InputEvent) -> void:
+	var target = raycast.get_collider()
+	if event.is_action_pressed("interact") and raycast.is_colliding():
+		if target.has_method("toggle"):
+			target.toggle()
