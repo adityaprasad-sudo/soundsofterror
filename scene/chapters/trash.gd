@@ -12,6 +12,7 @@ func _ready() -> void:
 		prompt_label3.visible_ratio = 0.0
 
 func interact() :
+	print("you pressed")
 	if prompt_label2:
 		prompt_label2.visible_ratio = 0.0
 		prompt_label2.visible = true

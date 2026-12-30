@@ -3,14 +3,13 @@ extends StaticBody3D
 @export var bedbed : Label
 @export var bedbed1 : Label
 @export var script_chapter2 : Node3D
-@export var script_chapte22 : Node3D
 var bed = 0
 var bed_con := false
 func interact() :
 	
 	print("you pressed")
 	bed_con = false
-	if script_chapter2.timer == 6 :
+	if script_chapter2.timmer == 6 :
 		bed = 1
 		bedbed.visible_ratio = 0.0
 		bedbed.visible = true
@@ -26,7 +25,7 @@ func _process(_delta: float) -> void:
 	
 	if Input.is_key_pressed(KEY_L) and bed == 1 and not bed_con:
 		bed_con = true
-		script_chapte22.timmer = 6
+		script_chapter2.timmer = 8
 		print ("kkkkkkk")
 		bedbed.visible_ratio = 0.0
 		bedbed.visible = false
@@ -37,7 +36,7 @@ func _process(_delta: float) -> void:
 	elif Input.is_key_pressed(KEY_J) and bed == 1 and not bed_con:
 		bed_con = true
 		bed = 0
-		script_chapter2.timer = 6
+		script_chapter2.timmer = 6
 		bedbed.visible_ratio = 0.0
 		bedbed.visible = false
 	

@@ -8,7 +8,7 @@ func interact() :
 		place.visible_ratio = 0.0
 		place.visible = true
 		var tween = create_tween()
-		tween.tween_property(place, "visible_ratio",1.5,1.0)
+		tween.tween_property(place, "visible_ratio",1.0,2.0)
 		$"../../CaveOne".play()
 		
 func _process(delta):

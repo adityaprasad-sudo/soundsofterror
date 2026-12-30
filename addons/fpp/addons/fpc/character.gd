@@ -1,3 +1,8 @@
+# COPYRIGHT Colormatic Studios
+# MIT license
+# Quality Godot First Person Controller v2
+
+
 extends CharacterBody3D
 
 
@@ -401,7 +406,7 @@ func _play_headbob_animation(moving : bool) -> void:
 			was_playing = true
 
 		HEADBOB_ANIMATION.play(use_headbob_animation, 0.25)
-		HEADBOB_ANIMATION.speed_scale = (current_speed / base_speed) * 2.75
+		HEADBOB_ANIMATION.speed_scale = (current_speed / base_speed) * 1.75
 		if !was_playing:
 			HEADBOB_ANIMATION.seek(float(randi() % 2)) # Randomize the initial headbob direction
 			# Let me explain that piece of code because it looks like it does the opposite of what it actually does.

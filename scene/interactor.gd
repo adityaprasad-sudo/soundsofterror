@@ -1,4 +1,7 @@
 extends RayCast3D
+
+
+
 @export var prompt_label: Label
 @export var ignorenode: Node3D
 func _physics_process(_delta):
