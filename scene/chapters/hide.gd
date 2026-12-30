@@ -1,5 +1,6 @@
 extends Node3D
 
+@export var cave : AudioStreamPlayer
 @export var prompt_label2: Label
 @export var prompt_label3: Label
 @export var script_chapter2 : Node3D
@@ -30,7 +31,7 @@ func interact() :
 		prompt_label2.visible = true
 		var tween = create_tween()
 		tween.tween_property(prompt_label2, "visible_ratio",1.0,2.0)
-		$"../../CaveOne".play()
+		cave.play()
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("moveup"):

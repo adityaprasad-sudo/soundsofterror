@@ -138,7 +138,11 @@ shader_parameter/atm_level_params = Vector3(1, 0, 0)
 shader_parameter/atm_thickness = 0.7
 shader_parameter/atm_beta_ray = Vector3(5.804544e-06, 1.3562913e-05, 3.311258e-05)
 shader_parameter/atm_beta_mie = Vector3(3.038e-08, 3.038e-08, 3.038e-08)
+<<<<<<< HEAD
 shader_parameter/sun_light_color = Color(0.98, 0.523, 0.294, 1)
+=======
+shader_parameter/sun_light_color = Color(0.9923169, 0.81675744, 0.7287857, 1)
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 shader_parameter/sun_disk_color = Color(0.996094, 0.541334, 0.140076, 1)
 shader_parameter/sun_disk_intensity = 30.0
 shader_parameter/sun_disk_size = 0.02
@@ -160,7 +164,11 @@ shader_parameter/starmap_flip_u = false
 shader_parameter/starmap_flip_v = false
 shader_parameter/starmap_alignment = Vector3(2.68288, -0.25891, 0.40101)
 shader_parameter/star_rotation_offset = 9.38899
+<<<<<<< HEAD
 shader_parameter/star_rotation = -8.372216406936905
+=======
+shader_parameter/star_rotation = -10.13895023629066
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 shader_parameter/star_tilt = -1.2915436464758039
 shader_parameter/star_field_color = Color(1, 1, 1, 1)
 shader_parameter/star_field_texture = ExtResource("6_wr81n")
@@ -176,8 +184,13 @@ shader_parameter/cirrus_absorption = 2.0
 shader_parameter/cirrus_sky_tint_fade = 0.5
 shader_parameter/cirrus_size = 1.0
 shader_parameter/cirrus_uv = Vector2(0.16, 0.11)
+<<<<<<< HEAD
 shader_parameter/cirrus_position1 = Vector2(0.5818004, 2.050098e-05)
 shader_parameter/cirrus_position2 = Vector2(0.5818004, 2.050098e-05)
+=======
+shader_parameter/cirrus_position1 = Vector2(0.44555306, 1.6369099e-06)
+shader_parameter/cirrus_position2 = Vector2(0.44555306, 1.6369099e-06)
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 shader_parameter/cirrus_texture = ExtResource("2_7ispu")
 shader_parameter/cumulus_visible = true
 shader_parameter/cumulus_intensity = 0.715
@@ -187,7 +200,11 @@ shader_parameter/cumulus_absorption = 2.0
 shader_parameter/cumulus_noise_freq = 2.7
 shader_parameter/cumulus_sky_tint_fade = 0.0
 shader_parameter/cumulus_size = 0.5
+<<<<<<< HEAD
 shader_parameter/cumulus_position = Vector2(27.881594, 0.0001024447)
+=======
+shader_parameter/cumulus_position = Vector2(2.2280264, 8.183384e-06)
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 shader_parameter/cumulus_texture = ExtResource("3_n7q7w")
 shader_parameter/cumulus_partial_mie_phase = Vector3(0.957564, 1.042436, 0.412)
 shader_parameter/cumulus_mie_intensity = 1.0
@@ -197,17 +214,25 @@ shader_parameter/azimuthal_grid_rotation_offset = 0.03
 shader_parameter/show_equatorial_grid = false
 shader_parameter/equatorial_grid_color = Color(0, 0.75, 1, 1)
 shader_parameter/equatorial_grid_rotation_offset = 0.03
+<<<<<<< HEAD
 shader_parameter/moon_matrix = Basis(0.8047464, 0.57062286, 0.16362348, 0.28171924, -0.12450185, -0.951385, -0.52251065, 0.8117196, -0.26094785)
+=======
+shader_parameter/moon_matrix = Basis(-0.6819429, 0.703072, 0.20160265, 0.3475157, 0.5539996, -0.7565165, -0.64357334, -0.44584092, -0.6221247)
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 
-[sub_resource type="Sky" id="Sky_0j4pb"]
+[sub_resource type="Sky" id="Sky_cbfxn"]
 sky_material = SubResource("ShaderMaterial_inkgm")
 
 [sub_resource type="Environment" id="Environment_8p5e1"]
 background_mode = 2
-sky = SubResource("Sky_0j4pb")
+sky = SubResource("Sky_cbfxn")
 ambient_light_source = 3
+<<<<<<< HEAD
 ambient_light_color = Color(0.23515604, 0.27890667, 0.35, 1)
 ambient_light_sky_contribution = 0.7
+=======
+ambient_light_color = Color(0.7024828, 0.57820046, 0.5159234, 1)
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 reflected_light_source = 2
 tonemap_mode = 3
 tonemap_white = 6.0
@@ -4887,21 +4912,35 @@ camera_attributes = SubResource("CameraAttributesPractical_asa4t")
 script = ExtResource("8_vqiib")
 editor_time_enabled = false
 game_time_enabled = false
+<<<<<<< HEAD
 current_time = 1.0
+=======
+current_time = 7.73
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 minutes_per_day = 25.0
 cloud_intensity = 0.715
 wind_direction = 1.5708
 metadata/_custom_type_script = "uid://deo0gxkmk2ahd"
 
 [node name="SunLight" type="DirectionalLight3D" parent="Sky3D" unique_id=1320359880]
+<<<<<<< HEAD
 transform = Transform3D(0.43859228, 0.857183, 0.26995248, 0, 0.3003857, -0.95381784, -0.89868623, 0.41833714, 0.13174684, 0.26995248, -0.95381784, 0.13174684)
 light_color = Color(0.98, 0.523, 0.294, 1)
 light_energy = 0.0
+=======
+transform = Transform3D(0.5183072, -0.2633331, 0.813642, 0, 0.9514117, 0.3079219, -0.85519457, -0.15959813, 0.49312347, 0.813642, 0.3079219, 0.49312347)
+light_color = Color(0.9923169, 0.81675744, 0.7287857, 1)
+shadow_enabled = true
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 directional_shadow_blend_splits = true
 directional_shadow_max_distance = 600.0
 
 [node name="MoonLight" type="DirectionalLight3D" parent="Sky3D" unique_id=355476376]
+<<<<<<< HEAD
 transform = Transform3D(0, -0.85263276, -0.5225107, -0.30604956, -0.49743834, 0.81171966, -0.9520156, 0.15991417, -0.26094788, -0.5225107, 0.81171966, -0.26094788)
+=======
+transform = Transform3D(0, -0.7653844, -0.6435734, -0.81282645, 0.37488532, -0.44584095, 0.58250594, 0.5231135, -0.6221247, -0.6435734, -0.44584095, -0.6221247)
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 light_color = Color(0.572549, 0.776471, 0.956863, 1)
 light_energy = 0.2435159
 shadow_enabled = true
@@ -4910,10 +4949,17 @@ directional_shadow_max_distance = 256.0
 
 [node name="SkyDome" type="Node" parent="Sky3D" unique_id=1599013203]
 script = ExtResource("9_xhhex")
+<<<<<<< HEAD
 sun_azimuth = -2.024828
 sun_altitude = -2.8364956
 moon_azimuth = -5.1755657
 moon_altitude = -0.62370586
+=======
+sun_azimuth = -2.1156666
+sun_altitude = -1.2577883
+moon_azimuth = -5.4808426
+moon_altitude = -2.0329099
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 fog_density = 496.6705
 fog_end = 10.0
 fog_sea_level = -864.576
@@ -4929,7 +4975,11 @@ editor_time_enabled = false
 game_time_enabled = false
 dome_path = NodePath("../SkyDome")
 minutes_per_day = 25.0
+<<<<<<< HEAD
 current_time = 1.0
+=======
+current_time = 7.73
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 day = 2
 year = 2026
 
@@ -4947,7 +4997,11 @@ doorclose = NodePath("doorclose")
 shifter = true
 gear_ratio = [0.0, 12.5, 10.5, 8.9, 8.2, 7.6]
 differential = [0.0, 48.0, 43.0, 38.6, 34.7, 32.5]
+<<<<<<< HEAD
 reverse_ratio = 5.0
+=======
+reverse_ratio = 2.0
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 ratio_limiter = [700, 920, 1100, 1500]
 max_rpm = 110.0
 shiftdelay = 0.3
@@ -11244,14 +11298,27 @@ mesh = SubResource("ArrayMesh_7edvv")
 [node name="intersection" parent="map/FORESTmore" unique_id=1833913524 instance=ExtResource("5_wvkxe")]
 transform = Transform3D(0.21001115, 0, 0.34307176, 0, 1, 0, -0.10898716, 0, 0.6610769, 0.2375642, -0.027486473, 22.840275)
 
-[node name="speedbump_01a-material" parent="map/FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1478828606) index="0" unique_id=1686243177]
+[node name="speedbump_01a-material" parent="map/FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1897198797) index="0" unique_id=413872671]
 transform = Transform3D(0.99999404, 0.0034908056, 4.656613e-10, -0.003490582, 0.9999803, 0.0052359644, 1.8276929e-05, -0.005235933, 0.99998635, -26.031738, -15.935547, -8.262009)
 material_override = SubResource("StandardMaterial3D_bwobm")
 
+<<<<<<< HEAD
 [node name="speedbump_01a-material2" type="MeshInstance3D" parent="map/FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1478828606) index="1" unique_id=1187394980]
 transform = Transform3D(0.9897226, 0.14300162, 4.0745363e-10, -0.14299949, 0.9897089, 0.0052359644, 0.0007487506, -0.0051821517, 0.9999864, -88.59581, -190.9407, -7.345675)
 material_override = SubResource("StandardMaterial3D_bwobm")
 mesh = SubResource("ArrayMesh_sw1hc")
+=======
+[node name="speedbump_01a-material2" type="MeshInstance3D" parent="map/FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1897198797) index="1" unique_id=1515664216]
+transform = Transform3D(0.9877663, 0.15594292, -3.462631e-17, -0.15594232, 0.9877667, 2.7163023e-18, 3.462615e-17, 2.716395e-18, 1, -113.83154, -176.64282, -8.378755)
+material_override = SubResource("StandardMaterial3D_bwobm")
+mesh = SubResource("ArrayMesh_iwf4h")
+surface_material_override/0 = SubResource("StandardMaterial3D_f1sxd")
+
+[node name="speedbump_01a-material3" type="MeshInstance3D" parent="map/FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1897198797) index="2" unique_id=931301589]
+transform = Transform3D(0.9877663, 0.15594292, -3.4626363e-17, -0.15594232, 0.9877667, 2.7162494e-18, 3.462615e-17, 2.716448e-18, 1, -122.03516, -193.58813, -12.707985)
+material_override = SubResource("StandardMaterial3D_bwobm")
+mesh = SubResource("ArrayMesh_iwf4h")
+>>>>>>> f76fcefe9d78046092aebe896cfe597ac9f0424c
 surface_material_override/0 = SubResource("StandardMaterial3D_f1sxd")
 
 [node name="flowersandsaplings" type="Node3D" parent="map/FORESTmore" unique_id=1521482444]
@@ -13957,7 +14024,7 @@ shape = SubResource("BoxShape3D_6tpwk")
 [node name="singlestreetlamp" parent="streetlaps" unique_id=2043287599 instance=ExtResource("122_psbne")]
 transform = Transform3D(-0.275, 0, -2.4041263e-08, 0, 0.275, 0, 2.4041263e-08, 0, -0.275, 2.276231, 0.04448712, -10.848558)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp/lightsocket" parent_id_path=PackedInt32Array(2043287599, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp/lightsocket" parent_id_path=PackedInt32Array(2043287599, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -13966,7 +14033,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp4" parent="streetlaps" unique_id=212229251 instance=ExtResource("122_psbne")]
 transform = Transform3D(-0.26994747, 0, 0.052472465, 0, 0.275, 0, -0.052472465, 0, -0.26994747, 1.4734323, 0.04448712, -6.160403)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp4/lightsocket" parent_id_path=PackedInt32Array(212229251, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp4/lightsocket" parent_id_path=PackedInt32Array(212229251, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -13975,7 +14042,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp6" parent="streetlaps" unique_id=1921111657 instance=ExtResource("122_psbne")]
 transform = Transform3D(-0.26994747, 0, 0.052472465, 0, 0.275, 0, -0.052472465, 0, -0.26994747, -1.1540768, 0.04448712, 0.0364846)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp6/lightsocket" parent_id_path=PackedInt32Array(1921111657, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp6/lightsocket" parent_id_path=PackedInt32Array(1921111657, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -13984,7 +14051,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp8" parent="streetlaps" unique_id=776683478 instance=ExtResource("122_psbne")]
 transform = Transform3D(-0.26994747, 0, 0.052472465, 0, 0.275, 0, -0.052472465, 0, -0.26994747, -3.8747144, 0.04448712, 7.652232)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp8/lightsocket" parent_id_path=PackedInt32Array(776683478, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp8/lightsocket" parent_id_path=PackedInt32Array(776683478, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -13993,7 +14060,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp10" parent="streetlaps" unique_id=348351863 instance=ExtResource("122_psbne")]
 transform = Transform3D(-0.25841546, 0, -0.09405553, 0, 0.275, 0, 0.09405553, 0, -0.25841546, -2.732576, 0.04448712, 17.36642)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp10/lightsocket" parent_id_path=PackedInt32Array(348351863, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp10/lightsocket" parent_id_path=PackedInt32Array(348351863, 263482062) index="0" unique_id=937557498]
 light_energy = 6.608
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14004,7 +14071,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp13" parent="streetlaps" unique_id=989543450 instance=ExtResource("122_psbne")]
 transform = Transform3D(-0.25841546, 0, -0.09405553, 0, 0.275, 0, 0.09405553, 0, -0.25841546, 0.47807872, -0.1, 26.042301)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp13/lightsocket" parent_id_path=PackedInt32Array(989543450, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp13/lightsocket" parent_id_path=PackedInt32Array(989543450, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14015,7 +14082,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp15" parent="streetlaps" unique_id=414819096 instance=ExtResource("122_psbne")]
 transform = Transform3D(-0.25841546, 0, -0.09405553, 0, 0.275, 0, 0.09405553, 0, -0.25841546, 1.6938914, -0.1, 33.35372)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp15/lightsocket" parent_id_path=PackedInt32Array(414819096, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp15/lightsocket" parent_id_path=PackedInt32Array(414819096, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14026,7 +14093,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp17" parent="streetlaps" unique_id=1934676515 instance=ExtResource("122_psbne")]
 transform = Transform3D(-0.24716836, 0, 0.12055203, 0, 0.275, 0, -0.12055203, 0, -0.24716836, -0.22166312, -0.1, 40.74692)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp17/lightsocket" parent_id_path=PackedInt32Array(1934676515, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp17/lightsocket" parent_id_path=PackedInt32Array(1934676515, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14037,7 +14104,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp19" parent="streetlaps" unique_id=503450439 instance=ExtResource("122_psbne")]
 transform = Transform3D(-0.24716836, 0, 0.12055203, 0, 0.275, 0, -0.12055203, 0, -0.24716836, -3.2077057, -0.1, 47.55878)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp19/lightsocket" parent_id_path=PackedInt32Array(503450439, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp19/lightsocket" parent_id_path=PackedInt32Array(503450439, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14048,7 +14115,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp21" parent="streetlaps" unique_id=866973210 instance=ExtResource("122_psbne")]
 transform = Transform3D(-0.27473825, 0, -0.011995352, 0, 0.275, 0, 0.011995352, 0, -0.27473825, -4.3712606, -0.1, 57.080803)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp21/lightsocket" parent_id_path=PackedInt32Array(866973210, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp21/lightsocket" parent_id_path=PackedInt32Array(866973210, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14059,7 +14126,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp23" parent="streetlaps" unique_id=1256386948 instance=ExtResource("122_psbne")]
 transform = Transform3D(-0.27473825, 0, -0.011995352, 0, 0.275, 0, 0.011995352, 0, -0.27473825, -0.7724266, -0.1, 67.01037)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp23/lightsocket" parent_id_path=PackedInt32Array(1256386948, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp23/lightsocket" parent_id_path=PackedInt32Array(1256386948, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14070,7 +14137,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp11" parent="streetlaps" unique_id=142649731 instance=ExtResource("122_psbne")]
 transform = Transform3D(0.24502677, 0, 0.12484738, 0, 0.275, 0, -0.12484738, 0, 0.24502677, 0.5001707, 0, 21.518822)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp11/lightsocket" parent_id_path=PackedInt32Array(142649731, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp11/lightsocket" parent_id_path=PackedInt32Array(142649731, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14081,7 +14148,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp14" parent="streetlaps" unique_id=1276443471 instance=ExtResource("122_psbne")]
 transform = Transform3D(0.26624057, 0, 0.068854496, 0, 0.275, 0, -0.068854496, 0, 0.26624057, 3.027534, -0.1, 29.43265)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp14/lightsocket" parent_id_path=PackedInt32Array(1276443471, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp14/lightsocket" parent_id_path=PackedInt32Array(1276443471, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14092,7 +14159,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp16" parent="streetlaps" unique_id=566278383 instance=ExtResource("122_psbne")]
 transform = Transform3D(0.25758484, 0, -0.096307024, 0, 0.275, 0, 0.096307024, 0, 0.25758484, 2.8213654, -0.1, 37.375507)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp16/lightsocket" parent_id_path=PackedInt32Array(566278383, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp16/lightsocket" parent_id_path=PackedInt32Array(566278383, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14103,7 +14170,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp18" parent="streetlaps" unique_id=546304395 instance=ExtResource("122_psbne")]
 transform = Transform3D(0.25758484, 0, -0.096307024, 0, 0.275, 0, 0.096307024, 0, 0.25758484, 0.14255571, -0.1, 44.74456)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp18/lightsocket" parent_id_path=PackedInt32Array(546304395, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp18/lightsocket" parent_id_path=PackedInt32Array(546304395, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14114,7 +14181,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp20" parent="streetlaps" unique_id=43432045 instance=ExtResource("122_psbne")]
 transform = Transform3D(0.25758484, 0, -0.096307024, 0, 0.275, 0, 0.096307024, 0, 0.25758484, -2.4473953, -0.1, 52.3883)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp20/lightsocket" parent_id_path=PackedInt32Array(43432045, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp20/lightsocket" parent_id_path=PackedInt32Array(43432045, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14125,7 +14192,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp22" parent="streetlaps" unique_id=1349559375 instance=ExtResource("122_psbne")]
 transform = Transform3D(0.26367542, 0, 0.07810421, 0, 0.275, 0, -0.07810421, 0, 0.26367542, -1.1868944, -0.1, 62.5168)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp22/lightsocket" parent_id_path=PackedInt32Array(1349559375, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp22/lightsocket" parent_id_path=PackedInt32Array(1349559375, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -14136,7 +14203,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp2" parent="streetlaps" unique_id=860033480 instance=ExtResource("122_psbne")]
 transform = Transform3D(0.275, 0, 0, 0, 0.275, 0, 0, 0, 0.275, 3.4295807, 0.04448712, -13.58949)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp2/lightsocket" parent_id_path=PackedInt32Array(860033480, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp2/lightsocket" parent_id_path=PackedInt32Array(860033480, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 distance_fade_begin = 30.0
@@ -14146,7 +14213,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp3" parent="streetlaps" unique_id=1924495965 instance=ExtResource("122_psbne")]
 transform = Transform3D(0.26353872, 0, -0.0785643, 0, 0.275, 0, 0.0785643, 0, 0.26353872, 3.6736336, 0.04448712, -8.28486)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp3/lightsocket" parent_id_path=PackedInt32Array(1924495965, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp3/lightsocket" parent_id_path=PackedInt32Array(1924495965, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -14155,7 +14222,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp5" parent="streetlaps" unique_id=1885042004 instance=ExtResource("122_psbne")]
 transform = Transform3D(0.23791665, 0, -0.13791546, 0, 0.275, 0, 0.13791546, 0, 0.23791665, 1.887, 0, -2.2909727)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp5/lightsocket" parent_id_path=PackedInt32Array(1885042004, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp5/lightsocket" parent_id_path=PackedInt32Array(1885042004, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -14164,7 +14231,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp7" parent="streetlaps" unique_id=2146330028 instance=ExtResource("122_psbne")]
 transform = Transform3D(0.23791665, 0, -0.13791546, 0, 0.275, 0, 0.13791546, 0, 0.23791665, -1.0386277, 0, 4.036626)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp7/lightsocket" parent_id_path=PackedInt32Array(2146330028, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp7/lightsocket" parent_id_path=PackedInt32Array(2146330028, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -14174,7 +14241,7 @@ script = ExtResource("123_mblwk")
 transform = Transform3D(0.27270958, 0, 0.03541879, 0, 0.275, 0, -0.03541879, 0, 0.27270958, -2.2699947, 0, 12.19212)
 visible = false
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp9/lightsocket" parent_id_path=PackedInt32Array(1526161315, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp9/lightsocket" parent_id_path=PackedInt32Array(1526161315, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 distance_fade_begin = 0.0
@@ -14184,7 +14251,7 @@ script = ExtResource("123_mblwk")
 [node name="singlestreetlamp12" parent="streetlaps" unique_id=1131830197 instance=ExtResource("122_psbne")]
 transform = Transform3D(0.27270958, 0, 0.03541879, 0, 0.275, 0, -0.03541879, 0, 0.27270958, -2.2699947, 0, 12.19212)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp12/lightsocket" parent_id_path=PackedInt32Array(1131830197, 1242214781) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp12/lightsocket" parent_id_path=PackedInt32Array(1131830197, 263482062) index="0" unique_id=937557498]
 light_energy = 3.518
 spot_range = 6.2635174
 spot_angle_attenuation = 13.4543495
