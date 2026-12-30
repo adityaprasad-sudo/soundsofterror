@@ -1,7 +1,7 @@
 extends Node
 
 # Anything with these words in its name gets NO collision
-const NO_COLLISION_KEYWORDS = ["Flower", "grass", "bush", "leaf", "leaves", "weed"]
+const NO_COLLISION_KEYWORDS = ["flower", "grass", "bush", "leaf", "sapling", "weed"]
 
 # Anything with these words in its name gets a thin cylinder trunk hitbox
 const TREE_KEYWORDS = ["tree", "pine", "oak", "cylinder"]

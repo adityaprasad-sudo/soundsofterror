@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cks2jcbq6njxt"]
+
+[ext_resource type="PackedScene" uid="uid://dri6fk2ka43mw" path="res://assets/kitchen/blessing.glb" id="1_36i61"]
+
+[node name="blessing" unique_id=1080726589 instance=ExtResource("1_36i61")]

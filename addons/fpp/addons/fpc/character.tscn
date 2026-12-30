@@ -150,7 +150,7 @@ _data = {
 
 [sub_resource type="Animation" id="Animation_gh776"]
 resource_name = "RESET"
-length = 0.001
+length = 0.3996
 loop_mode = 1
 tracks/0/type = "bezier"
 tracks/0/imported = false
@@ -383,7 +383,7 @@ MarginContainer/constants/margin_top = 10
 [node name="Character" type="CharacterBody3D" unique_id=1664366571 node_paths=PackedStringArray("HEAD", "CAMERA", "HEADBOB_ANIMATION", "JUMP_ANIMATION", "CROUCH_ANIMATION", "COLLISION_MESH")]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
 script = ExtResource("1_0t4e8")
-default_reticle = "res://addons/fpc/reticles/reticle_1.tscn"
+default_reticle = "uid://coqpusufa8a6k"
 HEAD = NodePath("Head")
 CAMERA = NodePath("Head/Camera")
 HEADBOB_ANIMATION = NodePath("Head/HeadbobAnimation")

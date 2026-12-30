@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dhddbid7vqqrm"]
+
+[ext_resource type="PackedScene" uid="uid://dowlqxvf4dvt0" path="res://assets/lights/lightbulb.glb" id="1_mdk28"]
+
+[node name="Sketchfab_Scene" unique_id=1846724397 instance=ExtResource("1_mdk28")]
+transform = Transform3D(0.03, 0, 0, 0, 0.03, 0, 0, 0, 0.03, 0, 0, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="1" unique_id=445881982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -7.9498916, 0)
+light_color = Color(1, 1, 0.70980394, 1)
+omni_range = 2.24234

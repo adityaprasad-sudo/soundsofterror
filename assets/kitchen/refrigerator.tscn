@@ -1,0 +1,121 @@
+[gd_scene format=4 uid="uid://ccotwyimgkfxv"]
+
+[ext_resource type="Texture2D" uid="uid://c75o77o1hgp0o" path="res://assets/kitchen/blessing_Kitchen Texture Atlas.png" id="1_h6mcs"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_41had"]
+resource_name = "Atlas Texture"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1_h6mcs")
+roughness = 0.5
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_lgnhw"]
+_surfaces = [{
+"aabb": AABB(-140.72507, -100.000015, -551.9809, 281.416, 213.6307, 651.9809),
+"format": 34896613377,
+"index_count": 204,
+"index_data": PackedByteArray("AAABAAIAAwACAAEAAAAEAAEABAADAAEABQAAAAIAAwAGAAIABQACAAYAAwAHAAYABQAGAAcABAAIAAMACQAEAAAACAAKAAMAAwAKAAcACgALAAcADAAIAAQADAAEAAkACQAAAA0ADQAAAAUADgAJAA0ADwAMAAkADgAPAAkADwAQAAwADwAOABEADwARABAAEQAOAA0ADAAQABIAEQASABAACAAMABIAEQANABMADQAFABMAEwAUABEAEQAUABIAFAATAAUAFAAVABIAEgAVABYAFAAXABUAFwAWABUAEgAWABgACAASABgAFwAZABYAGAAWABkAGgAXABQAGgAZABcAGAAZABoACAAYABoAFAAFABoACAAaAAUABQAbAAgACAAbAAoABQAcABsABQAHABwAHAAdABsAGwAeAAoAGwAdAB4ACgAeAAsAHAAfAB0ABwAfABwAHgAdAB8ABwALAB8AHgAfAAsAIAAhACIAIAAiACEAIAAhACMAIAAjACEAJAAlACYAJAAmACUAJAAlACcAJAAnACUA"),
+"name": "Atlas Texture",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 40,
+"vertex_data": PackedByteArray("AAAAAAJGAAD+/wAAAAAAAAAAAAAAAAAA///+/wAAAAD+/wAAAkYAAAAA//8CRgAAAAD//wAAAAAREP//7wYAAP///v8CRgAA/v8AANDhAADt7/7/7wYAABEQYDzvBgAA///+/9DhAAAAAAAA0OEAAAAAAAD//wAA/v8AAP//AAD///7///8AAAAA/////wAA7e/+/9DhAAAAAP//0OEAABEQ///Q4QAA7e9gPNDhAADt72A88UwAABEQYDzQ4QAA7e/+//FMAAAREGA88UwAABEQ///xTAAA7e/+/xM/AAAREP//Ez8AAO3vYDwTPwAA7e9gPO8GAAAREGA8Ez8AAO3v/v+EtwAAERBgPIS3AADt72A8hLcAABEQ//+EtwAA7e/+/+WFAAAREGA85YUAAO3vYDzlhQAAERD//+WFAAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_8ge8r"]
+resource_name = "blessing_Cube_033"
+_surfaces = [{
+"aabb": AABB(-140.72507, -100.000015, -551.9809, 281.416, 213.6307, 651.9809),
+"attribute_data": PackedByteArray("J9/wUi3Pqj8n36o/Lc/wUi3P1n0n39Z9J98lhi3PJYZry6NvBsFyhQbBo29ry3KFa8ujbwbBcoUGwaNva8tyhdO+nFGKy/89077/PYrLnFGKy0J9075CfdO+toWKy7aFkvOZUovy8z6S88s8NOTzPi3jyzwt45lSNORwUIvycFA05B+DLeMfgzTkwlSL8sJUi/Ifg5LzH4OKy5xR077/PYrL/z3TvpxR075CfYrLQn2Ky7aF0762hcWjGIVZtwqBqLgYhai4CoEVpQqBxaMKgbeqgmUQsiZ3t6omdxCygmXKt5JuW7FGeluxkm7Kt0Z6yrc+fVuxmmvKt5prW7E+fVuxRnrKt5JuyrdGeluxkm63qoJlELImd7eqJncQsoJlt6qCZRCyJne3qiZ3ELKCZbeqgmUQsiZ3t6omdxCygmW1q4BkDbOtf7WrrX8Ns4Bk16mtf+u0gGTrtK1/16mAZA2zrX+1q4BkDbOAZLWrrX9lqGQBac3SM2Wo0jNpzWQBZahkAWnN0jNlqNIzac1kAWWoZAFpzdIzac1kAWWo0jNlqGQBac3SM2nNZAFlqNIz"),
+"format": 34896613399,
+"index_count": 204,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAADAAAABAAAAAUABgAEAAUABgAHAAQACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAATABAAFAAQABUAFgAUABUAFgAXABQAGAAZABoAGgAZABsAGgAbABwAHQAcABsAHQAbAB4AHQAeAB8AGAAfABkAHQAfABgAIAAhAB0AIAAdACIAGAAiAB0AGAAjACIAGAAkACMAGAAlACQAJgAnACgAJgApACcAKgApACYAKgAmACsALAAqACsALAAtACoALgAvADAAMQAwAC8ALgAyAC8AMwAyAC4ANAA1ADYANAA3ADUAOAA5ADoAOAA7ADkAPAA9AD4APAA/AD0AQABBAEIAQABDAEEARABFAEYARABHAEUASABJAEoASABLAEkATABNAE4ATABPAE0AUABRAFIAUABTAFEAVABVAFYAVABXAFUAWABZAFoAWABbAFkAXABdAF4AXABfAF0AYABhAGIAYABjAGEAZABlAGYAZABnAGUAaABpAGoAaABrAGkA"),
+"material": SubResource("StandardMaterial3D_41had"),
+"name": "Atlas Texture",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 108,
+"vertex_data": PackedByteArray("AAAAAAJG///+/wAAAAD//wAAAAAAAP///v8AAAJG///+/wAA0OH//wAAAADQ4f//AAAAAP/////+/wAA/////////v8AAP//AAAAAAAA///+/wAAAAD//wAA//8AAP///v8AAP///78AAP//////v////v////+/AAAAAP///78AAP//AkaqKgAAAAAAAKoqAAD//wAAqioAAAAAAkaqKgAAAADQ4aoqAAD//9DhqioAAP////+qKgAAAAD//6oq///+/wJG/7/t7/7/7wb/v////v8AAP+/ERD//+8G/78AAP//AAD/vwAA//8CRv+/ERD//xM//7/t7/7/Ez//vxEQ///Q4f+/AAD//9Dh/78REP//8Uz/v+3v/v/xTP+/7e/+/9Dh/7////7/0OH/v/7/AAACRlTV///+/wAAVNX+/wAAAABU1f///v8CRlTV///+/9DhVNX+/wAA0OFU1f7/AAD//1TV///+////VNUAAP//////v+3v/v/Q4f+////+/////7////7/0OH/vxEQ///Q4f+/AAD//9Dh/78REP//0OH//+3vYDzQ4f//7e/+/9Dh//8REGA80OH//xEQ///vBv+/ERBgPBM//78REP//Ez//vxEQYDzvBv+/7e9gPO8GVNUREGA8Ez9U1REQYDzvBlTV7e9gPBM/VNXt7/7/Ez///+3vYDzvBv//7e/+/+8G///t72A8Ez///+3v/v/vBv+/ERBgPO8G/78REP//7wb/v+3vYDzvBv+/7e/+//FM/78REGA88Uz/vxEQ///xTP+/7e9gPPFM/78REP//Ez///+3vYDwTP///7e/+/xM///8REGA8Ez///xEQ///xTFTVERBgPNDhVNUREP//0OFU1REQYDzxTFTVERBgPNDh/7/t72A88Uz/v+3vYDzQ4f+/ERBgPPFM/7/t7/7/0OFU1e3vYDzxTFTV7e/+//FMVNXt72A80OFU1e3v/v+Et///ERBgPIS3///t72A8hLf//xEQ//+Et///7e/+/+WF//8REGA85YX//+3vYDzlhf//ERD//+WF///t7/7/hLcAABEQYDyEtwAAERD//4S3AADt72A8hLcAAO3v/v/lhQAAERBgPOWFAAAREP//5YUAAO3vYDzlhQAA/3//P/9//z//f/8//3//P/9//z//f/8//3//P/9//z//v/+//7//v/+//7//v/+//3//f/9//3//f/9//3//f1RVqqpUVaqqVFWqqlRVqqpUVamqVFWpqlRVqapUVaqq/v//f/7//3/+//9//v//f/7//3////9//v//f////3/+//9//v//f/7//3/+//9//v//f/7//3+qqlRVqqpUVaqqVFWqqlRVqqpVVaqqVVWqqlVVqqpUVf7//3/+//9//v//f/7//3/+//9//v//f/8//7//P/+//z//v/8//7//fwAA/38AAP9/AAD/fwAAVNWqKlTVqipU1aoqVNWqKv8//3//P/9//z//f/8//3//f/9//3//f/9//3//f/9//3//f/9//3//f/9//3//f/8//7//P/+//z//v/8//7+qqlRVqqpUVaqqVFWqqlRV////f////3////9/////f1TVVNVU1VTVVNVU1VTVVNX/f////3////9/////f/7//3/+//9//v//f////3/+//9//3//f/9//3//f/9//3//f/9//3//f/9//3//f/9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_lgnhw")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_m7u6t"]
+_surfaces = [{
+"aabb": AABB(-281.41595, 0, -89.15172, 281.41595, 32.909626, 178.30336),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAQADAAQAAwAAAAUAAwAFAAQABQAAAAIAAQAEAAYABgAEAAUAAgABAAYABgAFAAcABQACAAcAAgAGAAcA"),
+"name": "Atlas Texture",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAD///7///8AAP//AAD//wAAAAD/////AAAAAP//AAAAAAAAAAAAAAAA///+/wAAAAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_0f6uj"]
+resource_name = "blessing_Cube_034"
+_surfaces = [{
+"aabb": AABB(-281.41595, 0, -89.15172, 281.41595, 32.909626, 178.30336),
+"attribute_data": PackedByteArray("g75kep68cF+DvnBfnrxkeoa+bHOgvFhihr5YYqC8bHMbub1Rw6P/PBu5/zzDo71RoLxceIa+Z12Gvlx4oLxnXaC8bHOGvlhioLxYYoa+bHNzy+Z6r8DCha/A5npzy8KF"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_41had"),
+"name": "Atlas Texture",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP///7////7/////v///AAD///+/AAD//////7///wAA//9U1f///v8AAFTV//8AAAAAVNX///7///9U1f///v////+/AAD//wAA/7////7/AAD/vwAA//////+////+/wAA//8AAAAAAAD/////AAAAAP//AAD//wAA//8AAP////+qKgAAAAAAAKoqAAD//wAAqioAAAAA//+qKgAAAAAAAP////8AAP///////wAAAAD//wAAAAD//////3//f/9//3//f/9//3//f6qqVFWqqlRVqqpUVaqqVFX///9/////f////3////9//z//v/8//7//P/+//z//v1RVqqpUVaqqVFWqqlRVqqr/f/8//3//P/9//z//f/8/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_m7u6t")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_cvl2p"]
+_surfaces = [{
+"aabb": AABB(-281.41595, 0, -236.83879, 281.41595, 32.909626, 427.13455),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgABAAMAAgADAAQAAAACAAQAAQAFAAMABQAEAAMAAAAGAAEAAQAGAAUABQAGAAAAAAAEAAcABQAHAAQABQAAAAcA"),
+"name": "Atlas Texture",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("//8AAP//AAAAAP////8AAP///v///wAAAAD//wAAAAD///7/AAAAAAAAAAAAAAAAAAAAAP//AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_0wg7r"]
+resource_name = "blessing_Cube_044"
+_surfaces = [{
+"aabb": AABB(-281.41595, 0, -236.83879, 281.41595, 32.909626, 427.13455),
+"attribute_data": PackedByteArray("hr4EXqC81XegvARehr7VdzjLY4V1wF5rdcBjhTjLXmugvIV+hr5VV6C8VVeGvoV+CLn5gMWjg1IIuYNSxaP5gIa+hX6gvFVXhr5VV6C8hX6lvrBdwLyCd8C8sF2lvoJ3"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_41had"),
+"name": "Atlas Texture",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("//8AAP///78AAP//////v////v////+/AAAAAP///78AAAAAAAAAAP//AAD//wAA//8AAAAAAAAAAAAA//8AAAAA/////6oqAAAAAAAAqioAAP//AACqKgAAAAD//6oq///+/////78AAP//AAD/v////v8AAP+/AAD//////7///wAA//9U1f///v8AAFTV//8AAAAAVNX///7///9U1QAAAAAAAP/////+/wAA//8AAP//AAD/////AAAAAP///3//f/9//3//f/9//3//f/9//z//f/8//3//P/9//z9UVaqqVFWqqlRVqqpUVaqq////f////3////9/////f6qqVFWqqlRVqqpUVaqqVFX/P/+//z//v/8//7//P/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_cvl2p")
+
+[node name="Refrigerator" type="Node3D" unique_id=364855883]
+
+[node name="Fridge" type="MeshInstance3D" parent="." unique_id=1037123906]
+transform = Transform3D(0.01, 0, 0, 0, -4.3711387e-10, -0.01, 0, 0.01, -4.3711387e-10, 0, 0, 0)
+mesh = SubResource("ArrayMesh_8ge8r")
+
+[node name="Refrigerator Door" type="MeshInstance3D" parent="Fridge" unique_id=2120537913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.6908, 113.63065, -462.82922)
+mesh = SubResource("ArrayMesh_0f6uj")
+
+[node name="Refrigerator Door_001" type="MeshInstance3D" parent="Fridge" unique_id=1641475987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.6908, 113.63069, -136.83879)
+mesh = SubResource("ArrayMesh_0wg7r")
