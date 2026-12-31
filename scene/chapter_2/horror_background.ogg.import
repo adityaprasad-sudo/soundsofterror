@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://du7yxbgu3xser"
-path="res://.godot/imported/horror_background.ogg-9d4f88a75ebaf04f0be10f43558b15c8.oggvorbisstr"
+path="res://.godot/imported/horror_background.ogg-d1cd88ee189c20093d1d60b3da36e6f6.oggvorbisstr"
 
 [deps]
 
-source_file="res://scene/chapters/chapter_2/horror_background.ogg"
-dest_files=["res://.godot/imported/horror_background.ogg-9d4f88a75ebaf04f0be10f43558b15c8.oggvorbisstr"]
+source_file="res://scene/chapter_2/horror_background.ogg"
+dest_files=["res://.godot/imported/horror_background.ogg-d1cd88ee189c20093d1d60b3da36e6f6.oggvorbisstr"]
 
 [params]
 

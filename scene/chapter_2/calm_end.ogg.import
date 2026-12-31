@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://bxmechwo1e1bx"
-path="res://.godot/imported/calm_end.ogg-9aa170aa9ed5ce13a118fd6d0ca881db.oggvorbisstr"
+path="res://.godot/imported/calm_end.ogg-bfe86be42cd64db032164fe308240df5.oggvorbisstr"
 
 [deps]
 
-source_file="res://scene/chapters/chapter_2/calm_end.ogg"
-dest_files=["res://.godot/imported/calm_end.ogg-9aa170aa9ed5ce13a118fd6d0ca881db.oggvorbisstr"]
+source_file="res://scene/chapter_2/calm_end.ogg"
+dest_files=["res://.godot/imported/calm_end.ogg-bfe86be42cd64db032164fe308240df5.oggvorbisstr"]
 
 [params]
 

@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://cc6gwmwmo0m5x"]
 
 [ext_resource type="Texture2D" uid="uid://y3pqlf7n3mxs" path="res://assets/map1/FORESTmore_Image_0_6.webp" id="1_gdepy"]
-[ext_resource type="Script" uid="uid://fokieelttslw" path="res://scene/chapters/collision_maker.gd" id="1_uy5qc"]
+[ext_resource type="Script" uid="uid://fokieelttslw" path="res://scene/chapters_1/collision_maker.gd" id="1_uy5qc"]
 [ext_resource type="Texture2D" uid="uid://bu1xq6bwhtgah" path="res://assets/map1/FORESTmore_Image_1.webp" id="2_0crox"]
 [ext_resource type="Texture2D" uid="uid://cdngbk0wrnlj2" path="res://assets/map1/FORESTmore_Image_0_8.webp" id="3_a5aop"]
 [ext_resource type="Texture2D" uid="uid://cnsx0uxbn5ljg" path="res://assets/map1/FORESTmore_Image_1_7.webp" id="4_uy5qc"]
@@ -18,10 +18,10 @@
 [ext_resource type="Texture2D" uid="uid://bf7tws38drfwd" path="res://assets/map1/FORESTmore_Image_7.webp" id="15_1h4ve"]
 [ext_resource type="Texture2D" uid="uid://5dqg56hd3a4p" path="res://assets/map1/FORESTmore_Image_8.webp" id="16_dol47"]
 [ext_resource type="Texture2D" uid="uid://dkxhxlgwplwv3" path="res://assets/map1/FORESTmore_Image_15.webp" id="17_63cm6"]
-[ext_resource type="Script" uid="uid://cgv6tt5fn2x2" path="res://scene/chapters/open_chapter2.gd" id="18_2q2vg"]
+[ext_resource type="Script" uid="uid://cgv6tt5fn2x2" path="res://scene/chapter_2/open_chapter2.gd" id="18_2q2vg"]
 [ext_resource type="Texture2D" uid="uid://jxivw6xyjfdj" path="res://assets/map1/FORESTmore_Image_16.webp" id="18_ugfyi"]
 [ext_resource type="Texture2D" uid="uid://bmjnjoth6dvb3" path="res://assets/map1/FORESTmore_Image_17.webp" id="19_f30uj"]
-[ext_resource type="Script" uid="uid://d3s6s41omitva" path="res://scene/chapters/fencedoorleft_chapter2.gd" id="19_mn2o7"]
+[ext_resource type="Script" uid="uid://d3s6s41omitva" path="res://scene/chapter_2/fencedoorleft_chapter2.gd" id="19_mn2o7"]
 [ext_resource type="Texture2D" uid="uid://cycrnwn3528e0" path="res://assets/map1/FORESTmore_Image_12.webp" id="20_kpdiv"]
 [ext_resource type="Texture2D" uid="uid://b5n0n5yb1il6h" path="res://assets/map1/FORESTmore_Image_13.webp" id="21_l5jtb"]
 [ext_resource type="Texture2D" uid="uid://dij4blr6e7eew" path="res://assets/map1/FORESTmore_Image_14.webp" id="22_tcdkc"]
@@ -59,79 +59,79 @@
 [ext_resource type="Texture2D" uid="uid://4bjk8vjd3jn" path="res://assets/map1/FORESTmore_Image_0_61.webp" id="54_hfyly"]
 [ext_resource type="Texture2D" uid="uid://byqyyvhh8qhce" path="res://assets/map1/FORESTmore_Image_0_64.webp" id="55_vgk4h"]
 [ext_resource type="Texture2D" uid="uid://dlt6sjnqip2rw" path="res://assets/map1/FORESTmore_Image_1_63.webp" id="56_0enaw"]
-[ext_resource type="Script" uid="uid://d1o5sabbrrumv" path="res://scene/chapters/topdoorhorror_chapter2.gd" id="56_ksgdd"]
-[ext_resource type="Script" uid="uid://b8hbl2d3yqlwt" path="res://scene/chapters/fall_oftree_chapter2.gd" id="56_pbqlo"]
+[ext_resource type="Script" uid="uid://d1o5sabbrrumv" path="res://scene/chapter_2/topdoorhorror_chapter2.gd" id="56_ksgdd"]
+[ext_resource type="Script" uid="uid://b8hbl2d3yqlwt" path="res://scene/chapter_2/fall_oftree_chapter2.gd" id="56_pbqlo"]
 [ext_resource type="Texture2D" uid="uid://b5ob3ywy2rj7b" path="res://assets/map1/FORESTmore_Image_2_62.webp" id="57_v8x1y"]
 [ext_resource type="Texture2D" uid="uid://by3hqafpkvyme" path="res://assets/map1/FORESTmore_Image_0_67.webp" id="58_16k66"]
-[ext_resource type="Script" uid="uid://3t2wkj66f3j8" path="res://scene/chapters/ladderr_outside_chapter2.gd" id="59_epkad"]
+[ext_resource type="Script" uid="uid://3t2wkj66f3j8" path="res://scene/chapter_2/ladderr_outside_chapter2.gd" id="59_epkad"]
 [ext_resource type="Texture2D" uid="uid://4bpufophx1k3" path="res://assets/map1/FORESTmore_Image_1_66.webp" id="59_xvctj"]
 [ext_resource type="Texture2D" uid="uid://ctwrt5he0jd4n" path="res://assets/map1/FORESTmore_Image_2_65.webp" id="60_ge6nt"]
 [ext_resource type="Texture2D" uid="uid://ctrirk2ubolcl" path="res://assets/map1/FORESTmore_Image_0_17.webp" id="60_kpdiv"]
 [ext_resource type="Texture2D" uid="uid://cvninptvyhj5y" path="res://assets/map1/FORESTmore_Image_0_69.webp" id="61_440k8"]
 [ext_resource type="Texture2D" uid="uid://dq1b2iajy6yhr" path="res://assets/map1/FORESTmore_Image_1_68.webp" id="62_rf2qo"]
-[ext_resource type="Script" uid="uid://be0vpbsp0brkx" path="res://scene/chapters/ladder_inside_chapter2.gd" id="62_ws5aa"]
+[ext_resource type="Script" uid="uid://be0vpbsp0brkx" path="res://scene/chapter_2/ladder_inside_chapter2.gd" id="62_ws5aa"]
 [ext_resource type="Texture2D" uid="uid://byaeijbpscqbg" path="res://assets/map1/FORESTmore_Image_0_71.webp" id="63_mvhdj"]
 [ext_resource type="Texture2D" uid="uid://1mqd3n1s36am" path="res://assets/map1/FORESTmore_Image_0_70.webp" id="64_su0cy"]
 [ext_resource type="Texture2D" uid="uid://bycg35qu4dda3" path="res://assets/map1/FORESTmore_Image_6_73.webp" id="65_ct8tx"]
-[ext_resource type="Script" uid="uid://ntksispk12k8" path="res://scene/chapters/realbed_chapter2.gd" id="66_gdhr7"]
+[ext_resource type="Script" uid="uid://ntksispk12k8" path="res://scene/chapter_2/realbed_chapter2.gd" id="66_gdhr7"]
 [ext_resource type="Texture2D" uid="uid://dghqia2nk0p26" path="res://assets/map1/FORESTmore_Image_7_74.webp" id="66_l6bau"]
 [ext_resource type="Texture2D" uid="uid://2pog3m23i6xe" path="res://assets/map1/FORESTmore_Image_8_72.webp" id="67_2c556"]
 [ext_resource type="Texture2D" uid="uid://expc5yh7lfbq" path="res://assets/map1/FORESTmore_Image_3_76.webp" id="68_gsb1g"]
 [ext_resource type="Texture2D" uid="uid://beey6ijjyti7l" path="res://assets/map1/FORESTmore_Image_4_77.webp" id="69_6vfop"]
 [ext_resource type="Texture2D" uid="uid://bhwon2fy8rmyq" path="res://assets/map1/FORESTmore_Image_5_75.webp" id="70_c744i"]
 [ext_resource type="Texture2D" uid="uid://dd8u7qhdd5vyf" path="res://assets/map1/FORESTmore_Image_0_80.webp" id="71_khnkx"]
-[ext_resource type="Script" uid="uid://dn8l2oj0tnsee" path="res://scene/chapters/trash_chapter2.gd" id="71_kpdiv"]
+[ext_resource type="Script" uid="uid://dn8l2oj0tnsee" path="res://scene/chapter_2/trash_chapter2.gd" id="71_kpdiv"]
 [ext_resource type="Texture2D" uid="uid://cgjm823fmp33q" path="res://assets/map1/FORESTmore_Image_1_79.webp" id="72_v5awf"]
 [ext_resource type="Texture2D" uid="uid://wjjdj6xy8qaq" path="res://assets/map1/FORESTmore_Image_2_78.webp" id="73_4fv7u"]
-[ext_resource type="Script" uid="uid://drp50uoir646g" path="res://scene/chapters/boxes_chapter2.gd" id="73_63cm6"]
+[ext_resource type="Script" uid="uid://drp50uoir646g" path="res://scene/chapter_2/boxes_chapter2.gd" id="73_63cm6"]
 [ext_resource type="Texture2D" uid="uid://ckda02o8bvkhg" path="res://assets/map1/FORESTmore_Image_0_81.webp" id="74_oqemf"]
 [ext_resource type="Texture2D" uid="uid://bsfg7obtvmtlb" path="res://assets/map1/FORESTmore_bq_Rock_Basalt_Photoscan_A_Diffuse.jpg" id="75_008qj"]
-[ext_resource type="Script" uid="uid://g678p1mb3ns0" path="res://scene/chapters/flowerpot_chapter2.gd" id="75_dol47"]
-[ext_resource type="Script" uid="uid://ry2ika71j4p8" path="res://scene/chapters/chair_chapter2.gd" id="76_1h4ve"]
+[ext_resource type="Script" uid="uid://g678p1mb3ns0" path="res://scene/chapter_2/flowerpot_chapter2.gd" id="75_dol47"]
+[ext_resource type="Script" uid="uid://ry2ika71j4p8" path="res://scene/chapter_2/chair_chapter2.gd" id="76_1h4ve"]
 [ext_resource type="Texture2D" uid="uid://c7gwm8c2uawkg" path="res://assets/map1/FORESTmore_bq_Rock_Basalt_Photoscan_A_Normal.jpg" id="76_nf0ut"]
 [ext_resource type="Texture2D" uid="uid://dqm57fg5jlnvh" path="res://assets/map1/FORESTmore_Image_0.png" id="77_degj3"]
 [ext_resource type="PackedScene" uid="uid://cv4odct0sxfh6" path="res://assets/map1/speedbump_colourful.glb" id="78_se0xe"]
 [ext_resource type="Texture2D" uid="uid://u4kl8tmpbyd6" path="res://assets/textures/speedbreaker/plastered_wall_05_diff_1k.jpg" id="79_1kuas"]
-[ext_resource type="Script" uid="uid://d3hiu817td25a" path="res://scene/chapters/toolbox_chapter2.gd" id="79_6fnnj"]
+[ext_resource type="Script" uid="uid://d3hiu817td25a" path="res://scene/chapter_2/toolbox_chapter2.gd" id="79_6fnnj"]
 [ext_resource type="Texture2D" uid="uid://dgh8nnbv021pt" path="res://assets/map1/FORESTmore_bq_Grass_Diffuse.jpg" id="80_pm6pu"]
 [ext_resource type="Texture2D" uid="uid://cdpdr253hyhk2" path="res://assets/map1/FORESTmore_bq_Grass_Normal.jpg" id="81_g3oux"]
-[ext_resource type="Script" uid="uid://b2ay6e1sw0l28" path="res://scene/chapters/knifetable_chapter2.gd" id="82_kh3c6"]
+[ext_resource type="Script" uid="uid://b2ay6e1sw0l28" path="res://scene/chapter_2/knifetable_chapter2.gd" id="82_kh3c6"]
 [ext_resource type="PackedScene" uid="uid://c6i1t0xarxf7y" path="res://scene/assets/sketchfab_scene.tscn" id="82_lbdly"]
 [ext_resource type="PackedScene" uid="uid://c073p3jqy8op0" path="res://assets/treelog/log.glb" id="83_5hkfr"]
 [ext_resource type="PackedScene" uid="uid://dbic31j37qgh" path="res://assets/treelog/fence_wood.glb" id="84_lgcav"]
-[ext_resource type="Script" uid="uid://2yohmjvhctkb" path="res://scene/chapters/doorupperbalcony_chapter2.gd" id="85_4hhvk"]
+[ext_resource type="Script" uid="uid://2yohmjvhctkb" path="res://scene/chapter_2/doorupperbalcony_chapter2.gd" id="85_4hhvk"]
 [ext_resource type="PackedScene" uid="uid://cyrkqenpdwqne" path="res://assets/vehicles/1994_lexus_ls400_ucf10.glb" id="85_k06cv"]
-[ext_resource type="Script" uid="uid://ksg1l82dt6ju" path="res://scene/chapters/livingroomdoor_chapter2.gd" id="86_kh3c6"]
-[ext_resource type="Script" uid="uid://vh0shpqf4f8s" path="res://scene/chapters/frontdoor_chapter2.gd" id="87_6fnnj"]
+[ext_resource type="Script" uid="uid://ksg1l82dt6ju" path="res://scene/chapter_2/livingroomdoor_chapter2.gd" id="86_kh3c6"]
+[ext_resource type="Script" uid="uid://vh0shpqf4f8s" path="res://scene/chapter_2/frontdoor_chapter2.gd" id="87_6fnnj"]
 [ext_resource type="Script" uid="uid://dq4yngw13ia5i" path="res://scene/interactor.gd" id="87_a5aop"]
-[ext_resource type="Script" uid="uid://dadqn2tsugbmy" path="res://scene/chapters/fencedoorright_chapter2.gd" id="88_xcgy1"]
+[ext_resource type="Script" uid="uid://dadqn2tsugbmy" path="res://scene/chapter_2/fencedoorright_chapter2.gd" id="88_xcgy1"]
 [ext_resource type="FontFile" uid="uid://lg2al4xsy86m" path="res://font/font.ttf" id="89_2q2vg"]
-[ext_resource type="Script" uid="uid://cm8pi5dq4wg48" path="res://scene/chapters/hide_chapter2.gd" id="99_ugfyi"]
+[ext_resource type="Script" uid="uid://cm8pi5dq4wg48" path="res://scene/chapter_2/hide_chapter2.gd" id="99_ugfyi"]
 [ext_resource type="PackedScene" uid="uid://cc1m2a1obsyn4" path="res://addons/fpp/addons/fpc/character.tscn" id="101_kpdiv"]
-[ext_resource type="Script" uid="uid://cje4q6m0mfqt1" path="res://scene/chapters/camera_placing_chapter2.gd" id="102_ehdu8"]
-[ext_resource type="Script" uid="uid://dldf4d6b2012b" path="res://scene/chapters/camera11_chapter2.gd" id="103_ehdu8"]
-[ext_resource type="Script" uid="uid://cl3c3vuednig3" path="res://scene/chapters/camera22_chapter2.gd" id="104_ium2l"]
-[ext_resource type="Script" uid="uid://bcx57ww4a31am" path="res://scene/chapters/script_chapter2.gd" id="104_l5jtb"]
-[ext_resource type="Script" uid="uid://biuabw3ee88cg" path="res://scene/chapters/camera33_chapter2.gd" id="105_ws5aa"]
-[ext_resource type="AudioStream" uid="uid://qrswpo7be0i1" path="res://scene/chapters/horrrr.ogg" id="108_ct8tx"]
+[ext_resource type="Script" uid="uid://cje4q6m0mfqt1" path="res://scene/chapter_2/camera_placing_chapter2.gd" id="102_ehdu8"]
+[ext_resource type="Script" uid="uid://dldf4d6b2012b" path="res://scene/chapter_2/camera11_chapter2.gd" id="103_ehdu8"]
+[ext_resource type="Script" uid="uid://cl3c3vuednig3" path="res://scene/chapter_2/camera22_chapter2.gd" id="104_ium2l"]
+[ext_resource type="Script" uid="uid://bcx57ww4a31am" path="res://scene/chapter_2/script_chapter2.gd" id="104_l5jtb"]
+[ext_resource type="Script" uid="uid://biuabw3ee88cg" path="res://scene/chapter_2/camera33_chapter2.gd" id="105_ws5aa"]
+[ext_resource type="AudioStream" uid="uid://qrswpo7be0i1" path="res://scene/chapter_2/horrrr.ogg" id="108_ct8tx"]
 [ext_resource type="AudioStream" uid="uid://wvrg6cycbdvk" path="res://sounds/clicksound1.ogg" id="110_ium2l"]
-[ext_resource type="Script" uid="uid://drpx4k2piobb1" path="res://scene/chapters/chapter2scriptendtry_chapter2.gd" id="113_nqwq0"]
-[ext_resource type="AudioStream" uid="uid://cqel3f6kcpxaa" path="res://scene/chapters/sharp_scare.ogg" id="114_7nxy5"]
-[ext_resource type="AudioStream" uid="uid://cwfs342tsiuo3" path="res://scene/chapters/bush rustle.ogg" id="114_rf2qo"]
-[ext_resource type="AudioStream" uid="uid://du7yxbgu3xser" path="res://scene/chapters/horror_background.ogg" id="115_nqwq0"]
-[ext_resource type="AudioStream" uid="uid://bxmechwo1e1bx" path="res://scene/chapters/calm_end.ogg" id="116_42crh"]
-[ext_resource type="Script" uid="uid://dkrrao2pg2kve" path="res://scene/chapters/FOOTPRINTFOREST_chapter2.gd" id="116_gdhr7"]
-[ext_resource type="AudioStream" uid="uid://hyyhauu0e0u8" path="res://scene/chapters/call end.ogg" id="116_l6bau"]
-[ext_resource type="AudioStream" uid="uid://hu1aaujr65du" path="res://scene/chapters/call start.ogg" id="117_2c556"]
-[ext_resource type="Script" uid="uid://bjyoh7yoa8nhu" path="res://scene/chapters/FOOTPRINTGLASS_chapter2.gd" id="117_3ppgj"]
-[ext_resource type="AudioStream" uid="uid://d0nb8b816elbj" path="res://scene/chapters/sliding_chair.ogg" id="117_8vabn"]
-[ext_resource type="AudioStream" uid="uid://b8j25eg5baw8w" path="res://scene/chapters/knife_swirl.ogg" id="118_5ip6h"]
-[ext_resource type="Script" uid="uid://bgg7yupc3dq0q" path="res://scene/chapters/FOOOTPRINTOUT_chapter2.gd" id="118_6fkjx"]
-[ext_resource type="AudioStream" uid="uid://bfpy8yt4repa3" path="res://scene/chapters/fast_knocks.ogg" id="119_dlj85"]
-[ext_resource type="Texture2D" uid="uid://dt686nu8hjgd0" path="res://scene/chapters/png-clipart-shoe-footprint-big-footprints-text-logo-thumbnail.png" id="119_ybh20"]
-[ext_resource type="AudioStream" uid="uid://c1q114fwhuxgm" path="res://scene/chapters/door_open.ogg" id="120_4aref"]
-[ext_resource type="AudioStream" uid="uid://cvlxerkyyf8vr" path="res://scene/chapters/door_close.ogg" id="121_hpfnd"]
-[ext_resource type="AudioStream" uid="uid://bjkl1o5e16eyb" path="res://scene/chapters/cave_one.ogg" id="122_e8h78"]
+[ext_resource type="Script" uid="uid://drpx4k2piobb1" path="res://scene/chapter_2/chapter2scriptendtry_chapter2.gd" id="113_nqwq0"]
+[ext_resource type="AudioStream" uid="uid://cqel3f6kcpxaa" path="res://scene/chapter_2/sharp_scare.ogg" id="114_7nxy5"]
+[ext_resource type="AudioStream" uid="uid://cwfs342tsiuo3" path="res://sounds/bush rustle.ogg" id="114_rf2qo"]
+[ext_resource type="AudioStream" uid="uid://du7yxbgu3xser" path="res://scene/chapter_2/horror_background.ogg" id="115_nqwq0"]
+[ext_resource type="AudioStream" uid="uid://bxmechwo1e1bx" path="res://sounds/calm_end.ogg" id="116_42crh"]
+[ext_resource type="Script" uid="uid://dkrrao2pg2kve" path="res://scene/chapter_2/FOOTPRINTFOREST_chapter2.gd" id="116_gdhr7"]
+[ext_resource type="AudioStream" uid="uid://hyyhauu0e0u8" path="res://sounds/call end.ogg" id="116_l6bau"]
+[ext_resource type="AudioStream" uid="uid://hu1aaujr65du" path="res://sounds/call start.ogg" id="117_2c556"]
+[ext_resource type="Script" uid="uid://bjyoh7yoa8nhu" path="res://scene/chapter_2/FOOTPRINTGLASS_chapter2.gd" id="117_3ppgj"]
+[ext_resource type="AudioStream" uid="uid://d0nb8b816elbj" path="res://scene/chapter_2/sliding_chair.ogg" id="117_8vabn"]
+[ext_resource type="AudioStream" uid="uid://b8j25eg5baw8w" path="res://scene/chapter_2/knife_swirl.ogg" id="118_5ip6h"]
+[ext_resource type="Script" uid="uid://bgg7yupc3dq0q" path="res://scene/chapter_2/FOOOTPRINTOUT_chapter2.gd" id="118_6fkjx"]
+[ext_resource type="AudioStream" uid="uid://bfpy8yt4repa3" path="res://sounds/fast_knocks.ogg" id="119_dlj85"]
+[ext_resource type="Texture2D" uid="uid://dt686nu8hjgd0" path="res://scene/chapter_2/png-clipart-shoe-footprint-big-footprints-text-logo-thumbnail.png" id="119_ybh20"]
+[ext_resource type="AudioStream" uid="uid://c1q114fwhuxgm" path="res://sounds/door_open.ogg" id="120_4aref"]
+[ext_resource type="AudioStream" uid="uid://cvlxerkyyf8vr" path="res://sounds/door_close.ogg" id="121_hpfnd"]
+[ext_resource type="AudioStream" uid="uid://bjkl1o5e16eyb" path="res://sounds/cave_one.ogg" id="122_e8h78"]
 [ext_resource type="Shader" uid="uid://cvd0x7lon1ur6" path="res://addons/sky_3d/shaders/SkyMaterial.gdshader" id="129_xvctj"]
 [ext_resource type="Texture2D" uid="uid://cfqk60lpl5ljv" path="res://addons/sky_3d/assets/resources/SNoise.tres" id="130_ge6nt"]
 [ext_resource type="Texture2D" uid="uid://cecwdqjol0ckd" path="res://addons/sky_3d/assets/textures/noiseClouds.png" id="131_440k8"]
@@ -143,12 +143,12 @@
 [ext_resource type="Script" uid="uid://b4tkplvh7fq40" path="res://addons/sky_3d/src/SkyDome.gd" id="137_2c556"]
 [ext_resource type="Script" uid="uid://cjmkcj8hwm7ts" path="res://addons/sky_3d/src/TimeOfDay.gd" id="138_gsb1g"]
 [ext_resource type="PackedScene" uid="uid://whtp82t65v5i" path="res://assets/streetlamp/lamp.tscn" id="139_6vfop"]
-[ext_resource type="Script" uid="uid://dfx6p0pwbks48" path="res://scene/chapters/spotlightoptimization.gd" id="140_c744i"]
+[ext_resource type="Script" uid="uid://dfx6p0pwbks48" path="res://scene/chapters_1/spotlightoptimization.gd" id="140_c744i"]
 [ext_resource type="PackedScene" uid="uid://b0fx6bppp70yv" path="res://assets/kitchen/cabinet1.tscn" id="141_khnkx"]
 [ext_resource type="PackedScene" uid="uid://croesebjt0l15" path="res://assets/kitchen/oven.tscn" id="142_v5awf"]
 [ext_resource type="PackedScene" uid="uid://ccotwyimgkfxv" path="res://assets/kitchen/refrigerator.tscn" id="143_4fv7u"]
 [ext_resource type="PackedScene" uid="uid://c5jq4jd5xr03c" path="res://assets/kitchen/Lshapewithflaucet.tscn" id="144_oqemf"]
-[ext_resource type="Shader" uid="uid://dvvvyipsm134c" path="res://scene/chapters/chromaticabrevation.gdshader" id="145_ge6nt"]
+[ext_resource type="Shader" uid="uid://dvvvyipsm134c" path="res://scene/chapters_1/chromaticabrevation.gdshader" id="145_ge6nt"]
 [ext_resource type="PackedScene" uid="uid://bat0h5s3lfqru" path="res://addons/M.A.V.S/Vehicle/GT30/playercar.tscn" id="146_440k8"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f387f"]
@@ -5149,8 +5149,8 @@ shader_parameter/cirrus_absorption = 2.0
 shader_parameter/cirrus_sky_tint_fade = 0.5
 shader_parameter/cirrus_size = 1.0
 shader_parameter/cirrus_uv = Vector2(0.16, 0.11)
-shader_parameter/cirrus_position1 = Vector2(0.33000278, 1.2122855e-06)
-shader_parameter/cirrus_position2 = Vector2(0.33000278, 1.2122855e-06)
+shader_parameter/cirrus_position1 = Vector2(0.09556795, 3.5103747e-07)
+shader_parameter/cirrus_position2 = Vector2(0.09556795, 3.5103747e-07)
 shader_parameter/cirrus_texture = ExtResource("130_ge6nt")
 shader_parameter/cumulus_visible = true
 shader_parameter/cumulus_intensity = 0.715
@@ -5160,7 +5160,7 @@ shader_parameter/cumulus_absorption = 2.0
 shader_parameter/cumulus_noise_freq = 2.7
 shader_parameter/cumulus_sky_tint_fade = 0.0
 shader_parameter/cumulus_size = 0.5
-shader_parameter/cumulus_position = Vector2(1.6500682, 6.0606562e-06)
+shader_parameter/cumulus_position = Vector2(0.47781974, 1.7551874e-06)
 shader_parameter/cumulus_texture = ExtResource("131_440k8")
 shader_parameter/cumulus_partial_mie_phase = Vector3(0.957564, 1.042436, 0.412)
 shader_parameter/cumulus_mie_intensity = 1.0
@@ -11453,17 +11453,17 @@ mesh = SubResource("ArrayMesh_7edvv")
 [node name="intersection" parent="FORESTmore" unique_id=1833913524 instance=ExtResource("78_se0xe")]
 transform = Transform3D(0.21001115, 0, 0.34307176, 0, 1, 0, -0.10898716, 0, 0.6610769, 0.2375642, -0.027486473, 22.840275)
 
-[node name="speedbump_01a-material" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1897198797) index="0" unique_id=413872671]
+[node name="speedbump_01a-material" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1478828606) index="0" unique_id=1686243177]
 material_override = SubResource("StandardMaterial3D_bwobm")
 surface_material_override/0 = SubResource("StandardMaterial3D_f1sxd")
 
-[node name="speedbump_01a-material2" type="MeshInstance3D" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1897198797) index="1" unique_id=1515664216]
+[node name="speedbump_01a-material2" type="MeshInstance3D" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1478828606) index="1" unique_id=1515664216]
 transform = Transform3D(0.9877663, 0.1559428, -3.4626257e-17, -0.15594232, 0.98776656, 2.716342e-18, 3.462615e-17, 2.716395e-18, 1, -133.27441, -188.54517, -4.747493)
 material_override = SubResource("StandardMaterial3D_bwobm")
 mesh = SubResource("ArrayMesh_iwf4h")
 surface_material_override/0 = SubResource("StandardMaterial3D_f1sxd")
 
-[node name="speedbump_01a-material3" type="MeshInstance3D" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1897198797) index="2" unique_id=931301589]
+[node name="speedbump_01a-material3" type="MeshInstance3D" parent="FORESTmore/intersection/Sketchfab_model/Collada visual scene group/barrier_01a" parent_id_path=PackedInt32Array(1833913524, 1478828606) index="2" unique_id=931301589]
 transform = Transform3D(0.9877663, 0.15594292, -3.462631e-17, -0.15594232, 0.9877667, 2.7162758e-18, 3.462615e-17, 2.7164214e-18, 1, -122.03467, -193.58789, -9.834502)
 material_override = SubResource("StandardMaterial3D_bwobm")
 mesh = SubResource("ArrayMesh_iwf4h")
@@ -14217,7 +14217,7 @@ place = NodePath("../../CanvasLayer/camera123")
 [node name="camera333" type="CollisionShape3D" parent="StaticBody3D/StaticBody3D3" unique_id=429217328]
 shape = SubResource("BoxShape3D_lrrgt")
 
-[node name="Character" parent="." unique_id=1664366571 groups=["player"] instance=ExtResource("101_kpdiv")]
+[node name="Character" parent="." unique_id=1664366571 node_paths=PackedStringArray("hand", "raycast", "label") groups=["player"] instance=ExtResource("101_kpdiv")]
 transform = Transform3D(0.24813877, 0, 0.10642911, 0, 0.27, 0, -0.10642911, 0, 0.24813877, 4.906559, 0.14960885, -1.2497238)
 base_speed = 1.0
 sprint_speed = 2.0
@@ -14235,6 +14235,9 @@ controls = {
 }
 continuous_jumping = false
 view_tilting = true
+hand = NodePath("Head/Hand")
+raycast = NodePath("Head/Camera/RayCast3D")
+label = NodePath("../CanvasLayer/press")
 
 [node name="Camera" parent="Character/Head" parent_id_path=PackedInt32Array(1664366571, 1736064418) index="0" unique_id=428476260]
 transform = Transform3D(3.7037036, 0, 0, 0, 3.7037036, 0, 0, 0, 3.7037036, 0, 0, 0)
@@ -15644,7 +15647,7 @@ texture = ExtResource("119_ybh20")
 [node name="singlestreetlamp" parent="streetlaps" unique_id=2043287599 instance=ExtResource("139_6vfop")]
 transform = Transform3D(-0.275, 0, -2.4041263e-08, 0, 0.275, 0, 2.4041263e-08, 0, -0.275, 2.276231, 0.04448712, -10.848558)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp/lightsocket" parent_id_path=PackedInt32Array(2043287599, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp/lightsocket" parent_id_path=PackedInt32Array(2043287599, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -15653,7 +15656,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp4" parent="streetlaps" unique_id=2010461075 instance=ExtResource("139_6vfop")]
 transform = Transform3D(-0.26994747, 0, 0.052472465, 0, 0.275, 0, -0.052472465, 0, -0.26994747, 1.4734323, 0.04448712, -6.160403)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp4/lightsocket" parent_id_path=PackedInt32Array(2010461075, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp4/lightsocket" parent_id_path=PackedInt32Array(2010461075, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -15662,7 +15665,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp6" parent="streetlaps" unique_id=4257771 instance=ExtResource("139_6vfop")]
 transform = Transform3D(-0.26994747, 0, 0.052472465, 0, 0.275, 0, -0.052472465, 0, -0.26994747, -1.1540768, 0.04448712, 0.0364846)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp6/lightsocket" parent_id_path=PackedInt32Array(4257771, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp6/lightsocket" parent_id_path=PackedInt32Array(4257771, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -15671,7 +15674,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp8" parent="streetlaps" unique_id=54625760 instance=ExtResource("139_6vfop")]
 transform = Transform3D(-0.26994747, 0, 0.052472465, 0, 0.275, 0, -0.052472465, 0, -0.26994747, -3.8747144, 0.04448712, 7.652232)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp8/lightsocket" parent_id_path=PackedInt32Array(54625760, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp8/lightsocket" parent_id_path=PackedInt32Array(54625760, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -15680,7 +15683,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp10" parent="streetlaps" unique_id=1043706104 instance=ExtResource("139_6vfop")]
 transform = Transform3D(-0.25841546, 0, -0.09405553, 0, 0.275, 0, 0.09405553, 0, -0.25841546, -2.732576, 0.04448712, 17.36642)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp10/lightsocket" parent_id_path=PackedInt32Array(1043706104, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp10/lightsocket" parent_id_path=PackedInt32Array(1043706104, 1242214781) index="0" unique_id=937557498]
 light_energy = 6.608
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15691,7 +15694,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp13" parent="streetlaps" unique_id=957054611 instance=ExtResource("139_6vfop")]
 transform = Transform3D(-0.25841546, 0, -0.09405553, 0, 0.275, 0, 0.09405553, 0, -0.25841546, 0.47807872, -0.1, 26.042301)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp13/lightsocket" parent_id_path=PackedInt32Array(957054611, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp13/lightsocket" parent_id_path=PackedInt32Array(957054611, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15702,7 +15705,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp15" parent="streetlaps" unique_id=1315417784 instance=ExtResource("139_6vfop")]
 transform = Transform3D(-0.25841546, 0, -0.09405553, 0, 0.275, 0, 0.09405553, 0, -0.25841546, 1.6938914, -0.1, 33.35372)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp15/lightsocket" parent_id_path=PackedInt32Array(1315417784, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp15/lightsocket" parent_id_path=PackedInt32Array(1315417784, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15713,7 +15716,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp17" parent="streetlaps" unique_id=1058540455 instance=ExtResource("139_6vfop")]
 transform = Transform3D(-0.24716836, 0, 0.12055203, 0, 0.275, 0, -0.12055203, 0, -0.24716836, -0.22166312, -0.1, 40.74692)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp17/lightsocket" parent_id_path=PackedInt32Array(1058540455, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp17/lightsocket" parent_id_path=PackedInt32Array(1058540455, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15724,7 +15727,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp19" parent="streetlaps" unique_id=1282026967 instance=ExtResource("139_6vfop")]
 transform = Transform3D(-0.24716836, 0, 0.12055203, 0, 0.275, 0, -0.12055203, 0, -0.24716836, -3.2077057, -0.1, 47.55878)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp19/lightsocket" parent_id_path=PackedInt32Array(1282026967, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp19/lightsocket" parent_id_path=PackedInt32Array(1282026967, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15735,7 +15738,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp21" parent="streetlaps" unique_id=396912028 instance=ExtResource("139_6vfop")]
 transform = Transform3D(-0.27473825, 0, -0.011995352, 0, 0.275, 0, 0.011995352, 0, -0.27473825, -4.3712606, -0.1, 57.080803)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp21/lightsocket" parent_id_path=PackedInt32Array(396912028, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp21/lightsocket" parent_id_path=PackedInt32Array(396912028, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15746,7 +15749,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp23" parent="streetlaps" unique_id=823137239 instance=ExtResource("139_6vfop")]
 transform = Transform3D(-0.27473825, 0, -0.011995352, 0, 0.275, 0, 0.011995352, 0, -0.27473825, -0.7724266, -0.1, 67.01037)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp23/lightsocket" parent_id_path=PackedInt32Array(823137239, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp23/lightsocket" parent_id_path=PackedInt32Array(823137239, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15757,7 +15760,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp11" parent="streetlaps" unique_id=2030047475 instance=ExtResource("139_6vfop")]
 transform = Transform3D(0.24502677, 0, 0.12484738, 0, 0.275, 0, -0.12484738, 0, 0.24502677, 0.5001707, 0, 21.518822)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp11/lightsocket" parent_id_path=PackedInt32Array(2030047475, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp11/lightsocket" parent_id_path=PackedInt32Array(2030047475, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15768,7 +15771,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp14" parent="streetlaps" unique_id=778123684 instance=ExtResource("139_6vfop")]
 transform = Transform3D(0.26624057, 0, 0.068854496, 0, 0.275, 0, -0.068854496, 0, 0.26624057, 3.027534, -0.1, 29.43265)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp14/lightsocket" parent_id_path=PackedInt32Array(778123684, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp14/lightsocket" parent_id_path=PackedInt32Array(778123684, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15779,7 +15782,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp16" parent="streetlaps" unique_id=170924230 instance=ExtResource("139_6vfop")]
 transform = Transform3D(0.25758484, 0, -0.096307024, 0, 0.275, 0, 0.096307024, 0, 0.25758484, 2.8213654, -0.1, 37.375507)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp16/lightsocket" parent_id_path=PackedInt32Array(170924230, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp16/lightsocket" parent_id_path=PackedInt32Array(170924230, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15790,7 +15793,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp18" parent="streetlaps" unique_id=1059917657 instance=ExtResource("139_6vfop")]
 transform = Transform3D(0.25758484, 0, -0.096307024, 0, 0.275, 0, 0.096307024, 0, 0.25758484, 0.14255571, -0.1, 44.74456)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp18/lightsocket" parent_id_path=PackedInt32Array(1059917657, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp18/lightsocket" parent_id_path=PackedInt32Array(1059917657, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15801,7 +15804,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp20" parent="streetlaps" unique_id=277687281 instance=ExtResource("139_6vfop")]
 transform = Transform3D(0.25758484, 0, -0.096307024, 0, 0.275, 0, 0.096307024, 0, 0.25758484, -2.4473953, -0.1, 52.3883)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp20/lightsocket" parent_id_path=PackedInt32Array(277687281, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp20/lightsocket" parent_id_path=PackedInt32Array(277687281, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15812,7 +15815,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp22" parent="streetlaps" unique_id=1368400891 instance=ExtResource("139_6vfop")]
 transform = Transform3D(0.26367542, 0, 0.07810421, 0, 0.275, 0, -0.07810421, 0, 0.26367542, -1.1868944, -0.1, 62.5168)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp22/lightsocket" parent_id_path=PackedInt32Array(1368400891, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp22/lightsocket" parent_id_path=PackedInt32Array(1368400891, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 shadow_enabled = true
 distance_fade_enabled = true
@@ -15823,7 +15826,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp2" parent="streetlaps" unique_id=1786952176 instance=ExtResource("139_6vfop")]
 transform = Transform3D(0.275, 0, 0, 0, 0.275, 0, 0, 0, 0.275, 3.4295807, 0.04448712, -13.58949)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp2/lightsocket" parent_id_path=PackedInt32Array(1786952176, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp2/lightsocket" parent_id_path=PackedInt32Array(1786952176, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 distance_fade_begin = 30.0
@@ -15833,7 +15836,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp3" parent="streetlaps" unique_id=1482268795 instance=ExtResource("139_6vfop")]
 transform = Transform3D(0.26353872, 0, -0.0785643, 0, 0.275, 0, 0.0785643, 0, 0.26353872, 3.6736336, 0.04448712, -8.28486)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp3/lightsocket" parent_id_path=PackedInt32Array(1482268795, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp3/lightsocket" parent_id_path=PackedInt32Array(1482268795, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -15842,7 +15845,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp5" parent="streetlaps" unique_id=527565409 instance=ExtResource("139_6vfop")]
 transform = Transform3D(0.23791665, 0, -0.13791546, 0, 0.275, 0, 0.13791546, 0, 0.23791665, 1.887, 0, -2.2909727)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp5/lightsocket" parent_id_path=PackedInt32Array(527565409, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp5/lightsocket" parent_id_path=PackedInt32Array(527565409, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -15851,7 +15854,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp7" parent="streetlaps" unique_id=999537325 instance=ExtResource("139_6vfop")]
 transform = Transform3D(0.23791665, 0, -0.13791546, 0, 0.275, 0, 0.13791546, 0, 0.23791665, -1.0386277, 0, 4.036626)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp7/lightsocket" parent_id_path=PackedInt32Array(999537325, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp7/lightsocket" parent_id_path=PackedInt32Array(999537325, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
@@ -15861,7 +15864,7 @@ script = ExtResource("140_c744i")
 transform = Transform3D(0.27270958, 0, 0.03541879, 0, 0.275, 0, -0.03541879, 0, 0.27270958, -2.2699947, 0, 12.19212)
 visible = false
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp9/lightsocket" parent_id_path=PackedInt32Array(165109517, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp9/lightsocket" parent_id_path=PackedInt32Array(165109517, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 distance_fade_enabled = true
 distance_fade_begin = 0.0
@@ -15871,7 +15874,7 @@ script = ExtResource("140_c744i")
 [node name="singlestreetlamp12" parent="streetlaps" unique_id=537213270 instance=ExtResource("139_6vfop")]
 transform = Transform3D(0.27270958, 0, 0.03541879, 0, 0.275, 0, -0.03541879, 0, 0.27270958, -2.2699947, 0, 12.19212)
 
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp12/lightsocket" parent_id_path=PackedInt32Array(537213270, 263482062) index="0" unique_id=937557498]
+[node name="SpotLight3D" parent="streetlaps/singlestreetlamp12/lightsocket" parent_id_path=PackedInt32Array(537213270, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
 spot_range = 6.2635174
 spot_angle_attenuation = 13.4543495

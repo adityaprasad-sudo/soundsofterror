@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://bfpy8yt4repa3"
-path="res://.godot/imported/fast_knocks.ogg-ada012b93c9be70fbb0067c0e6414ee1.oggvorbisstr"
+path="res://.godot/imported/fast_knocks.ogg-21078612d83e312551ee847299f597a4.oggvorbisstr"
 
 [deps]
 
-source_file="res://scene/chapters/chapter_2/fast_knocks.ogg"
-dest_files=["res://.godot/imported/fast_knocks.ogg-ada012b93c9be70fbb0067c0e6414ee1.oggvorbisstr"]
+source_file="res://scene/chapter_2/fast_knocks.ogg"
+dest_files=["res://.godot/imported/fast_knocks.ogg-21078612d83e312551ee847299f597a4.oggvorbisstr"]
 
 [params]
 

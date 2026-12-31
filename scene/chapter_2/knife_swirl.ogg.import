@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://b8j25eg5baw8w"
-path="res://.godot/imported/knife_swirl.ogg-e279a43118ee9fe517e27fba752a7d30.oggvorbisstr"
+path="res://.godot/imported/knife_swirl.ogg-a21451847ee8a1d9e5b3f2c3e84688b3.oggvorbisstr"
 
 [deps]
 
-source_file="res://scene/chapters/chapter_2/knife_swirl.ogg"
-dest_files=["res://.godot/imported/knife_swirl.ogg-e279a43118ee9fe517e27fba752a7d30.oggvorbisstr"]
+source_file="res://scene/chapter_2/knife_swirl.ogg"
+dest_files=["res://.godot/imported/knife_swirl.ogg-a21451847ee8a1d9e5b3f2c3e84688b3.oggvorbisstr"]
 
 [params]
 

@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://cqel3f6kcpxaa"
-path="res://.godot/imported/sharp_scare.ogg-030b85e7b9909d2edebec93a9931b515.oggvorbisstr"
+path="res://.godot/imported/sharp_scare.ogg-dfe1a03892d423ffa62e8cfff64e9d1e.oggvorbisstr"
 
 [deps]
 
-source_file="res://scene/chapters/chapter_2/sharp_scare.ogg"
-dest_files=["res://.godot/imported/sharp_scare.ogg-030b85e7b9909d2edebec93a9931b515.oggvorbisstr"]
+source_file="res://scene/chapter_2/sharp_scare.ogg"
+dest_files=["res://.godot/imported/sharp_scare.ogg-dfe1a03892d423ffa62e8cfff64e9d1e.oggvorbisstr"]
 
 [params]
 

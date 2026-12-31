@@ -68,7 +68,7 @@ enum steering_type {DEFAULT, OSH_QRD_STEERING} # Types of steering system that c
 @export var rare_bumper_location : Marker3D # Location where our Rare Bumper will be placed
 @export var spoiler_location : Marker3D # Location where spoiler will be added to the car
 @export var no_default_spoiler : bool = false # This checks if car has a stock spoiler and if not then first part in spoiler array will always be skipped
-
+var cameraholder: Node3D = null
 @export_subgroup("Bodymod ID's")
 # Here are the ID's for all the mods that are in our mod list file, 0 means stock parts for the car
 @export var hood_mod : int = 0
@@ -178,7 +178,10 @@ func assign_vehicle() -> void:
 	energy = max_energy # We set vehicle energy to its max limit soo it is full
 	nos_in_tank = nos_tank[nos_tier] # We set our NOS tank to its limit
 	if is_multiplayer_authority(): # Adds minimap and camera only on a clienside for each player, to prevent from issues in multiplayer
-		self.add_child(camera_scene.instantiate()) # Adds preloaded and instantiated camera scene to our car
+		var spawned_cam = camera_scene.instantiate()
+		self.add_child(spawned_cam)
+		cameraholder = spawned_cam.get_node("Cam_Holder")
+		 # Adds preloaded and instantiated camera scene to our car
 # This will make our Debug hud visible or not
 	remote_transformer.remote_path = remote_transformer.get_parent().get_node("Camera_Anchor").get_path() # Since our camera is added via code and not attached to vehicle by default, we reference its first node to RemoteTransform3D node which allow us to rotate it while driving
 	engine_sound.playing = true

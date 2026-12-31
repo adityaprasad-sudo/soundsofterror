@@ -1,18 +1,7 @@
-# COPYRIGHT Colormatic Studios
-# MIT license
-# Quality Godot First Person Controller v2
-
-
 extends CharacterBody3D
 
-
-#region Character Export Group
-
-## The settings for the character's movement and feel.
 @export_category("Character")
-## The speed that the character moves at without crouching or sprinting.
 @export var base_speed : float = 3.0
-## The speed that the character moves at when sprinting.
 @export var sprint_speed : float = 6.0
 ## The speed that the character moves at when crouching.
 @export var crouch_speed : float = 1.0
@@ -113,10 +102,13 @@ extends CharacterBody3D
 @export var pausing_enabled : bool = true
 ## Use with caution.
 @export var gravity_enabled : bool = true
+@export var flashlight : Node3D = null
 
-#endregion
+var yaw : float = 0.0
+var pitch : float = 0.0
+@export var flashsensi = 0.5
 
-#region Member Variable Initialization
+
 
 # These are variables used in this script that don't need to be exposed in the editor.
 var speed : float = base_speed
@@ -137,16 +129,10 @@ var input_dir : Vector2 = Vector2.ZERO
 # Whether or not the player is moving
 var moving : bool = false
 
-#endregion
-
-
-
-#region Main Control Flow
-
 func _ready() -> void:
 	# It is safe to comment this line if your game doesn't start with the mouse captured
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-
+	default_rot = flashlight.rotation
 	# If the controller is rotated in a certain direction for game design purposes, redirect this rotation into the head.
 	HEAD.rotation.y = rotation.y
 	rotation.y = 0
@@ -166,7 +152,10 @@ func _process(_delta : float) -> void:
 	labelshow()
 	if pausing_enabled:
 		_handle_pausing()
-
+	yaw = lerp(yaw, 0.0, 8.0 * _delta)
+	pitch = lerp(pitch, 0.0, 8.0 * _delta)
+	flashlight.rotation.y = default_rot.y - yaw
+	flashlight.rotation.x = default_rot.x - pitch
 	_update_debug_menu_per_frame()
 
 
@@ -201,7 +190,7 @@ func _physics_process(delta : float) -> void:
 	if jump_animation:
 		_play_jump_animation()
 
-	_update_debug_menu_per_tick()
+
 
 	was_on_floor = is_on_floor() # This must always be at the end of physics_process
 
@@ -277,12 +266,46 @@ func _handle_head_rotation(delta : float) -> void:
 		HEAD.rotation_degrees.z = lerpf(
 			HEAD.rotation_degrees.z,
 			target_tilt,
-			1.0 - exp(-12.0 * delta) # Change -12.0 to adjust tilt responsiveness: lower is floatier, higher is snappier
+			1.0 - exp(-12.0 * delta)
 		)
 
 	mouse_input = Vector2.ZERO
 	HEAD.rotation_degrees.x = clamp(HEAD.rotation_degrees.x, -90, 90)
+@export var hand : Marker3D
 
+
+var slots : Array[RigidBody3D] = [null, null]
+var actslot : int = 0
+func pickupitem(item: RigidBody3D) -> void: #working on hopes and prayers
+	var empslot := slots.find(null)
+	if empslot == -1:
+		return
+	item.freeze_mode = RigidBody3D.FREEZE_MODE_KINEMATIC
+	item.freeze = true
+	item.get_node("CollisionShape3D").disabled = true
+	item.reparent(hand)
+	item.position = Vector3.ZERO
+	item.rotation = Vector3.ZERO
+	slots[empslot] = item
+	equipslot(empslot)
+func equipslot(index: int) -> void:
+	actslot = index
+	for i in range(slots.size()):
+		if slots[i] != null:
+			slots[i].visible = (i == actslot)
+
+func dropitem() -> void:
+	var item := slots[actslot]
+	if item == null:
+		return
+
+	item.reparent(get_tree().current_scene)
+	item.global_position = hand.global_position - hand.global_transform.basis.z * 0.5
+	item.get_node("CollisionShape3D").disabled = false
+	item.freeze = false
+	item.visible = true
+
+	slots[actslot] = null
 
 func _check_controls() -> void: # If you add a control, you might want to add a check for it here.
 	# The actions are being disabled so the engine doesn't halt the entire game in debug mode
@@ -313,7 +336,7 @@ func _check_controls() -> void: # If you add a control, you might want to add a 
 
 #endregion
 
-#region State Handling
+
 
 func _handle_state(moving : bool) -> void:
 	if sprint_enabled:
@@ -449,23 +472,23 @@ func _update_debug_menu_per_frame() -> void:
 	$UserInterface/DebugPanel.add_property("State", status, 4)
 
 
-func _update_debug_menu_per_tick() -> void:
-	if !$UserInterface/DebugPanel.visible: return
 
-	# Big thanks to github.com/LorenzoAncora for the concept of the improved debug values
-	$UserInterface/DebugPanel.add_property("Speed", snappedf(current_speed, 0.001), 1)
-	$UserInterface/DebugPanel.add_property("Target speed", speed, 2)
-	var cv : Vector3 = get_real_velocity()
-	var vd : Array[float] = [
-		snappedf(cv.x, 0.001),
-		snappedf(cv.y, 0.001),
-		snappedf(cv.z, 0.001)
-	]
-	var readable_velocity : String = "X: " + str(vd[0]) + " Y: " + str(vd[1]) + " Z: " + str(vd[2])
-	$UserInterface/DebugPanel.add_property("Velocity", readable_velocity, 3)
+var default_rot : Vector3
 
-
+	
 func _unhandled_input(event : InputEvent) -> void:
+	if event is InputEventKey and event.pressed:
+		if event.keycode == KEY_1:
+			equipslot(0)
+		elif event.keycode == KEY_2:
+			equipslot(1)
+		elif event.keycode == KEY_G:
+			dropitem()
+	if event is InputEventMouseButton and event.pressed:
+		if event.button_index == MOUSE_BUTTON_WHEEL_UP:
+			equipslot(wrapi(actslot + 1, 0, slots.size()))
+		elif event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
+			equipslot(wrapi(actslot - 1, 0, slots.size()))
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		mouse_input = event.screen_relative
 	# Toggle debug menu
@@ -474,7 +497,11 @@ func _unhandled_input(event : InputEvent) -> void:
 			# Where we're going, we don't need InputMap
 			if event.keycode == 4194338: # F7
 				$UserInterface/DebugPanel.visible = !$UserInterface/DebugPanel.visible
-
+	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		yaw = clamp(yaw - event.screen_relative.x * flashsensi, deg_to_rad(-15), deg_to_rad(15))
+		pitch = clamp(pitch - event.screen_relative.y * flashsensi, deg_to_rad(-15), deg_to_rad(15))
+		flashlight.rotation.y = default_rot.y - yaw
+		flashlight.rotation.x = default_rot.x - pitch
 #endregion
 
 #region Misc Functions

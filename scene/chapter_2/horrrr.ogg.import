@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://qrswpo7be0i1"
-path="res://.godot/imported/horrrr.ogg-1102afbaac81c6ba179de539d998cd1f.oggvorbisstr"
+path="res://.godot/imported/horrrr.ogg-d9172deacfbe6a053d4796f968ca7c32.oggvorbisstr"
 
 [deps]
 
-source_file="res://scene/chapters/chapter_2/horrrr.ogg"
-dest_files=["res://.godot/imported/horrrr.ogg-1102afbaac81c6ba179de539d998cd1f.oggvorbisstr"]
+source_file="res://scene/chapter_2/horrrr.ogg"
+dest_files=["res://.godot/imported/horrrr.ogg-d9172deacfbe6a053d4796f968ca7c32.oggvorbisstr"]
 
 [params]
 

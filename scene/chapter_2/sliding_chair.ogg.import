@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://d0nb8b816elbj"
-path="res://.godot/imported/sliding_chair.ogg-ccfdff76f49cef2613bc05d059d18569.oggvorbisstr"
+path="res://.godot/imported/sliding_chair.ogg-7ae1b717108bcbd104379e7f2b10eb62.oggvorbisstr"
 
 [deps]
 
-source_file="res://scene/chapters/chapter_2/sliding_chair.ogg"
-dest_files=["res://.godot/imported/sliding_chair.ogg-ccfdff76f49cef2613bc05d059d18569.oggvorbisstr"]
+source_file="res://scene/chapter_2/sliding_chair.ogg"
+dest_files=["res://.godot/imported/sliding_chair.ogg-7ae1b717108bcbd104379e7f2b10eb62.oggvorbisstr"]
 
 [params]
 

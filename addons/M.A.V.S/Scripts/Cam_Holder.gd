@@ -11,6 +11,9 @@ extends Node3D
 @export var orbit_smoothness : float = 5.0 # How smooth it rotates when moved manually
 @export var auto_reset_delay : float = 1.0 # Seconds before reset starts
 @export var auto_reset_speed : float = 2 # How fast it resets
+@export var looksmooth : float = 5.0
+var looktarget: Node3D
+var defaultbasics : Basis
 
 var current_cam : int = 0 # Current camera position
 var cam_rot_x : float = 0.0 # Rotation in X axis applied by gamepad
@@ -30,7 +33,23 @@ func _ready() -> void:
 	if hood != null:
 		current_cam = 1
 		switch_camera.call_deferred()
-
+var lastrotation : Quaternion
+func startlook(target: Node3D):
+	var cam := get_viewport().get_camera_3d()
+	if cam:
+		lastrotation = cam.quaternion
+	looktarget = target
+func stoplook() -> void:
+	looktarget = null
+	var cam := get_viewport().get_camera_3d()
+	if cam:
+		create_tween().tween_property(cam, "quaternion",lastrotation, 0.5)
+func _process(delta: float) -> void:
+	if looktarget != null:
+		var cam := get_viewport().get_camera_3d()
+		if cam:
+			var target_basis := cam.global_transform.looking_at(looktarget.global_position, Vector3.UP).basis.orthonormalized()
+			cam.global_basis = cam.global_basis.orthonormalized().slerp(target_basis, 4.0 * delta)
 func _physics_process(delta: float) -> void:
 	var vehicle = cam_parent.get_parent() # Reference to our vehicle itself
 
@@ -39,7 +58,12 @@ func _physics_process(delta: float) -> void:
 	velocity.y = 0 # We don't care about Y movement soo keep it 0
 	var forward_dir = vehicle.global_transform.basis.z # Gets the direction of the vehicle, always make it towards +Z
 	var moving_reverse = forward_dir.dot(velocity) < -1  # dot < -1 = moving forward, -1 is here to prevent camera seizures when on handbrake
-	
+	if Chapter1Variables.lookatcar:
+		if looktarget != null:
+			var target_transform := camera.global_transform.looking_at(looktarget.global_position, Vector3.UP)
+			camera.global_basis = camera.global_basis.slerp(target_transform.basis, looksmooth * delta)
+		else:
+			camera.basis = camera.basis.slerp(defaultbasics, looksmooth * delta)
 
 	# Input for Orbital camera movement "Applies only for behind cams"
 	if current_cam != 2: # Ignore if camer is placed on the hood
@@ -96,7 +120,12 @@ func _physics_process(delta: float) -> void:
 		# Smoothing out camera soo it moves smooth
 		current_rot.y += delta_y * 0.1  # We adjust it to be smooth
 		cam_parent.rotation = current_rot # Apply rotation to the camera
-		
+		if looktarget != null:
+			print("Looking at: ", looktarget.name, " | current_cam: ", current_cam)
+			var active_cam := get_viewport().get_camera_3d()
+			if active_cam:
+				var target_basis := active_cam.global_transform.looking_at(looktarget.global_position, Vector3.UP).basis.orthonormalized()
+				active_cam.global_basis = active_cam.global_basis.orthonormalized().slerp(target_basis, looksmooth * delta)
 # We run this on input event
 # This is here to change cameras
 func _input(event):
@@ -131,6 +160,8 @@ func switch_camera():
 			camera.reparent(hood) # Parent camera to the hood marker
 			camera.global_position = hood.global_position # Sets position of camera to hood marker
 			camera.rotation_degrees.x = hood.rotation_degrees.x # Resets camera degrees to face forward
-			camera.rotation_degrees.y = 180.0 # Flips camera, otherwise it will be facing the windshield
+			camera.rotation_degrees.y = 180.0
+			defaultbasics = camera.basis # Flips camera, otherwise it will be facing the windshield
 			camera.rotation_degrees.z = 0.0
 			camera.make_current()
+			
