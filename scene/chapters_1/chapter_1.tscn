@@ -23,6 +23,7 @@
 [ext_resource type="Texture2D" uid="uid://cldf8q5ykcb35" path="res://assets/bridge/american_road_bridge_12.jpg" id="21_5sjie"]
 [ext_resource type="Texture2D" uid="uid://thbu3cp7qb1l" path="res://assets/bridge/american_road_bridge_13.png" id="22_ewnha"]
 [ext_resource type="Texture2D" uid="uid://b45ip2pildkvb" path="res://assets/bridge/american_road_bridge_14.png" id="23_yatst"]
+[ext_resource type="Script" uid="uid://c2b7exochcd3f" path="res://scene/scripts/pickup.gd" id="24_5xeok"]
 [ext_resource type="Texture2D" uid="uid://cycrnwn3528e0" path="res://assets/map1/FORESTmore_Image_12.webp" id="24_wsanw"]
 [ext_resource type="Texture2D" uid="uid://b5n0n5yb1il6h" path="res://assets/map1/FORESTmore_Image_13.webp" id="25_6eda6"]
 [ext_resource type="Texture2D" uid="uid://dij4blr6e7eew" path="res://assets/map1/FORESTmore_Image_14.webp" id="26_moumn"]
@@ -60,7 +61,7 @@
 [ext_resource type="Texture2D" uid="uid://cdpdr253hyhk2" path="res://assets/map1/FORESTmore_bq_Grass_Normal.jpg" id="58_wj5ux"]
 [ext_resource type="PackedScene" uid="uid://c073p3jqy8op0" path="res://assets/treelog/log.glb" id="59_ptm3q"]
 [ext_resource type="PackedScene" uid="uid://dbic31j37qgh" path="res://assets/treelog/fence_wood.glb" id="60_lta76"]
-[ext_resource type="PackedScene" uid="uid://c6i1t0xarxf7y" path="res://scene/assets/sketchfab_scene.tscn" id="61_eul8s"]
+[ext_resource type="PackedScene" uid="uid://c6i1t0xarxf7y" path="res://assets/speedbreaker/sketchfab_scene.tscn" id="61_eul8s"]
 [ext_resource type="Texture2D" uid="uid://ctrirk2ubolcl" path="res://assets/map1/FORESTmore_Image_0_17.webp" id="62_6gn2l"]
 [ext_resource type="Texture2D" uid="uid://dqa6vb2ynnhfx" path="res://assets/map1/FORESTmore_Image_0_49.webp" id="63_tvxqy"]
 [ext_resource type="Texture2D" uid="uid://dwxsc5rdvtbw1" path="res://assets/map1/FORESTmore_Image_3_48.webp" id="64_o2c73"]
@@ -145,6 +146,9 @@
 [ext_resource type="Script" uid="uid://crkepxufkwo1p" path="res://scene/scripts/dialoguetypewriteer.gd" id="143_xj6lw"]
 [ext_resource type="Script" uid="uid://b0awpkcyn67q1" path="res://scene/chapters_1/dialogues.gd" id="144_65h3o"]
 [ext_resource type="Shader" uid="uid://dvvvyipsm134c" path="res://scene/chapters_1/chromaticabrevation.gdshader" id="145_o10qv"]
+[ext_resource type="PackedScene" uid="uid://bg6drggrfagk6" path="res://assets/map1/minimap/map.tscn" id="147_5xeok"]
+[ext_resource type="Script" uid="uid://d4fioxfh1a1ux" path="res://scene/chapters_1/map.gd" id="148_12b7y"]
+[ext_resource type="AudioStream" uid="uid://mkyxswijqktd" path="res://sounds/horrorrealization.mp3" id="149_bhry5"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_inkgm"]
 shader = ExtResource("2_pq5gr")
@@ -175,7 +179,7 @@ shader_parameter/moon_texture_flip_u = false
 shader_parameter/moon_texture_flip_v = false
 shader_parameter/moon_size = 0.07
 shader_parameter/atm_moon_mie_tint = Color(0.137255, 0.184314, 0.292196, 1)
-shader_parameter/atm_moon_mie_intensity = 0.28921176478266714
+shader_parameter/atm_moon_mie_intensity = 0.28921173870563505
 shader_parameter/atm_moon_partial_mie_phase = Vector3(0.36, 1.64, 1.6)
 shader_parameter/starmap_color = Color(0.709804, 0.709804, 0.709804, 0.854902)
 shader_parameter/starmap_texture = ExtResource("8_ss4r1")
@@ -199,8 +203,8 @@ shader_parameter/cirrus_absorption = 2.0
 shader_parameter/cirrus_sky_tint_fade = 0.5
 shader_parameter/cirrus_size = 1.0
 shader_parameter/cirrus_uv = Vector2(0.16, 0.11)
-shader_parameter/cirrus_position1 = Vector2(0.8725693, 3.2049043e-06)
-shader_parameter/cirrus_position2 = Vector2(0.8725693, 3.2049043e-06)
+shader_parameter/cirrus_position1 = Vector2(0.3701555, 5.2973075e-05)
+shader_parameter/cirrus_position2 = Vector2(0.3701555, 5.2973075e-05)
 shader_parameter/cirrus_texture = ExtResource("3_5xeok")
 shader_parameter/cumulus_visible = true
 shader_parameter/cumulus_intensity = 0.715
@@ -210,7 +214,7 @@ shader_parameter/cumulus_absorption = 2.0
 shader_parameter/cumulus_noise_freq = 2.7
 shader_parameter/cumulus_sky_tint_fade = 0.0
 shader_parameter/cumulus_size = 0.5
-shader_parameter/cumulus_position = Vector2(4.3643923, 1.6029071e-05)
+shader_parameter/cumulus_position = Vector2(72.10113, 0.00026363376)
 shader_parameter/cumulus_texture = ExtResource("4_12b7y")
 shader_parameter/cumulus_partial_mie_phase = Vector3(0.957564, 1.042436, 0.412)
 shader_parameter/cumulus_mie_intensity = 1.0
@@ -10431,6 +10435,9 @@ shader = ExtResource("145_o10qv")
 shader_parameter/offset_image = SubResource("GradientTexture2D_7ispu")
 shader_parameter/strength = 0.6
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_bhry5"]
+size = Vector3(5.309265, 2.4541016, 4.135742)
+
 [node name="chapter1" type="Node3D" unique_id=2096731063 node_paths=PackedStringArray("player", "vehicle", "dialogue", "dialoguetext")]
 script = ExtResource("1_s5u2f")
 player = NodePath("Character")
@@ -10491,7 +10498,7 @@ day = 2
 year = 2026
 
 [node name="Playercar" parent="." unique_id=639259667 node_paths=PackedStringArray("tire_points") groups=["Vehicle"] instance=ExtResource("12_huey0")]
-transform = Transform3D(-0.9979481, 0, 0.06402903, 0, 1, 0, -0.06402903, 0, -0.9979481, 0.91973287, 0.42199638, 0.5733635)
+transform = Transform3D(-0.9979481, 0, 0.06402903, 0, 1, 0, -0.06402903, 0, -0.9979481, 0.51240826, 0.42199638, -0.24058484)
 mass = 120.0
 center_of_mass_mode = 1
 veh_name = "Playervehicle"
@@ -10499,6 +10506,7 @@ is_current_veh = true
 steering_model = 1
 steering_acceleration = 1.38
 steering_return_speed = 1.83
+engine_pitch_modifier = 100.0
 shifter = true
 gear_ratio = [0.0, 12.5, 10.5, 8.9, 8.2, 7.6]
 differential = [0.0, 48.0, 43.0, 38.6, 34.7, 32.5]
@@ -10506,6 +10514,7 @@ reverse_ratio = 5.0
 ratio_limiter = [700, 920, 1100, 1500]
 max_rpm = 110.0
 shiftdelay = 0.3
+maxsteer = 60
 accelerationvalue = 0.512
 nos_tier = 3
 max_energy = 80.0
@@ -19507,6 +19516,10 @@ transform = Transform3D(0.91547954, 0, -0.4023645, 0, 1, 0, 0.4023645, 0, 0.9154
 transform = Transform3D(-0.020992814, -0.59835774, 0.80095315, -0.013760297, 0.80122745, 0.5982016, -0.9996846, 0.0015364848, -0.025053173, 0.16444659, -0.2686585, -0.010966778)
 shape = SubResource("BoxShape3D_6tpwk")
 
+[node name="Flashlight" type="RigidBody3D" parent="map" unique_id=666053004]
+transform = Transform3D(-0.15450048, 0, -0.9879927, 0, 1, 0, 0.9879927, 0, -0.15450048, 2.8289175, 0.036431015, -7.207551)
+script = ExtResource("24_5xeok")
+
 [node name="streetlaps" type="Node3D" parent="." unique_id=494315384]
 
 [node name="singlestreetlamp" parent="streetlaps" unique_id=2043287599 instance=ExtResource("102_0v3dm")]
@@ -19689,7 +19702,7 @@ spot_angle_attenuation = 13.4543495
 script = ExtResource("103_wptmr")
 
 [node name="singlestreetlamp2" parent="streetlaps" unique_id=860033480 instance=ExtResource("102_0v3dm")]
-transform = Transform3D(0.275, 0, 0, 0, 0.275, 0, 0, 0, 0.275, 3.4295807, 0.04448712, -13.58949)
+transform = Transform3D(0.275, 0, 0, 0, 0.275, 0, 0, 0, 0.275, 4.335689, 0.04448712, -11.283467)
 
 [node name="SpotLight3D" parent="streetlaps/singlestreetlamp2/lightsocket" parent_id_path=PackedInt32Array(860033480, 1242214781) index="0" unique_id=937557498]
 light_energy = 3.518
@@ -21019,6 +21032,21 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+
+[node name="map2" parent="." unique_id=286349728 instance=ExtResource("147_5xeok")]
+transform = Transform3D(-0.08464085, -0.0030601665, 0.0071806274, -0.0064374316, 0.07158907, -0.045371428, -0.0044142385, -0.045723535, -0.07151835, 4.286522, 0.31351167, -11.3884325)
+
+[node name="map" type="Area3D" parent="map2" unique_id=1704637592 node_paths=PackedStringArray("dialogue", "horrorbeat")]
+script = ExtResource("148_12b7y")
+dialogue = NodePath("../../Dialogues/GridContainer/RichTextLabel")
+horrorbeat = NodePath("../AudioStreamPlayer")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="map2/map" unique_id=1414894385]
+transform = Transform3D(0.9999957, 3.4831464e-07, 3.054738e-07, -4.1164458e-07, 0.99999964, -2.1457672e-06, -2.1606684e-07, 2.115965e-06, 0.9999989, -2.1546135, 0.7270279, 1.3112946)
+shape = SubResource("BoxShape3D_bhry5")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="map2" unique_id=1554574020]
+stream = ExtResource("149_bhry5")
 
 [connection signal="timeout" from="Dialogues/GridContainer/RichTextLabel/Timer" to="Dialogues/GridContainer/RichTextLabel" method="_on_timer_timeout"]
 

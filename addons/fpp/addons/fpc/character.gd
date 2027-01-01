@@ -132,7 +132,8 @@ var moving : bool = false
 func _ready() -> void:
 	# It is safe to comment this line if your game doesn't start with the mouse captured
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-	default_rot = flashlight.rotation
+	if flashlight:
+		default_rot = flashlight.rotation
 	# If the controller is rotated in a certain direction for game design purposes, redirect this rotation into the head.
 	HEAD.rotation.y = rotation.y
 	rotation.y = 0
@@ -154,8 +155,9 @@ func _process(_delta : float) -> void:
 		_handle_pausing()
 	yaw = lerp(yaw, 0.0, 8.0 * _delta)
 	pitch = lerp(pitch, 0.0, 8.0 * _delta)
-	flashlight.rotation.y = default_rot.y - yaw
-	flashlight.rotation.x = default_rot.x - pitch
+	if flashlight:
+		flashlight.rotation.y = default_rot.y - yaw
+		flashlight.rotation.x = default_rot.x - pitch
 	_update_debug_menu_per_frame()
 
 
@@ -500,8 +502,9 @@ func _unhandled_input(event : InputEvent) -> void:
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		yaw = clamp(yaw - event.screen_relative.x * flashsensi, deg_to_rad(-15), deg_to_rad(15))
 		pitch = clamp(pitch - event.screen_relative.y * flashsensi, deg_to_rad(-15), deg_to_rad(15))
-		flashlight.rotation.y = default_rot.y - yaw
-		flashlight.rotation.x = default_rot.x - pitch
+		if flashlight:
+			flashlight.rotation.y = default_rot.y - yaw
+			flashlight.rotation.x = default_rot.x - pitch
 #endregion
 
 #region Misc Functions

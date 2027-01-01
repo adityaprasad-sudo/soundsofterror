@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://hutuis63hgev" path="res://addons/fpp/addons/fpc/character.gd" id="1_0t4e8"]
 [ext_resource type="Script" uid="uid://dgfl3skp075ft" path="res://addons/fpp/addons/fpc/EditorModule.gd" id="3_v3ckk"]
 [ext_resource type="Script" uid="uid://u5u7xxlvmcxx" path="res://addons/fpp/addons/fpc/debug.gd" id="3_x1wcc"]
-[ext_resource type="PackedScene" uid="uid://do3uru2q7kqkk" path="res://assets/flashlight/flashlight.glb" id="4_n3ls2"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kp17n"]
 albedo_color = Color(0.909804, 0.596078, 0, 1)
@@ -391,7 +390,7 @@ HEADBOB_ANIMATION = NodePath("Head/HeadbobAnimation")
 JUMP_ANIMATION = NodePath("Head/JumpAnimation")
 CROUCH_ANIMATION = NodePath("CrouchAnimation")
 COLLISION_MESH = NodePath("Collision")
-flashlight = NodePath("Head/Flashlight")
+flashlight = NodePath("")
 flashsensi = 0.01
 
 [node name="Mesh" type="MeshInstance3D" parent="." unique_id=537830521]
@@ -417,17 +416,6 @@ blend_times = [&"RESET", &"RESET", 0.5, &"RESET", &"walk", 0.5, &"walk", &"RESET
 [node name="JumpAnimation" type="AnimationPlayer" parent="Head" unique_id=1967753992]
 libraries/ = SubResource("AnimationLibrary_qeg5r")
 speed_scale = 4.0
-
-[node name="Flashlight" type="Node3D" parent="Head" unique_id=1974825675]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45231226, -0.21113396, -0.56508434)
-
-[node name="Sketchfab_Scene" parent="Head/Flashlight" unique_id=1085031208 instance=ExtResource("4_n3ls2")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
-
-[node name="SpotLight3D" type="SpotLight3D" parent="Head/Flashlight" unique_id=472498917]
-transform = Transform3D(1, -9.0887955e-09, -9.553425e-10, 9.0887955e-09, 0.9781443, 0.20792735, -9.553425e-10, -0.20792735, 0.9781443, 0, 0, 0)
-spot_range = 3.0166883
-spot_angle = 33.595486
 
 [node name="Hand" type="Marker3D" parent="Head" unique_id=1672700809]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45231226, -0.21113396, -0.56508434)

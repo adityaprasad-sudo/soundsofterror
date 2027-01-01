@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bhfqba7m84ji0"
+path="res://.godot/imported/neb (@nebpwr) - Be Sincere (prod. Ultimis).mp3-8e455d40524f68f015eb9bfaa5261dc6.mp3str"
+
+[deps]
+
+source_file="res://sounds/radio/neb (@nebpwr) - Be Sincere (prod. Ultimis).mp3"
+dest_files=["res://.godot/imported/neb (@nebpwr) - Be Sincere (prod. Ultimis).mp3-8e455d40524f68f015eb9bfaa5261dc6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

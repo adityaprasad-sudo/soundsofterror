@@ -22,10 +22,25 @@ var cam_current_x : float = 0.0 # Smoothing and actuall rotation for orbital cam
 var cam_current_y : float = 0.0 # Smoothing and actuall rotation for orbital camera Y
 var time_since_input : float = 0.0 # Delay timer before camera possitione itself back again
 @onready var hood = cam_parent.get_parent().hood_cam # Reference to Hood camera location in the car
+@export var musesensi : float = 0.0025
+@export var maxyaw : float = 100.0
+@export var maxpitch : float = 45.0
 
-const X_SMOOTHNESS : float = 2.0 # Smoothing for manual camera rotation
-
-
+var cam_yaw : float = 0.0
+var cam_pitch : float = 0.0
+const X_SMOOTHNESS : float = 2.0
+var baserot: Vector3
+var idk = false
+func _input(event: InputEvent) -> void:
+	if looktarget != null or current_cam != 2:
+		return
+	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		if camera == null:
+			return
+		cam_yaw = clampf(cam_yaw - event.screen_relative.x * musesensi, deg_to_rad(-maxyaw), deg_to_rad(maxyaw))
+		cam_pitch = clampf(cam_pitch - event.screen_relative.y * musesensi, deg_to_rad(-maxpitch), deg_to_rad(maxpitch))
+		camera.rotation.y = baserot.y + cam_yaw
+		camera.rotation.x = baserot.x + cam_pitch
 func _ready() -> void:
 	if cam_parent.get_parent().is_truck:
 		self.position = Vector3(0, 3.0, 0)
@@ -41,6 +56,8 @@ func startlook(target: Node3D):
 	looktarget = target
 func stoplook() -> void:
 	looktarget = null
+	cam_yaw = 0.0
+	cam_pitch = 0.0
 	var cam := get_viewport().get_camera_3d()
 	if cam:
 		create_tween().tween_property(cam, "quaternion",lastrotation, 0.5)
@@ -62,8 +79,6 @@ func _physics_process(delta: float) -> void:
 		if looktarget != null:
 			var target_transform := camera.global_transform.looking_at(looktarget.global_position, Vector3.UP)
 			camera.global_basis = camera.global_basis.slerp(target_transform.basis, looksmooth * delta)
-		else:
-			camera.basis = camera.basis.slerp(defaultbasics, looksmooth * delta)
 
 	# Input for Orbital camera movement "Applies only for behind cams"
 	if current_cam != 2: # Ignore if camer is placed on the hood
@@ -128,9 +143,7 @@ func _physics_process(delta: float) -> void:
 				active_cam.global_basis = active_cam.global_basis.orthonormalized().slerp(target_basis, looksmooth * delta)
 # We run this on input event
 # This is here to change cameras
-func _input(event):
-	if event.is_action_pressed("camera"): # Run function when camera switch button is pressed
-		switch_camera()
+
 
 func switch_camera():
 	current_cam = (current_cam + 1) % 3 # Clamp numper of cameras between 0 - 2
@@ -161,7 +174,10 @@ func switch_camera():
 			camera.global_position = hood.global_position # Sets position of camera to hood marker
 			camera.rotation_degrees.x = hood.rotation_degrees.x # Resets camera degrees to face forward
 			camera.rotation_degrees.y = 180.0
-			defaultbasics = camera.basis # Flips camera, otherwise it will be facing the windshield
+			defaultbasics = camera.basis
+			baserot = camera.rotation
+			cam_yaw = 0.0
+			cam_pitch = 0.0 # Flips camera, otherwise it will be facing the windshield
 			camera.rotation_degrees.z = 0.0
 			camera.make_current()
 			

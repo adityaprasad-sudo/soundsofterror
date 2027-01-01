@@ -32,7 +32,7 @@ enum steering_type {DEFAULT, OSH_QRD_STEERING} # Types of steering system that c
 @export_subgroup("Particles settings")
 @export var smoke_particles : Array [GPUParticles3D] # Array of our particle nodes for easy access
 @export var skidmarks_particle : Array [GPUParticles3D] # Array of our skid marks nodes for easy access
-
+@export var initialaccelerate : AudioStreamPlayer3D
 @export_subgroup("Colour settings")
 @export var allow_color_change : bool = true # We check if Player is allowed to change vehicle colour or not, you can restrict some vehicle from their colour to be changed if necessary
 @export var material_id : int = 1 # This determines which overrided material we wanna change colour of, my vehicles have 2 materials "0: for windows and details, and 1: for actuall body colour of the vehicle" this way we determine which material we wanna change and prevent from changing wrong material 
@@ -206,7 +206,7 @@ func assign_vehicle() -> void:
 
 # Everything that is triggered on Physical CPU Ticks
 func _physics_process(delta: float) -> void:
-	
+
 	var speed_xz # Our Speed variable reference
 	var rpm # RPM reference
 	var rpm_calclated # Calculated RPM reference
@@ -244,7 +244,6 @@ func _physics_process(delta: float) -> void:
 		rpm = rpm_wheel.get_rpm() # Gets RPM from our selected wheel
 		rpm_calclated = clamp(rpm, -max_rpm * gear_ratio[gear], max_rpm * gear_ratio[gear]) # Gets our RPM and calculate it to have max negative RPM and positive RPM to limit our geabox and overall power
 		
-
 		
 
 		
@@ -658,6 +657,8 @@ func entercar():
 	currentplayer.COLLISION_MESH.disabled = true
 	currentplayer.CAMERA.current = false
 	is_current_veh = true
+	if engine_sound and not engine_sound.playing:
+		engine_sound.play()
 	if not invehicle:
 		assign_vehicle()
 		invehicle = true
@@ -669,6 +670,8 @@ func exitcar():
 	if currentplayer == null:
 		return
 	doorclose.play()
+	if engine_sound || engine_sound.playing:
+		engine_sound.stop()
 	is_current_veh = false
 	engine_force = 0.0
 	brake = 5.0

@@ -12,4 +12,8 @@ var hover : bool = false
 var carvisiblecollide : bool = false
 var lookatcar : bool = false
 var inspectcarwindow : bool = false
+var checkoutmap : bool = true
 var dialoguetext : RichTextLabel = null
+func _process(delta: float) -> void:
+	if(checkoutmap == false):
+		evidence += evidence

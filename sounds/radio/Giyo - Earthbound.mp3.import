@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://qji3xja58bu2"
+path="res://.godot/imported/Giyo - Earthbound.mp3-97c421029cec27324fa3ba8d145f53f1.mp3str"
+
+[deps]
+
+source_file="res://sounds/radio/Giyo - Earthbound.mp3"
+dest_files=["res://.godot/imported/Giyo - Earthbound.mp3-97c421029cec27324fa3ba8d145f53f1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

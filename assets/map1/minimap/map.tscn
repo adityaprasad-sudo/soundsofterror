@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bg6drggrfagk6"]
+
+[ext_resource type="PackedScene" uid="uid://pxls6bu211v3" path="res://assets/map1/minimap/map.glb" id="1_f1lig"]
+[ext_resource type="Texture2D" uid="uid://b428j121t0svl" path="res://assets/map1/minimap/map_minimap.png" id="2_1tnpd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_blvua"]
+resource_name = "Material.001"
+cull_mode = 2
+albedo_texture = ExtResource("2_1tnpd")
+metallic = 0.82
+roughness = 0.45
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_hxnvo"]
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2, 1e-05, 2),
+"format": 34896613377,
+"index_count": 6,
+"index_data": PackedByteArray(0, 0, 1, 0, 2, 0, 0, 0, 3, 0, 1, 0),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 255, 255, 0, 0, 0, 0, 0, 0, 255, 255, 0, 0, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_a4iy5"]
+resource_name = "map_Plane"
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2, 1e-05, 2),
+"attribute_data": PackedByteArray(0, 0, 255, 255, 255, 255, 0, 0, 255, 255, 255, 255, 0, 0, 0, 0),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray(0, 0, 1, 0, 2, 0, 0, 0, 3, 0, 1, 0),
+"material": SubResource("StandardMaterial3D_blvua"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray(0, 0, 0, 0, 255, 255, 255, 191, 255, 255, 0, 0, 0, 0, 255, 191, 255, 255, 0, 0, 255, 255, 255, 191, 0, 0, 0, 0, 0, 0, 255, 191, 255, 255, 255, 127, 255, 255, 255, 127, 255, 255, 255, 127, 255, 255, 255, 127)
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_hxnvo")
+
+[node name="map" unique_id=286349728 instance=ExtResource("1_f1lig")]
+
+[node name="Plane" parent="." index="0" unique_id=1956339738]
+mesh = SubResource("ArrayMesh_a4iy5")

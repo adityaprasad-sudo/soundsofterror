@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cmhu6sfavwa0g"
+path="res://.godot/imported/Cartoon, Jéja - On & On (feat. Daniel Levi).mp3-ea46563655eaf85785a4553c1669bbe4.mp3str"
+
+[deps]
+
+source_file="res://sounds/radio/Cartoon, Jéja - On & On (feat. Daniel Levi).mp3"
+dest_files=["res://.godot/imported/Cartoon, Jéja - On & On (feat. Daniel Levi).mp3-ea46563655eaf85785a4553c1669bbe4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

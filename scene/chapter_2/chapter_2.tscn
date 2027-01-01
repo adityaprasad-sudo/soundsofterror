@@ -96,7 +96,7 @@
 [ext_resource type="Texture2D" uid="uid://dgh8nnbv021pt" path="res://assets/map1/FORESTmore_bq_Grass_Diffuse.jpg" id="80_pm6pu"]
 [ext_resource type="Texture2D" uid="uid://cdpdr253hyhk2" path="res://assets/map1/FORESTmore_bq_Grass_Normal.jpg" id="81_g3oux"]
 [ext_resource type="Script" uid="uid://b2ay6e1sw0l28" path="res://scene/chapter_2/knifetable_chapter2.gd" id="82_kh3c6"]
-[ext_resource type="PackedScene" uid="uid://c6i1t0xarxf7y" path="res://scene/assets/sketchfab_scene.tscn" id="82_lbdly"]
+[ext_resource type="PackedScene" uid="uid://c6i1t0xarxf7y" path="res://assets/speedbreaker/sketchfab_scene.tscn" id="82_lbdly"]
 [ext_resource type="PackedScene" uid="uid://c073p3jqy8op0" path="res://assets/treelog/log.glb" id="83_5hkfr"]
 [ext_resource type="PackedScene" uid="uid://dbic31j37qgh" path="res://assets/treelog/fence_wood.glb" id="84_lgcav"]
 [ext_resource type="Script" uid="uid://2yohmjvhctkb" path="res://scene/chapter_2/doorupperbalcony_chapter2.gd" id="85_4hhvk"]
