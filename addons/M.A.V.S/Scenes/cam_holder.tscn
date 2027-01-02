@@ -29,7 +29,7 @@ fov = 80.0
 near = 0.005
 
 [node name="insideraycaster" type="RayCast3D" parent="Cam_Holder/Cam_Pose/Springarm_Positioner/P_Cam" unique_id=2072042815 node_paths=PackedStringArray("label")]
-transform = Transform3D(1, 4.657963e-11, -4.132398e-09, -4.1280437e-09, -0.036010444, -0.99935144, -1.9535307e-10, 0.99935144, -0.036010444, -1.17508545e-08, 0.003368318, -0.17370498)
+transform = Transform3D(1, 4.6583182e-11, -4.1323975e-09, -4.1280437e-09, -0.036010444, -0.99935144, -1.9535662e-10, 0.99935144, -0.036010444, -2.8413956e-08, 0.0033683777, 0.016898632)
 exclude_parent = false
 collision_mask = 63
 collide_with_areas = true

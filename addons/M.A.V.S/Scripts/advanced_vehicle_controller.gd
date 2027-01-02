@@ -51,7 +51,7 @@ enum steering_type {DEFAULT, OSH_QRD_STEERING} # Types of steering system that c
 @export var key_camera : String = "Camera Change"
 @export var key_reset : String = "Reset"
 @export var key_nitro : String = "Nitro"
-
+@export var label : Label
 @export_subgroup("Custom Gears") # Additional Action mappings specific to each gear if one wants to add shifter to the game
 @export var key_gear_1 : String
 @export var key_gear_2 : String
@@ -642,10 +642,8 @@ func puncture_wheels() -> void:
 var currentplayer: CharacterBody3D = null
 var invehicle : bool = false
 
-func interact() -> void:
-	if not is_current_veh:
-		entercar()
-		get_viewport().set_input_as_handled()
+
+	
 func entercar():
 	currentplayer = get_tree().get_first_node_in_group("player")
 	dooropen.play()
@@ -683,6 +681,11 @@ func exitcar():
 	currentplayer = null
 
 func _unhandled_input(event: InputEvent) -> void:
-	if is_current_veh == true and event.is_action_pressed("interact"):
+	if is_current_veh == true and event.is_action_pressed("entervehicle"):
+		Chapter1Variables.iscurrentcar = false
 		exitcar()
+	elif not is_current_veh and event.is_action_pressed("entervehicle"):
+		Chapter1Variables.iscurrentcar = true
+		entercar()
+		get_viewport().set_input_as_handled()	
 				

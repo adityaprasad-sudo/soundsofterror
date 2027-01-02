@@ -203,8 +203,8 @@ shader_parameter/cirrus_absorption = 2.0
 shader_parameter/cirrus_sky_tint_fade = 0.5
 shader_parameter/cirrus_size = 1.0
 shader_parameter/cirrus_uv = Vector2(0.16, 0.11)
-shader_parameter/cirrus_position1 = Vector2(0.3701555, 5.2973075e-05)
-shader_parameter/cirrus_position2 = Vector2(0.3701555, 5.2973075e-05)
+shader_parameter/cirrus_position1 = Vector2(0.1996697, 7.334198e-07)
+shader_parameter/cirrus_position2 = Vector2(0.1996697, 7.334198e-07)
 shader_parameter/cirrus_texture = ExtResource("3_5xeok")
 shader_parameter/cumulus_visible = true
 shader_parameter/cumulus_intensity = 0.715
@@ -214,7 +214,7 @@ shader_parameter/cumulus_absorption = 2.0
 shader_parameter/cumulus_noise_freq = 2.7
 shader_parameter/cumulus_sky_tint_fade = 0.0
 shader_parameter/cumulus_size = 0.5
-shader_parameter/cumulus_position = Vector2(72.10113, 0.00026363376)
+shader_parameter/cumulus_position = Vector2(0.998282, 3.6667725e-06)
 shader_parameter/cumulus_texture = ExtResource("4_12b7y")
 shader_parameter/cumulus_partial_mie_phase = Vector3(0.957564, 1.042436, 0.412)
 shader_parameter/cumulus_mie_intensity = 1.0
@@ -10538,6 +10538,15 @@ surface_material_override/0 = null
 [node name="bmw_m5_09_wheel_wheel_tire__rim_0" parent="Playercar/RBWheel/leftwheelfront" parent_id_path=PackedInt32Array(639259667, 1267492941) index="2" unique_id=301608544]
 surface_material_override/0 = null
 
+[node name="Grocerybag" parent="Playercar/Area3D/grocerybags" parent_id_path=PackedInt32Array(639259667, 1156920014) index="0" unique_id=1399953558]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14647673, -0.05838251, -0.14224017)
+
+[node name="Grocerybag2" parent="Playercar/Area3D/grocerybags" parent_id_path=PackedInt32Array(639259667, 1156920014) index="1" unique_id=1607421080]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.03779156, -0.05838251, -0.1422401)
+
+[node name="Grocerybag3" parent="Playercar/Area3D/grocerybags" parent_id_path=PackedInt32Array(639259667, 1156920014) index="2" unique_id=577169150]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.084521845, -0.05838251, -0.14224023)
+
 [node name="Character" parent="." unique_id=1664366571 node_paths=PackedStringArray("hand", "raycast", "label") groups=["player"] instance=ExtResource("13_6olt8")]
 transform = Transform3D(0.24813877, 0, 0.10642911, 0, 0.27, 0, -0.10642911, 0, 0.24813877, 1.9682689, 0.25291067, -0.8817196)
 base_speed = 1.0
@@ -10564,15 +10573,31 @@ label = NodePath("../interacthint/press")
 [node name="Camera" parent="Character/Head" parent_id_path=PackedInt32Array(1664366571, 1736064418) index="0" unique_id=428476260]
 transform = Transform3D(3.7037036, 0, 0, 0, 3.7037036, 0, 0, 0, 3.7037036, 0, 0, 0)
 
-[node name="RayCast3D" type="RayCast3D" parent="Character/Head/Camera" index="0" unique_id=297883392 node_paths=PackedStringArray("prompt_label", "ignorenode")]
-transform = Transform3D(1, 4.657963e-11, -4.132398e-09, -4.1280437e-09, -0.036010444, -0.99935144, -1.9535307e-10, 0.99935144, -0.036010444, -1.17508545e-08, 0.003368318, -0.17370498)
+[node name="RayCast3D" type="RayCast3D" parent="Character/Head/Camera" index="0" unique_id=297883392 node_paths=PackedStringArray("vehicle_label", "prompt_label", "ignorenode")]
+transform = Transform3D(1, 4.657963e-11, -4.132398e-09, -4.1280437e-09, -0.036010444, -0.99935144, -1.9535307e-10, 0.99935144, -0.036010444, -1.9192697e-08, -0.0033875, 0.013780534)
 exclude_parent = false
+target_position = Vector3(0, -0.7, 0)
 collision_mask = 63
 collide_with_areas = true
 debug_shape_custom_color = Color(0, 0, 1, 1)
 script = ExtResource("14_i3k0i")
+vehicle_label = NodePath("../../../UserInterface/Enter Vehicle")
 prompt_label = NodePath("../../../../interacthint/press")
 ignorenode = NodePath("../..")
+
+[node name="Enter Vehicle" type="Label" parent="Character/UserInterface" parent_id_path=PackedInt32Array(1664366571, 755504862) index="1" unique_id=1895234188]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("142_5taie")
+theme_override_font_sizes/font_size = 16
+text = "Enter vehicle (X)"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="map" type="Node3D" parent="." unique_id=874264534]
 
@@ -19738,17 +19763,6 @@ distance_fade_enabled = true
 spot_angle_attenuation = 13.4543495
 script = ExtResource("103_wptmr")
 
-[node name="singlestreetlamp9" parent="streetlaps" unique_id=1526161315 instance=ExtResource("102_0v3dm")]
-transform = Transform3D(0.27270958, 0, 0.03541879, 0, 0.275, 0, -0.03541879, 0, 0.27270958, -2.2699947, 0, 12.19212)
-visible = false
-
-[node name="SpotLight3D" parent="streetlaps/singlestreetlamp9/lightsocket" parent_id_path=PackedInt32Array(1526161315, 1242214781) index="0" unique_id=937557498]
-light_energy = 3.518
-distance_fade_enabled = true
-distance_fade_begin = 0.0
-spot_angle_attenuation = 13.4543495
-script = ExtResource("103_wptmr")
-
 [node name="singlestreetlamp12" parent="streetlaps" unique_id=1131830197 instance=ExtResource("102_0v3dm")]
 transform = Transform3D(0.27270958, 0, 0.03541879, 0, 0.275, 0, -0.03541879, 0, 0.27270958, -2.2699947, 0, 12.19212)
 
@@ -21074,7 +21088,6 @@ stream = ExtResource("149_bhry5")
 [editable path="streetlaps/singlestreetlamp3"]
 [editable path="streetlaps/singlestreetlamp5"]
 [editable path="streetlaps/singlestreetlamp7"]
-[editable path="streetlaps/singlestreetlamp9"]
 [editable path="streetlaps/singlestreetlamp12"]
 [editable path="lightshouse/Sketchfab_Scene2"]
 [editable path="lightshouse/Sketchfab_Scene3"]

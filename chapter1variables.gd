@@ -4,6 +4,7 @@ var evidence : int = 0
 var isdoorlocked : bool = false
 var iswindowclosed : bool = false
 var trailcamspot : String = ""
+var iscurrentcar : bool = false
 var tolddale : bool = false
 var phonebedroom : bool = false
 var keyjacket : bool = false
