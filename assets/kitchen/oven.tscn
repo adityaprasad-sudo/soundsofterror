@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://croesebjt0l15"]
 
 [ext_resource type="Texture2D" uid="uid://c75o77o1hgp0o" path="res://assets/kitchen/blessing_Kitchen Texture Atlas.png" id="1_5nu50"]
+[ext_resource type="Script" uid="uid://d3kna18icbhra" path="res://scene/scripts/dooropenclose.gd" id="2_pjh0r"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_41had"]
 resource_name = "Atlas Texture"
@@ -74,6 +75,9 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_ppphy")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_ew2i2"]
+size = Vector3(0.2052002, 1.9748993, 3.2081604)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ofspv"]
 resource_name = "Transparency"
 transparency = 4
@@ -137,6 +141,43 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rcake")
 
+[sub_resource type="Animation" id="Animation_ubgfx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1.5707964, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_vayar"]
+resource_name = "open"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(1.5707964, 1.5707964, 1.5707964), Vector3(0.54105204, 1.5707964, 1.5707964)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mwpw7"]
+_data = {
+&"RESET": SubResource("Animation_ubgfx"),
+&"open": SubResource("Animation_vayar")
+}
+
 [node name="Oven" type="Node3D" unique_id=1065750441]
 
 [node name="Oven" type="MeshInstance3D" parent="." unique_id=311818536]
@@ -147,6 +188,18 @@ mesh = SubResource("ArrayMesh_pjh0r")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.000894, 0, -139.708)
 mesh = SubResource("ArrayMesh_ew2i2")
 
-[node name="Oven Door" type="MeshInstance3D" parent="Oven" unique_id=646129186]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -101.18683, 2.4049237e-05, -33.40483)
+[node name="Area3D" type="Area3D" parent="." unique_id=1943869458 node_paths=PackedStringArray("anima")]
+transform = Transform3D(0.01, 0, 0, 0, -4.3711387e-10, -0.01, 0, 0.01, -4.3711387e-10, -0.93631506, 0.2485247, 0.026272776)
+script = ExtResource("2_pjh0r")
+anima = NodePath("AnimationPlayer")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1221963345]
+transform = Transform3D(100, 0, 0, 0, -4.3709306e-06, 100, 0, -100, -4.3709306e-06, -8.769966, 0.6640401, -103.752556)
+shape = SubResource("BoxShape3D_ew2i2")
+
+[node name="Oven Door" type="MeshInstance3D" parent="Area3D" unique_id=646129186]
+transform = Transform3D(1, 0, 0, 0, 1, 4.3711385e-08, 0, -4.3711385e-08, 1, 0, 0, 0)
 mesh = SubResource("ArrayMesh_ubgfx")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Area3D" unique_id=1793894262]
+libraries/ = SubResource("AnimationLibrary_mwpw7")

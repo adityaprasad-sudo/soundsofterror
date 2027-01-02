@@ -213,8 +213,8 @@ func _physics_process(delta: float) -> void:
 	acceleration = 0.0 # We will be setting acceleration to 0.0 on every physical tick just in case
 	
 	# We check if our car can have punctured tires then we apply changes to the wheels
-	if can_puncture:
-		puncture_wheels()
+
+
 	
 
 	
@@ -626,16 +626,6 @@ func set_default_rims() -> void:
 		print("WARNING: ", veh_name, " has no default rims set!")
 		
 
-func puncture_wheels() -> void:
-	
-	for i in tire_points.size(): # First we roll through all our Shapecasts to check which one are colliding
-		if tire_points[i].is_colliding() and tire_points[i].get_collider(0).is_in_group("Spikes"): # We detects which Shapecast in our array is colliding with our spikes
-			all_wheels[i].wheel_radius = wheel_def_radius - 0.05 # We decrease the radius of our wheel to give effect of a flat tire
-			all_wheels[i].wheel_friction_slip = 0.5 # We change friction of our wheel to imitate lack of air in them
-			all_wheels[i].get_child(0).rotation.x  = deg_to_rad(randi_range(5, 10)) # With this we tilt our model of the wheel in X and Z rotation to make the wheel look damaged
-			all_wheels[i].get_child(0).rotation.z = deg_to_rad(randi_range(5, 10))
-			punctured_tires[i] = true # We change the state of that specific wheel in our array so that Hand Break will not have an effect on our wheel
-			#print(tire_points[i].name, " Hit: ", tire_points[i].get_collider(0).name)
 
 
 
@@ -645,6 +635,7 @@ var invehicle : bool = false
 
 	
 func entercar():
+	freeze = false
 	currentplayer = get_tree().get_first_node_in_group("player")
 	dooropen.play()
 	if currentplayer == null:
@@ -665,6 +656,7 @@ func entercar():
 			if cam:
 				cam.make_current()
 func exitcar():
+	freeze = true
 	if currentplayer == null:
 		return
 	doorclose.play()

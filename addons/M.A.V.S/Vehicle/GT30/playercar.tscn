@@ -19,7 +19,6 @@
 [ext_resource type="AudioStream" uid="uid://bhfqba7m84ji0" path="res://sounds/radio/neb (@nebpwr) - Be Sincere (prod. Ultimis).mp3" id="16_p8q5x"]
 [ext_resource type="AudioStream" uid="uid://qji3xja58bu2" path="res://sounds/radio/Giyo - Earthbound.mp3" id="17_ts06w"]
 [ext_resource type="AudioStream" uid="uid://cmhu6sfavwa0g" path="res://sounds/radio/Cartoon, Jéja - On & On (feat. Daniel Levi).mp3" id="18_khmee"]
-[ext_resource type="PackedScene" uid="uid://breyuf043ttty" path="res://assets/grocery/grocerybag.tscn" id="20_ts06w"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ljwl6"]
 resource_name = "badge"
@@ -7722,12 +7721,14 @@ max_distance = 0.1
 [node name="AudioStreamPlayer3D4" type="AudioStreamPlayer3D" parent="radioaudios" unique_id=43303527]
 
 [node name="Area3D" type="Area3D" parent="." unique_id=1875115847 node_paths=PackedStringArray("animationplay")]
-transform = Transform3D(0.9986885, 0, -0.051198356, 0, 1, 0, 0.051198356, 0, 0.9986885, 0, 0.35068607, -0.6176163)
+transform = Transform3D(0.99871933, -8.288784e-08, -0.0505929, 8.742278e-08, 0.99999994, 8.742278e-08, 0.0505929, -9.173378e-08, 0.99871933, 0, 0.35068607, -0.6176163)
+collision_layer = 4
+collision_mask = 4
 script = ExtResource("13_p8q5x")
 animationplay = NodePath("CollisionShape3D2/truckopenclsoe")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Area3D" unique_id=1101629734]
-transform = Transform3D(0.9986885, 0, 0.051198356, 0, 1, 0, -0.051198356, 0, 0.9986885, 0.0034496393, -0.046364784, -0.10616547)
+transform = Transform3D(0.99871933, 0, 0.05059294, 0, 1, 0, -0.05059294, 0, 0.99871933, 0.0034496393, -0.046364784, -0.10616547)
 shape = SubResource("BoxShape3D_p8q5x")
 
 [node name="Node3D2" type="Node3D" parent="Area3D/CollisionShape3D2" unique_id=589653897]
@@ -7749,14 +7750,14 @@ mesh = SubResource("ArrayMesh_xva32")
 root_node = NodePath("../../..")
 libraries/ = SubResource("AnimationLibrary_khmee")
 
-[node name="grocerybags" type="Node3D" parent="Area3D" unique_id=1156920014]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.030052435)
+[node name="bagslot1" type="Marker3D" parent="." unique_id=1988961431]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.15483245, 0.31165922, -0.7411639)
 
-[node name="Grocerybag" parent="Area3D/grocerybags" unique_id=1399953558 instance=ExtResource("20_ts06w")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14647673, -0.05838251, -0.14224017)
+[node name="bagslot2" type="Marker3D" parent="." unique_id=840959930]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.041023098, 0.3111526, -0.7361502)
 
-[node name="Grocerybag2" parent="Area3D/grocerybags" unique_id=1607421080 instance=ExtResource("20_ts06w")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.03779156, -0.05838251, -0.1422401)
+[node name="bagslot3" type="Marker3D" parent="." unique_id=849520887]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.07200966, 0.3052317, -0.7188076)
 
-[node name="Grocerybag3" parent="Area3D/grocerybags" unique_id=577169150 instance=ExtResource("20_ts06w")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.084521845, -0.05838251, -0.14224023)
+[node name="bagslot4" type="Marker3D" parent="." unique_id=952790204]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.11672871, 0.32044426, -0.72414744)

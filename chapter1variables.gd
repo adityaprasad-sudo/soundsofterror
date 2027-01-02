@@ -13,8 +13,10 @@ var hover : bool = false
 var carvisiblecollide : bool = false
 var lookatcar : bool = false
 var inspectcarwindow : bool = false
+var fridgedone : bool = false
 var checkoutmap : bool = true
 var dialoguetext : RichTextLabel = null
+var inventory : Array[RigidBody3D] = [null,null]
 func _process(delta: float) -> void:
 	if(checkoutmap == false):
 		evidence += evidence

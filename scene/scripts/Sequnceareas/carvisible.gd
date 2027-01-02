@@ -9,6 +9,7 @@ func _ready() -> void:
 
 func carenter(body: Node3D) -> void:
 	if done:
+		Chapter1Variables.carvisiblecollide = false
 		return
 	if body.is_in_group("Vehicle"):
 		done = true

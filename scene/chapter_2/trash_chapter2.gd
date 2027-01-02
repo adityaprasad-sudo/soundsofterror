@@ -4,6 +4,7 @@ extends StaticBody3D
 @export var prompt_label3: Label
 @export var script_chapter2 : Node3D
 
+
 func _ready() -> void:
 	if prompt_label2:
 		prompt_label2.visible = false
@@ -22,7 +23,7 @@ func interact() :
 		tween.tween_property(prompt_label3, "visible_ratio",1.0,1.0)
 		script_chapter2.timer = 1
 		$"../../../../HorrorBackground".play()
-		
+
 	else:
 		prompt_label2.visible_ratio = 0.0
 		prompt_label2.visible = true

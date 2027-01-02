@@ -276,10 +276,14 @@ func _handle_head_rotation(delta : float) -> void:
 @export var hand : Marker3D
 
 
-var slots : Array[RigidBody3D] = [null, null]
 var actslot : int = 0
 func pickupitem(item: RigidBody3D) -> void: #working on hopes and prayers
-	var empslot := slots.find(null)
+	for i in range(Chapter1Variables.inventory.size()):
+		if Chapter1Variables.inventory[i] != null and not is_instance_valid(Chapter1Variables.inventory[i]):
+			Chapter1Variables.inventory[i] = null
+	var empslot := Chapter1Variables.inventory.find(null)
+	if "intrunk" in item:
+		item.intrunk = false
 	if empslot == -1:
 		return
 	item.freeze_mode = RigidBody3D.FREEZE_MODE_KINEMATIC
@@ -288,16 +292,16 @@ func pickupitem(item: RigidBody3D) -> void: #working on hopes and prayers
 	item.reparent(hand)
 	item.position = Vector3.ZERO
 	item.rotation = Vector3.ZERO
-	slots[empslot] = item
+	Chapter1Variables.inventory[empslot] = item
 	equipslot(empslot)
 func equipslot(index: int) -> void:
 	actslot = index
-	for i in range(slots.size()):
-		if slots[i] != null:
-			slots[i].visible = (i == actslot)
+	for i in range(Chapter1Variables.inventory.size()):
+		if Chapter1Variables.inventory[i] != null:
+			Chapter1Variables.inventory[i].visible = (i == actslot)
 
 func dropitem() -> void:
-	var item := slots[actslot]
+	var item := Chapter1Variables.inventory[actslot]
 	if item == null:
 		return
 
@@ -307,7 +311,7 @@ func dropitem() -> void:
 	item.freeze = false
 	item.visible = true
 
-	slots[actslot] = null
+	Chapter1Variables.inventory[actslot] = null
 
 func _check_controls() -> void: # If you add a control, you might want to add a check for it here.
 	# The actions are being disabled so the engine doesn't halt the entire game in debug mode
@@ -488,9 +492,9 @@ func _unhandled_input(event : InputEvent) -> void:
 			dropitem()
 	if event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_WHEEL_UP:
-			equipslot(wrapi(actslot + 1, 0, slots.size()))
+			equipslot(wrapi(actslot + 1, 0, Chapter1Variables.inventory.size()))
 		elif event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
-			equipslot(wrapi(actslot - 1, 0, slots.size()))
+			equipslot(wrapi(actslot - 1, 0, Chapter1Variables.inventory.size()))
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		mouse_input = event.screen_relative
 	# Toggle debug menu

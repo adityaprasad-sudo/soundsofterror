@@ -41,7 +41,8 @@ extends Node3D
 @export var bedbed     : Label
 @export var gojo       : WorldEnvironment
 @export var tree       : AnimationPlayer
-var timer = 0
+@export var light      : AnimationPlayer
+var timer = 5
 var  K =0
 var J = 0
 var L = 0
@@ -421,6 +422,7 @@ func _physics_process(_delta: float) -> void:
 
 		tree.play("SCARE")
 		bush.play()
+		light.play("lightssss_chapter2")
 		if objective5:
 			objective5.visible = false
 			objective5.visible_ratio = 0.0
@@ -501,6 +503,7 @@ func _physics_process(_delta: float) -> void:
 				conf5.visible_ratio = 0.0
 				tree.stop()
 				bush.stop()
+				light.stop()
 
 
 #	elif timer == 6:

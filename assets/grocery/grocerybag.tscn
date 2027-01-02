@@ -52,13 +52,16 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_0vymb")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tsc5c"]
-size = Vector3(0.11981201, 0.15841755, 0.13825879)
+size = Vector3(0.18971825, 0.21050654, 0.19451196)
 
 [node name="Sketchfab_Scene" type="RigidBody3D" unique_id=1126264029]
+mass = 5.0
+freeze = true
+freeze_mode = 1
 script = ExtResource("1_sg47g")
 
 [node name="Sketchfab_model" type="Node3D" parent="." unique_id=531177728]
-transform = Transform3D(0.15, 0, 0, 0, -6.5567085e-09, 0.15, 0, -0.15, -6.5567085e-09, 0, 0, 0)
+transform = Transform3D(0.19, 0, 0, 0, -8.305164e-09, 0.19, 0, -0.19, -8.305164e-09, 0, 0, 0)
 
 [node name="root" type="Node3D" parent="Sketchfab_model" unique_id=1022787201]
 
@@ -71,5 +74,5 @@ transform = Transform3D(1, 0, 0, 0, 2.220446e-16, -1, 0, 1, 2.220446e-16, 0, 0, 
 mesh = SubResource("ArrayMesh_0o7j2")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1637261265]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004425049, 0.00014524162, 0.0036277622)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040865898, 0.042360343, 0.0049625356)
 shape = SubResource("BoxShape3D_tsc5c")
